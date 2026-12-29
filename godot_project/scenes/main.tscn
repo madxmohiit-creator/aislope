@@ -1,0 +1,82 @@
+[gd_scene load_steps=11 format=3]
+
+[ext_resource type="Script" path="res://scripts/biome_registry.gd" id="1_reg"]
+[ext_resource type="Script" path="res://scripts/chunk_streamer.gd" id="2_world"]
+[ext_resource type="Script" path="res://scripts/weather_day_night.gd" id="3_weather"]
+[ext_resource type="Script" path="res://scripts/player_controller.gd" id="4_player"]
+[ext_resource type="Script" path="res://scripts/game_hud.gd" id="5_hud"]
+[ext_resource type="Script" path="res://scripts/minimap_hud.gd" id="6_minimap"]
+[ext_resource type="Script" path="res://scripts/touch_controls.gd" id="7_touch"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_highvale"]
+sky_top_color = Color(0.18, 0.43, 0.68, 1)
+sky_horizon_color = Color(0.76, 0.85, 0.92, 1)
+ground_bottom_color = Color(0.16, 0.22, 0.16, 1)
+ground_horizon_color = Color(0.58, 0.68, 0.74, 1)
+
+[sub_resource type="Sky" id="Sky_highvale"]
+sky_material = SubResource("ProceduralSkyMaterial_highvale")
+
+[sub_resource type="Environment" id="Environment_highvale"]
+background_mode = 2
+sky = SubResource("Sky_highvale")
+tonemap_mode = 2
+tonemap_white = 4.0
+fog_enabled = true
+fog_light_color = Color(0.76, 0.85, 0.92, 1)
+fog_density = 0.0014
+fog_aerial_perspective = 0.35
+
+[node name="Main" type="Node3D"]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_highvale")
+
+[node name="SunLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.866025, -0.353553, 0.353553, 0, 0.707107, 0.707107, -0.5, -0.612372, 0.612372, 0, 120, 0)
+light_energy = 1.9
+shadow_enabled = true
+directional_shadow_max_distance = 220.0
+
+[node name="BiomeRegistry" type="Node" parent="."]
+script = ExtResource("1_reg")
+
+[node name="WorldBuilder" type="Node3D" parent="."]
+script = ExtResource("2_world")
+minimap_path = NodePath("../HUD/MinimapHUD")
+
+[node name="WeatherDayNight" type="Node3D" parent="." node_paths=PackedStringArray("sun_light", "world_env")]
+script = ExtResource("3_weather")
+sun_light = NodePath("../SunLight")
+world_env = NodePath("../WorldEnvironment")
+player_path = NodePath("../Player")
+
+[node name="Player" type="CharacterBody3D" parent="."]
+script = ExtResource("4_player")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+script = ExtResource("5_hud")
+player_path = NodePath("../Player")
+weather_path = NodePath("../WeatherDayNight")
+touch_controls_path = NodePath("TouchControls")
+
+[node name="MinimapHUD" type="Control" parent="HUD"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -178.0
+offset_top = 14.0
+offset_right = -14.0
+offset_bottom = 202.0
+grow_horizontal = 0
+script = ExtResource("6_minimap")
+player_path = NodePath("../../Player")
+
+[node name="TouchControls" type="Control" parent="HUD"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_touch")
+player_path = NodePath("../../Player")

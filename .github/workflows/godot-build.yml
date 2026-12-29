@@ -1,0 +1,231 @@
+name: Build Highvale (Windows EXE & Android APK)
+
+on:
+  push:
+    branches: [main, master]
+    tags: ['v*']
+  pull_request:
+    branches: [main, master]
+  workflow_dispatch:
+    inputs:
+      bake_world:
+        description: 'Run headless terrain erosion baker before exporting'
+        type: boolean
+        default: true
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: '4.4.1'
+  GODOT_CHANNEL: 'stable'
+  PROJECT_DIR: 'godot_project'
+  EXPORT_DIR: 'build'
+
+permissions:
+  contents: write
+
+jobs:
+  # Stage 1: Validate Godot project & optionally pre-bake eroded terrain master map
+  validate-and-bake:
+    name: Validate & Bake Terrain
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Godot ${{ env.GODOT_VERSION }}
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: ${{ env.GODOT_VERSION }}
+          use-dotnet: false
+          include-templates: false
+
+      - name: Import assets and register script classes
+        run: |
+          godot --headless --path "${PROJECT_DIR}" --import
+
+      - name: Run headless terrain erosion baker
+        if: github.event_name != 'workflow_dispatch' || inputs.bake_world
+        run: |
+          mkdir -p "${PROJECT_DIR}/baked_chunks"
+          godot --headless --path "${PROJECT_DIR}" --script res://tools/bake_world.gd
+
+      - name: Validate main scene loads cleanly
+        run: |
+          godot --headless --path "${PROJECT_DIR}" --quit
+
+      - name: Upload baked terrain artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: highvale-baked-chunks
+          path: ${{ env.PROJECT_DIR }}/baked_chunks
+          if-no-files-found: warn
+          retention-days: 7
+
+  # Stage 2A: Native Windows Desktop executable (.exe)
+  build-windows:
+    name: Build Windows (.exe)
+    needs: validate-and-bake
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download baked terrain artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: highvale-baked-chunks
+          path: ${{ env.PROJECT_DIR }}/baked_chunks
+        continue-on-error: true
+
+      - name: Cache Godot export templates
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/godot/export_templates
+          key: godot-templates-${{ env.GODOT_VERSION }}-${{ env.GODOT_CHANNEL }}
+
+      - name: Setup Godot ${{ env.GODOT_VERSION }} with export templates
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: ${{ env.GODOT_VERSION }}
+          use-dotnet: false
+          include-templates: true
+
+      - name: Export Windows Desktop EXE
+        run: |
+          mkdir -p "${EXPORT_DIR}/windows"
+          godot --headless --path "${PROJECT_DIR}" --import
+          godot --headless --path "${PROJECT_DIR}" --export-release "Windows Desktop" "../${EXPORT_DIR}/windows/Highvale.exe"
+          ls -lh "${EXPORT_DIR}/windows/"
+
+      - name: Upload Windows EXE artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Highvale-Windows-x86_64
+          path: ${{ env.EXPORT_DIR }}/windows/
+          retention-days: 30
+
+  # Stage 2B: Native Android APK (.apk)
+  build-android:
+    name: Build Android (.apk)
+    needs: validate-and-bake
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Download baked terrain artifacts
+        uses: actions/download-artifact@v4
+        with:
+          name: highvale-baked-chunks
+          path: ${{ env.PROJECT_DIR }}/baked_chunks
+        continue-on-error: true
+
+      - name: Setup Java 17 (required for Android APK signing)
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Cache Godot export templates
+        uses: actions/cache@v4
+        with:
+          path: ~/.local/share/godot/export_templates
+          key: godot-templates-${{ env.GODOT_VERSION }}-${{ env.GODOT_CHANNEL }}
+
+      - name: Setup Godot ${{ env.GODOT_VERSION }} with export templates
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: ${{ env.GODOT_VERSION }}
+          use-dotnet: false
+          include-templates: true
+
+      - name: Prepare Android Debug/Release Keystore
+        env:
+          ANDROID_KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          ANDROID_KEYSTORE_USER: ${{ secrets.ANDROID_KEYSTORE_USER }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          mkdir -p "${HOME}/.android"
+          if [ -n "${ANDROID_KEYSTORE_BASE64}" ]; then
+            echo "${ANDROID_KEYSTORE_BASE64}" | base64 -d > "${HOME}/.android/release.keystore"
+            echo "GODOT_ANDROID_KEYSTORE_RELEASE_PATH=${HOME}/.android/release.keystore" >> "$GITHUB_ENV"
+            echo "GODOT_ANDROID_KEYSTORE_RELEASE_USER=${ANDROID_KEYSTORE_USER}" >> "$GITHUB_ENV"
+            echo "GODOT_ANDROID_KEYSTORE_RELEASE_PASSWORD=${ANDROID_KEYSTORE_PASSWORD}" >> "$GITHUB_ENV"
+            echo "USE_RELEASE=true" >> "$GITHUB_ENV"
+          else
+            # Auto-generate a valid debug keystore so first push builds an installable APK immediately
+            keytool -keyalg RSA -genkeypair -alias androiddebugkey -keypass android -keystore "${HOME}/.android/debug.keystore" -storepass android -dname "CN=Android Debug,O=Android,C=US" -validity 9999 -deststoretype pkcs12
+            echo "GODOT_ANDROID_KEYSTORE_DEBUG_PATH=${HOME}/.android/debug.keystore" >> "$GITHUB_ENV"
+            echo "GODOT_ANDROID_KEYSTORE_DEBUG_USER=androiddebugkey" >> "$GITHUB_ENV"
+            echo "GODOT_ANDROID_KEYSTORE_DEBUG_PASSWORD=android" >> "$GITHUB_ENV"
+            echo "USE_RELEASE=false" >> "$GITHUB_ENV"
+          fi
+
+      - name: Configure Godot Editor Settings for Android SDK
+        run: |
+          mkdir -p "${HOME}/.config/godot"
+          cat <<EOF > "${HOME}/.config/godot/editor_settings-4.4.tres"
+          [gd_resource type="EditorSettings" format=3]
+
+          [resource]
+          export/android/java_sdk_path = "${JAVA_HOME}"
+          export/android/android_sdk_path = "${ANDROID_HOME}"
+          export/android/debug_keystore = "${HOME}/.android/debug.keystore"
+          export/android/debug_keystore_user = "androiddebugkey"
+          export/android/debug_keystore_pass = "android"
+          EOF
+
+      - name: Export Android APK
+        run: |
+          mkdir -p "${EXPORT_DIR}/android"
+          godot --headless --path "${PROJECT_DIR}" --import
+          if [ "${USE_RELEASE}" = "true" ]; then
+            godot --headless --path "${PROJECT_DIR}" --export-release "Android" "../${EXPORT_DIR}/android/Highvale.apk"
+          else
+            godot --headless --path "${PROJECT_DIR}" --export-debug "Android" "../${EXPORT_DIR}/android/Highvale-debug.apk"
+          fi
+          ls -lh "${EXPORT_DIR}/android/"
+
+      - name: Upload Android APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Highvale-Android-APK
+          path: ${{ env.EXPORT_DIR }}/android/
+          retention-days: 30
+
+  # Stage 3: Publish GitHub Release automatically on tags (e.g. git tag v0.1.0 && git push --tags)
+  publish-release:
+    name: Publish GitHub Release
+    needs: [build-windows, build-android]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download Windows build
+        uses: actions/download-artifact@v4
+        with:
+          name: Highvale-Windows-x86_64
+          path: release_staging/windows
+
+      - name: Download Android build
+        uses: actions/download-artifact@v4
+        with:
+          name: Highvale-Android-APK
+          path: release_staging/android
+
+      - name: Package release assets
+        run: |
+          mkdir -p dist_release
+          (cd release_staging/windows && zip -r ../../dist_release/Highvale-Windows-x86_64.zip .)
+          cp release_staging/android/*.apk dist_release/
+
+      - name: Create GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: dist_release/*
+          generate_release_notes: true
