@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#132c47"/>
+      <stop offset="42%" stop-color="#28587d"/>
+      <stop offset="76%" stop-color="#7aa6ba"/>
+      <stop offset="100%" stop-color="#e8c39b"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#fff4d2" stop-opacity="0.98"/>
+      <stop offset="28%" stop-color="#ffd591" stop-opacity="0.58"/>
+      <stop offset="68%" stop-color="#e7a576" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#e7a576" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="peakFarL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dce7f2"/>
+      <stop offset="48%" stop-color="#7c96ad"/>
+      <stop offset="100%" stop-color="#374e66"/>
+    </linearGradient>
+    <linearGradient id="peakFarR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#edf4fa"/>
+      <stop offset="45%" stop-color="#879eb3"/>
+      <stop offset="100%" stop-color="#2c4259"/>
+    </linearGradient>
+    <linearGradient id="ridgeMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2d524c"/>
+      <stop offset="100%" stop-color="#193334"/>
+    </linearGradient>
+    <linearGradient id="lagoon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#69a5b5"/>
+      <stop offset="35%" stop-color="#2e7084"/>
+      <stop offset="100%" stop-color="#14394c"/>
+    </linearGradient>
+    <linearGradient id="wf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e7f7ff" stop-opacity="0.92"/>
+      <stop offset="65%" stop-color="#b7e2f2" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#e8f8ff" stop-opacity="0.90"/>
+    </linearGradient>
+    <linearGradient id="mist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f2e6d8" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#dce9ee" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#cfe2e8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Atmospheric sky & sun glow -->
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="800" cy="402" r="340" fill="url(#sunGlow)"/>
+  <circle cx="800" cy="398" r="76" fill="#fff5d8" opacity="0.94"/>
+
+  <!-- Vector stylized clouds -->
+  <g fill="#f5ede3" opacity="0.45">
+    <path d="M120 218 C170 190 250 185 310 208 C355 196 420 204 452 224 L98 224 Z"/>
+    <path d="M1070 175 C1130 144 1230 140 1295 166 C1345 152 1418 162 1465 186 L1045 186 Z"/>
+    <path d="M510 264 C555 245 620 245 660 262 C692 254 735 258 756 270 L495 270 Z"/>
+  </g>
+
+  <!-- Distant birds -->
+  <g fill="none" stroke="#223e57" stroke-width="2.4" stroke-linecap="round" opacity="0.65">
+    <path d="M620 220 Q630 212 639 221 Q648 212 658 220"/>
+    <path d="M668 238 Q675 232 682 239 Q689 232 696 238"/>
+    <path d="M982 246 Q990 239 998 247 Q1006 239 1014 246"/>
+  </g>
+
+  <!-- Twin snow-capped alpine peaks (Mount Solis & Mount Valen) -->
+  <polygon points="0,565 185,375 340,260 445,212 560,318 688,430 800,520 0,600" fill="url(#peakFarL)"/>
+  <polygon points="445,212 496,262 456,282 418,266 392,315 340,260" fill="#f4f8fc" opacity="0.92"/>
+  <polygon points="445,212 372,330 330,362 418,292" fill="#b7cde0" opacity="0.68"/>
+
+  <polygon points="730,520 960,315 1148,188 1280,295 1445,382 1600,480 1600,610 730,610" fill="url(#peakFarR)"/>
+  <polygon points="1148,188 1218,248 1170,275 1134,256 1096,312 1030,270" fill="#f7fbff" opacity="0.94"/>
+  <polygon points="1148,188 1068,312 1005,365 1126,285" fill="#bfd3e4" opacity="0.68"/>
+
+  <!-- Center cliff saddle holding Cascade Falls -->
+  <polygon points="560,555 680,418 776,412 848,416 968,555" fill="#3a5263"/>
+  <polygon points="680,418 765,412 732,555 628,555" fill="#2c4152"/>
+
+  <!-- Cascade Falls whitewater sheet -->
+  <path d="M770,414 L824,414 L832,566 L760,566 Z" fill="url(#wf)"/>
+  <g stroke="#ffffff" stroke-width="2" opacity="0.6">
+    <line x1="782" y1="420" x2="778" y2="555"/>
+    <line x1="798" y1="418" x2="796" y2="560"/>
+    <line x1="812" y1="424" x2="816" y2="552"/>
+  </g>
+
+  <!-- Mid-ground mist band -->
+  <rect x="0" y="458" width="1600" height="128" fill="url(#mist)"/>
+
+  <!-- Mid-ground forested mountain slopes -->
+  <path d="M0,565 Q240,468 480,520 T756,558 L0,635 Z" fill="url(#ridgeMid)"/>
+  <path d="M1600,560 Q1350,458 1110,518 T834,558 L1600,635 Z" fill="#1e3c3c"/>
+
+  <!-- Azure Lagoon with sun reflections -->
+  <path d="M0,575 Q450,556 800,562 Q1150,556 1600,575 L1600,745 L0,745 Z" fill="url(#lagoon)"/>
+  <g fill="#ffe8c2" opacity="0.34">
+    <rect x="742" y="578" width="116" height="5" rx="2.5"/>
+    <rect x="716" y="596" width="168" height="6" rx="3"/>
+    <rect x="752" y="618" width="96" height="5" rx="2.5"/>
+    <rect x="728" y="644" width="144" height="7" rx="3.5"/>
+    <rect x="760" y="672" width="80" height="5" rx="2.5"/>
+  </g>
+  <!-- Waterfall splash mist ring -->
+  <ellipse cx="796" cy="566" rx="74" ry="13" fill="#e9f8ff" opacity="0.72"/>
+  <ellipse cx="796" cy="566" rx="44" ry="8" fill="#ffffff" opacity="0.88"/>
+
+  <!-- Foreground shoreline banks (left sandy overlook & right rocky pine cape) -->
+  <path d="M0,645 Q195,622 365,672 Q520,715 710,735 L0,900 Z" fill="#152b27"/>
+  <path d="M0,654 Q180,636 330,680 Q440,710 535,738 L0,790 Z" fill="#234136"/>
+  <path d="M1600,636 Q1375,612 1190,664 Q1035,708 880,742 L1600,900 Z" fill="#122422"/>
+
+  <!-- Stylized vector conifer & birch silhouettes -->
+  <g fill="#0e1f1e">
+    <polygon points="88,690 112,566 136,690"/>
+    <polygon points="130,695 162,530 194,695"/>
+    <polygon points="184,705 212,580 240,705"/>
+    <polygon points="240,718 264,615 288,718"/>
+    <polygon points="1320,700 1352,554 1384,700"/>
+    <polygon points="1376,694 1416,512 1456,694"/>
+    <polygon points="1450,690 1482,568 1514,690"/>
+    <polygon points="1508,686 1546,540 1584,686"/>
+  </g>
+  <g fill="#1c3932">
+    <polygon points="48,735 76,605 104,735"/>
+    <polygon points="282,742 308,635 334,742"/>
+    <polygon points="1265,735 1295,606 1325,735"/>
+    <polygon points="1540,730 1574,598 1608,730"/>
+  </g>
+
+  <!-- Subtle foreground female explorer silhouette standing on left ridge gazing at peaks -->
+  <g transform="translate(362,616)" fill="#0c191a">
+    <circle cx="0" cy="-26" r="6.5"/>
+    <path d="M-4,-28 Q-12,-24 -14,-12 Q-8,-14 -4,-20 Z"/>
+    <path d="M-6,-18 L6,-18 L8,-2 L4,16 L1.5,16 L0,2 L-1.5,16 L-4,16 L-8,-2 Z"/>
+    <path d="M-6,-17 L-10,-4 L-7,-3 L-4,-12 Z"/>
+    <path d="M6,-17 L10,-5 L7,-4 L4,-12 Z"/>
+  </g>
+
+  <!-- Deep bottom vignette for crisp loading bar legibility -->
+  <linearGradient id="botFade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#09131c" stop-opacity="0"/>
+    <stop offset="100%" stop-color="#09131c" stop-opacity="0.88"/>
+  </linearGradient>
+  <rect x="0" y="650" width="1600" height="250" fill="url(#botFade)"/>
+
+  <!-- Clean vector title typography -->
+  <text x="800" y="138" text-anchor="middle" fill="#f7fbff" font-family="Georgia, 'Times New Roman', serif" font-size="78" letter-spacing="18" font-weight="bold">HIGHVALE</text>
+  <text x="800" y="176" text-anchor="middle" fill="#d9eaf5" font-family="Arial, Helvetica, sans-serif" font-size="20" letter-spacing="9">EMERALD BASIN &amp; TWIN FANGS</text>
+  <line x1="650" y1="196" x2="950" y2="196" stroke="#d9eaf5" stroke-width="1.5" opacity="0.62"/>
+</svg>

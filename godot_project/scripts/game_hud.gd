@@ -164,6 +164,11 @@ func _build_bottom_dock() -> void:
 			_player.call("toggle_crouch")
 	))
 
+	inner.add_child(_make_btn("Roll", func() -> void:
+		if _player and _player.has_method("trigger_dodge"):
+			_player.call("trigger_dodge")
+	))
+
 	if _touch_controls:
 		inner.add_child(_make_btn("Touch", func() -> void:
 			_touch_controls.visible = not _touch_controls.visible
@@ -205,4 +210,4 @@ func _process(_delta: float) -> void:
 		var hh := int(floor(hour)) % 24
 		var mm := int(floor((hour - floor(hour)) * 60.0)) % 60
 		_stats_label.text = "%d m ASL  |  %s  |  %02d:%02d" % [int(round(py)), _heading_label(yaw), hh, mm]
-		_state_label.text = "%s  •  C Crouch  •  Space Jump  •  Shift Run" % anim_s
+		_state_label.text = "%s  •  C Crouch/Dive  •  E Roll  •  Space Jump  •  Shift Run" % anim_s
