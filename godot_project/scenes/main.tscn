@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3]
+[gd_scene load_steps=14 format=3]
 
 [ext_resource type="Script" path="res://scripts/biome_registry.gd" id="1_reg"]
 [ext_resource type="Script" path="res://scripts/chunk_streamer.gd" id="2_world"]
@@ -8,6 +8,8 @@
 [ext_resource type="Script" path="res://scripts/minimap_hud.gd" id="6_minimap"]
 [ext_resource type="Script" path="res://scripts/touch_controls.gd" id="7_touch"]
 [ext_resource type="Script" path="res://scripts/loading_screen.gd" id="8_load"]
+[ext_resource type="Script" path="res://scripts/model_library.gd" id="9_models"]
+[ext_resource type="Script" path="res://scripts/grass_instancer.gd" id="10_grass"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_highvale"]
 sky_top_color = Color(0.18, 0.43, 0.68, 1)
@@ -42,6 +44,12 @@ directional_shadow_max_distance = 220.0
 [node name="BiomeRegistry" type="Node" parent="."]
 script = ExtResource("1_reg")
 
+[node name="ModelLibrary" type="Node" parent="."]
+script = ExtResource("9_models")
+
+[node name="GrassInstancer" type="Node3D" parent="."]
+script = ExtResource("10_grass")
+
 [node name="LoadingScreen" type="CanvasLayer" parent="."]
 layer = 20
 script = ExtResource("8_load")
@@ -51,6 +59,8 @@ script = ExtResource("2_world")
 minimap_path = NodePath("../HUD/MinimapHUD")
 registry_path = NodePath("../BiomeRegistry")
 loading_screen_path = NodePath("../LoadingScreen")
+model_library_path = NodePath("../ModelLibrary")
+grass_instancer_path = NodePath("../GrassInstancer")
 
 [node name="WeatherDayNight" type="Node3D" parent="." node_paths=PackedStringArray("sun_light", "world_env")]
 script = ExtResource("3_weather")
@@ -60,6 +70,7 @@ player_path = NodePath("../Player")
 
 [node name="Player" type="CharacterBody3D" parent="."]
 script = ExtResource("4_player")
+model_library_path = NodePath("../ModelLibrary")
 
 [node name="HUD" type="CanvasLayer" parent="."]
 script = ExtResource("5_hud")

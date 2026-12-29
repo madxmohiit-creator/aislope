@@ -12,10 +12,14 @@ signal build_complete()
 @export var minimap_path: NodePath
 @export var registry_path: NodePath
 @export var loading_screen_path: NodePath
+@export var model_library_path: NodePath
+@export var grass_instancer_path: NodePath
 
 var minimap_ref: Control = null
 var registry_ref: BiomeRegistry = null
 var loading_ref: Node = null
+var model_lib_ref: ModelLibrary = null
+var grass_ref: GrassInstancer = null
 
 var _tree_col_body: StaticBody3D
 var _stone_col_body: StaticBody3D
@@ -32,6 +36,16 @@ func _ready() -> void:
 		loading_ref = get_node_or_null(loading_screen_path)
 	if loading_ref == null:
 		loading_ref = get_parent().get_node_or_null("LoadingScreen")
+	if not model_library_path.is_empty():
+		model_lib_ref = get_node_or_null(model_library_path) as ModelLibrary
+	if model_lib_ref == null:
+		model_lib_ref = get_parent().get_node_or_null("ModelLibrary") as ModelLibrary
+	if not grass_instancer_path.is_empty():
+		grass_ref = get_node_or_null(grass_instancer_path) as GrassInstancer
+	if grass_ref == null:
+		grass_ref = get_parent().get_node_or_null("GrassInstancer") as GrassInstancer
+	if grass_ref:
+		grass_ref.clear_obstacles()
 
 	if loading_ref and loading_ref.has_method("set_progress"):
 		build_progress.connect(func(pct: float, txt: String) -> void:
@@ -75,18 +89,27 @@ func _build_async() -> void:
 	await get_tree().process_frame
 	await _populate_stones()
 
-	_report(0.84, "Placing 50 environmental details & interactive flora...")
+	_report(0.76, "Placing 50 environmental details & interactive flora...")
 	await get_tree().process_frame
 	await _populate_details()
 
-	_report(0.94, "Dropping dynamic pebbles, pinecones & floating driftwood...")
+	_report(0.84, "Instancing smart GPU grass field around rocks & trees...")
+	await get_tree().process_frame
+	var grass_count := 0
+	if grass_ref:
+		grass_count = await grass_ref.populate_smart_grass(model_lib_ref, func(frac: float, placed: int) -> void:
+			_report(0.84 + frac * 0.11, "Instancing smart grass (%d clumps)..." % placed)
+		)
+
+	_report(0.96, "Dropping dynamic pebbles, pinecones & floating driftwood...")
 	await get_tree().process_frame
 	_spawn_dynamic_physics_props()
 
 	_report(1.0, "Ready to explore Emerald Basin")
 	await get_tree().process_frame
 	emit_signal("build_complete")
-	print("Highvale World Ready: 50 trees, 50 stones, 50 details, full colliders & RigidBody3D props.")
+	var real_counts := model_lib_ref.count_real_models() if model_lib_ref else {}
+	print("Highvale World Ready: 50 trees, 50 stones, 50 details, %d smart grass clumps, real models=%s" % [grass_count, str(real_counts)])
 
 func _build_terrain() -> void:
 	var segs: int = 160
@@ -338,18 +361,27 @@ func _populate_trees() -> void:
 			col.shape = cyl
 			col.position = Vector3(tx, ty + cyl.height * 0.45, tz)
 			_tree_col_body.add_child(col)
+			if grass_ref:
+				grass_ref.register_obstacle(tx, tz, cyl.radius + 0.65)
 
 		if transforms.is_empty():
 			continue
-		var trunk_mesh := ProceduralAssetFactory.build_tree_trunk(def, 1000 + ti * 31)
-		var canopy_mesh := ProceduralAssetFactory.build_tree_canopy(def, 1000 + ti * 31)
-		_spawn_mm(tree_root, "Trunk_" + str(def.get("id", ti)), trunk_mesh, bark_mat, transforms)
-		var c_mm := _spawn_mm(tree_root, "Canopy_" + str(def.get("id", ti)), canopy_mesh, leaf_mat, transforms)
+		var asset_id := str(def.get("id", ti))
+		var real_tree := model_lib_ref.load_mesh_from_model("trees", asset_id) if model_lib_ref else {}
+		var c_mm: MultiMeshInstance3D = null
+		if not real_tree.is_empty():
+			var rm_mat: Material = real_tree["material"] as Material
+			c_mm = _spawn_mm(tree_root, "Real_" + asset_id, real_tree["mesh"] as Mesh, rm_mat if rm_mat else leaf_mat, transforms, 260.0)
+		else:
+			var trunk_mesh := ProceduralAssetFactory.build_tree_trunk(def, 1000 + ti * 31)
+			var canopy_mesh := ProceduralAssetFactory.build_tree_canopy(def, 1000 + ti * 31)
+			_spawn_mm(tree_root, "Trunk_" + asset_id, trunk_mesh, bark_mat, transforms, 260.0)
+			c_mm = _spawn_mm(tree_root, "Canopy_" + asset_id, canopy_mesh, leaf_mat, transforms, 260.0)
 		if minimap_ref and minimap_ref.has_method("register_multimesh_instances"):
 			minimap_ref.call("register_multimesh_instances", c_mm, Color.html(str(def.get("leafColor", "#2c5f34"))), 2.1)
 
 		if ti % 10 == 9:
-			_report(0.42 + (float(ti) / float(total)) * 0.24, "Growing trees & colliders (%d/50 species)..." % (ti + 1))
+			_report(0.42 + (float(ti) / float(total)) * 0.20, "Growing trees & colliders (%d/50 species)..." % (ti + 1))
 			await get_tree().process_frame
 
 func _populate_stones() -> void:
@@ -415,20 +447,29 @@ func _populate_stones() -> void:
 				col.shape = ss
 				col.position = origin + Vector3(0.0, ss.radius * 0.25, 0.0)
 			_stone_col_body.add_child(col)
+			if grass_ref:
+				grass_ref.register_obstacle(rx, rz, maxf(sx, sz) * 0.56 * sc)
 
 		if transforms.is_empty():
 			continue
-		var stone_mesh := ProceduralAssetFactory.build_stone_mesh(def, 5000 + si * 37)
+		var s_id := str(def.get("id", si))
+		var real_stone := model_lib_ref.load_mesh_from_model("stones", s_id) if model_lib_ref else {}
 		var sm := StandardMaterial3D.new()
 		sm.vertex_color_use_as_albedo = true
 		sm.roughness = float(def.get("roughness", 0.84))
 		sm.metallic = float(def.get("metallic", 0.04))
-		var s_mm := _spawn_mm(stone_root, str(def.get("id", si)), stone_mesh, sm, transforms)
+		var s_mm: MultiMeshInstance3D = null
+		if not real_stone.is_empty():
+			var rm_s: Material = real_stone["material"] as Material
+			s_mm = _spawn_mm(stone_root, "Real_" + s_id, real_stone["mesh"] as Mesh, rm_s if rm_s else sm, transforms, 240.0)
+		else:
+			var stone_mesh := ProceduralAssetFactory.build_stone_mesh(def, 5000 + si * 37)
+			s_mm = _spawn_mm(stone_root, s_id, stone_mesh, sm, transforms, 240.0)
 		if minimap_ref and minimap_ref.has_method("register_multimesh_instances"):
 			minimap_ref.call("register_multimesh_instances", s_mm, Color.html(str(def.get("baseColor", "#80868e"))), 1.3)
 
 		if si % 12 == 11:
-			_report(0.68 + (float(si) / float(total)) * 0.14, "Placing stone colliders (%d/50 types)..." % (si + 1))
+			_report(0.62 + (float(si) / float(total)) * 0.13, "Placing stone colliders (%d/50 types)..." % (si + 1))
 			await get_tree().process_frame
 
 func _populate_details() -> void:
@@ -512,12 +553,20 @@ func _populate_details() -> void:
 					col.shape = cs
 					col.position = Vector3(dx, dy + cs.height * 0.45, dz)
 				_detail_col_body.add_child(col)
+				if grass_ref:
+					grass_ref.register_obstacle(dx, dz, maxf(0.45, dr * 1.15 * sc))
 
 		if transforms.is_empty():
 			continue
-		var det_mesh := ProceduralAssetFactory.build_detail_mesh(def, 9000 + di * 41)
+		var d_id := str(def.get("id", di))
+		var real_det := model_lib_ref.load_mesh_from_model("details", d_id) if model_lib_ref else {}
 		var mat_to_use: Material = leaf_mat if shape in soft_sway_shapes else detail_mat
-		_spawn_mm(detail_root, str(def.get("id", di)), det_mesh, mat_to_use, transforms)
+		if not real_det.is_empty():
+			var rm_d: Material = real_det["material"] as Material
+			_spawn_mm(detail_root, "Real_" + d_id, real_det["mesh"] as Mesh, rm_d if rm_d else mat_to_use, transforms, 155.0)
+		else:
+			var det_mesh := ProceduralAssetFactory.build_detail_mesh(def, 9000 + di * 41)
+			_spawn_mm(detail_root, d_id, det_mesh, mat_to_use, transforms, 155.0)
 
 		if di % 15 == 14:
 			await get_tree().process_frame
@@ -605,7 +654,7 @@ func _spawn_dynamic_physics_props() -> void:
 		rb.add_child(cs)
 		props_root.add_child(rb)
 
-func _spawn_mm(parent_node: Node3D, node_name: String, mesh: Mesh, mat: Material, transforms: Array[Transform3D]) -> MultiMeshInstance3D:
+func _spawn_mm(parent_node: Node3D, node_name: String, mesh: Mesh, mat: Material, transforms: Array[Transform3D], vis_end: float = 0.0) -> MultiMeshInstance3D:
 	var mm := MultiMesh.new()
 	mm.transform_format = MultiMesh.TRANSFORM_3D
 	mm.mesh = mesh
@@ -616,5 +665,9 @@ func _spawn_mm(parent_node: Node3D, node_name: String, mesh: Mesh, mat: Material
 	inst.name = node_name
 	inst.multimesh = mm
 	inst.material_override = mat
+	if vis_end > 0.0:
+		inst.visibility_range_end = vis_end
+		inst.visibility_range_end_margin = 24.0
+		inst.visibility_range_fade_mode = GeometryInstance3D.VISIBILITY_RANGE_FADE_SELF
 	parent_node.add_child(inst)
 	return inst

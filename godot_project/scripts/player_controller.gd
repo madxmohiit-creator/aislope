@@ -24,6 +24,10 @@ const SWIM_ENTER_DEPTH: float = 0.78
 const WADE_ENTER_DEPTH: float = 0.18
 
 @export var mouse_sensitivity: float = 0.0032
+@export var model_library_path: NodePath
+
+var _external_model_root: Node3D = null
+var _external_anim: AnimationPlayer = null
 
 var touch_move: Vector2 = Vector2.ZERO
 var touch_sprint: bool = false
@@ -98,10 +102,40 @@ func _ready() -> void:
 	floor_snap_length = 0.35
 	_build_capsule_collider()
 	_build_female_explorer_rig()
+	_try_mount_real_character_model()
 	_build_fx()
 	_build_spring_camera()
 	var spawn_y := TerrainMath.sample_height(TerrainMath.SPAWN_X, TerrainMath.SPAWN_Z)
 	global_position = Vector3(TerrainMath.SPAWN_X, spawn_y + 0.5, TerrainMath.SPAWN_Z)
+
+func _try_mount_real_character_model() -> void:
+	var lib: ModelLibrary = null
+	if not model_library_path.is_empty():
+		lib = get_node_or_null(model_library_path) as ModelLibrary
+	if lib == null:
+		lib = get_parent().get_node_or_null("ModelLibrary") as ModelLibrary
+	if lib == null:
+		return
+	var scene := lib.load_character_scene("explorer")
+	if scene == null:
+		return
+	var inst := scene.instantiate() as Node3D
+	if inst == null:
+		return
+	_external_model_root = inst
+	add_child(_external_model_root)
+	_external_anim = _find_anim_player(inst)
+	# Hide procedural fallback mesh when a real rigged GLB character is installed
+	_hips_pivot.visible = false
+
+func _find_anim_player(node: Node) -> AnimationPlayer:
+	if node is AnimationPlayer:
+		return node as AnimationPlayer
+	for c in node.get_children():
+		var found := _find_anim_player(c)
+		if found:
+			return found
+	return null
 
 func _build_capsule_collider() -> void:
 	_col_shape = CollisionShape3D.new()
@@ -716,3 +750,30 @@ func _update_human_details_and_animations(delta: float, h_speed: float, sprintin
 	_r_elbow.rotation.x = lerp_angle(_r_elbow.rotation.x, r_el_rx, spd_blend)
 	_l_wrist.rotation.x = lerp_angle(_l_wrist.rotation.x, l_wr_rx, spd_blend)
 	_r_wrist.rotation.x = lerp_angle(_r_wrist.rotation.x, r_wr_rx, spd_blend)
+
+	# Mirror facing & drive AnimationPlayer if a real GLB explorer model is loaded
+	if _external_model_root:
+		_external_model_root.rotation.y = _body_yaw
+		if _external_anim:
+			var clip := _match_external_clip(_anim_state)
+			if not clip.is_empty() and _external_anim.current_animation != clip:
+				_external_anim.play(clip, 0.22)
+
+func _match_external_clip(state_name: String) -> String:
+	var list := _external_anim.get_animation_list()
+	var wanted := state_name.to_lower()
+	for anim_name in list:
+		var low := anim_name.to_lower()
+		if wanted.contains("swim") and low.contains("swim"):
+			return anim_name
+		if wanted.contains("crouch") and (low.contains("crouch") or low.contains("sneak")):
+			return anim_name
+		if wanted.contains("jump") and low.contains("jump"):
+			return anim_name
+		if (wanted.contains("sprint") or wanted.contains("jog")) and (low.contains("run") or low.contains("sprint")):
+			return anim_name
+		if wanted.contains("walk") and low.contains("walk"):
+			return anim_name
+		if wanted == "idle" and low.contains("idle"):
+			return anim_name
+	return list[0] if not list.is_empty() else ""

@@ -53,49 +53,30 @@ static func _value_noise(x: float, z: float, seed_v: int) -> float:
 	return lerpf(lerpf(a, b, ux), lerpf(c, d, ux), uz) * 2.0 - 1.0
 
 static func fbm(x: float, z: float, octaves: int, seed_v: int) -> float:
-	var sum := 0.0
-	var amp := 0.5
-	var freq := 1.0
-	var norm := 0.0
-	for i in range(octaves):
-		sum += _value_noise(x * freq, z * freq, seed_v + i * 97) * amp
-		norm += amp
-		amp *= 0.5
-		freq *= 2.03
-	return sum / norm
+	return ProceduralNoise.fbm2(x, z, octaves, seed_v)
 
 static func ridged_fbm(x: float, z: float, octaves: int, seed_v: int) -> float:
-	var sum := 0.0
-	var amp := 0.55
-	var freq := 1.0
-	var weight := 1.0
-	var norm := 0.0
-	for i in range(octaves):
-		var n := 1.0 - absf(_value_noise(x * freq, z * freq, seed_v + i * 131))
-		n = n * n * weight
-		weight = clampf(n * 1.65, 0.15, 1.0)
-		sum += n * amp
-		norm += amp
-		amp *= 0.5
-		freq *= 2.12
-	return sum / norm
+	return ProceduralNoise.ridged2(x, z, octaves, seed_v)
 
 static func distance_to_lake(x: float, z: float) -> float:
 	return Vector2((x - LAKE_CENTER_X) / 1.18, (z - LAKE_CENTER_Z) / 0.90).length()
 
 static func sample_height(x: float, z: float) -> float:
-	var broad := fbm(x * 0.0038, z * 0.0038, 4, 307)
-	var medium := fbm(x * 0.011, z * 0.011, 4, 619)
-	var fine := fbm(x * 0.032, z * 0.032, 3, 911)
+	# Multi-layered procedural noise: domain-warped fBm, billow hills, ridged peaks & cellular crags
+	var broad := ProceduralNoise.warped_fbm2(x * 0.0038, z * 0.0038, 0.72, 4, 307)
+	var rolling := ProceduralNoise.billow2(x * 0.0062, z * 0.0062, 3, 503)
+	var medium := ProceduralNoise.warped_fbm2(x * 0.011, z * 0.011, 0.45, 4, 619)
+	var fine := ProceduralNoise.fbm2(x * 0.032, z * 0.032, 3, 911)
+	var strata_cell := ProceduralNoise.cellular2(x * 0.016, z * 0.016, 1777)
 
 	var north := _smoothstep(45.0, -255.0, z)
 	var ring := _smoothstep(135.0, 345.0, Vector2(x * 0.96, z - 8.0).length())
-	var ridged := ridged_fbm(x * 0.0068, z * 0.0068, 5, 1217)
-	var crag := ridged_fbm(x * 0.018, z * 0.018, 3, 1543)
+	var ridged := ProceduralNoise.ridged2(x * 0.0068, z * 0.0068, 5, 1217)
+	var crag := ProceduralNoise.ridged2(x * 0.018, z * 0.018, 3, 1543)
 
-	var h := 19.2 + broad * 15.0 + medium * 5.8 + fine * 1.35
-	h += pow(north, 1.38) * (30.0 + ridged * 86.0 + crag * 18.0)
-	h += pow(ring, 1.28) * (26.0 + ridged * 64.0 + crag * 14.0)
+	var h := 19.2 + broad * 14.5 + rolling * 3.8 + medium * 5.4 + fine * 1.35
+	h += pow(north, 1.38) * (30.0 + ridged * 84.0 + crag * 18.0 + (1.0 - strata_cell) * 7.5)
+	h += pow(ring, 1.28) * (26.0 + ridged * 62.0 + crag * 14.0)
 
 	# Mount Valen (NE glacier peak) & Mount Solis (NW glacier peak)
 	h += exp(-((x - 132.0) * (x - 132.0) + (z + 218.0) * (z + 218.0)) / 6800.0) * 96.0
