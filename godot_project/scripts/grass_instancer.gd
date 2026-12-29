@@ -54,10 +54,10 @@ func _prepare_grass_meshes(model_lib: ModelLibrary) -> void:
 	wind_mat.shader = preload("res://shaders/foliage_wind.gdshader")
 
 	var defs := [
-		{ "id": "grass_01", "height": 0.62, "blades": 7, "spread": 0.28, "width": 0.11, "c_bot": Color(0.18, 0.34, 0.14), "c_top": Color(0.46, 0.68, 0.28) },
-		{ "id": "grass_02", "height": 0.78, "blades": 6, "spread": 0.26, "width": 0.09, "c_bot": Color(0.36, 0.34, 0.14), "c_top": Color(0.76, 0.68, 0.30) },
-		{ "id": "grass_03", "height": 0.56, "blades": 7, "spread": 0.32, "width": 0.13, "c_bot": Color(0.12, 0.26, 0.15), "c_top": Color(0.30, 0.54, 0.26) },
-		{ "id": "grass_04", "height": 0.40, "blades": 6, "spread": 0.22, "width": 0.09, "c_bot": Color(0.34, 0.40, 0.30), "c_top": Color(0.68, 0.74, 0.58) },
+		{ "id": "grass_01", "height": 0.68, "blades": 11, "spread": 0.32, "width": 0.12, "c_bot": Color(0.16, 0.30, 0.12), "c_top": Color(0.48, 0.72, 0.28) },
+		{ "id": "grass_02", "height": 0.86, "blades": 10, "spread": 0.30, "width": 0.10, "c_bot": Color(0.32, 0.30, 0.12), "c_top": Color(0.80, 0.72, 0.32) },
+		{ "id": "grass_03", "height": 0.62, "blades": 12, "spread": 0.36, "width": 0.14, "c_bot": Color(0.10, 0.24, 0.13), "c_top": Color(0.30, 0.56, 0.26) },
+		{ "id": "grass_04", "height": 0.44, "blades": 10, "spread": 0.24, "width": 0.095, "c_bot": Color(0.30, 0.36, 0.26), "c_top": Color(0.68, 0.75, 0.56) },
 	]
 
 	for i in range(defs.size()):
@@ -78,46 +78,67 @@ func _build_curved_clump_mesh(blades: int, h: float, spread: float, width: float
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)
 
 	for bi in range(blades):
-		var yaw := (float(bi) / float(blades)) * TAU + rng.randf_range(-0.3, 0.3)
+		var yaw := (float(bi) / float(blades)) * TAU + rng.randf_range(-0.32, 0.32)
 		var dir := Vector3(cos(yaw), 0.0, sin(yaw))
 		var side := Vector3(-sin(yaw), 0.0, cos(yaw))
-		var base := dir * rng.randf_range(0.02, spread)
-		var bh := h * rng.randf_range(0.68, 1.25)
-		var bw := width * rng.randf_range(0.85, 1.18)
-		var lean := rng.randf_range(0.14, 0.36)
+		var ring_t := float(bi % 3) / 2.0
+		var base := dir * (spread * lerpf(0.20, 1.0, ring_t))
+		var bh := h * lerpf(0.62, 1.24, 1.0 - ring_t * 0.35) * rng.randf_range(0.84, 1.16)
+		var bw := width * rng.randf_range(0.85, 1.20)
+		var lean := rng.randf_range(0.14, 0.42) * lerpf(0.55, 1.15, ring_t)
 
-		# 3-segment gracefully arched blade (bottom -> mid -> upper -> tapered tip)
+		# V-folded spine offset creates a realistic central crease catching sunlight differently
+		var crease := dir * (bw * 0.22)
 		var p0 := base
-		var p1 := base + Vector3(0.0, bh * 0.38, 0.0) + dir * (lean * 0.18)
-		var p2 := base + Vector3(0.0, bh * 0.72, 0.0) + dir * (lean * 0.56)
+		var p1 := base + Vector3(0.0, bh * 0.34, 0.0) + dir * (lean * 0.14)
+		var p2 := base + Vector3(0.0, bh * 0.68, 0.0) + dir * (lean * 0.50)
 		var tip := base + Vector3(0.0, bh, 0.0) + dir * lean
 
 		var s0 := side * (bw * 0.50)
 		var s1 := side * (bw * 0.38)
 		var s2 := side * (bw * 0.20)
-		var c1 := c_bot.lerp(c_top, 0.42)
+		var c1 := c_bot.lerp(c_top, 0.40)
 		var c2 := c_bot.lerp(c_top, 0.78)
-		var n := Vector3(0.0, 0.65, 0.0) + dir * 0.75
-		n = n.normalized()
+		var n_l := (Vector3(0.0, 0.62, 0.0) + dir * 0.62 - side * 0.42).normalized()
+		var n_r := (Vector3(0.0, 0.62, 0.0) + dir * 0.62 + side * 0.42).normalized()
 
-		# Seg 0 -> 1
-		st.set_normal(n); st.set_color(c_bot); st.add_vertex(p0 - s0)
-		st.set_normal(n); st.set_color(c_bot); st.add_vertex(p0 + s0)
-		st.set_normal(n); st.set_color(c1); st.add_vertex(p1 + s1)
-		st.set_normal(n); st.set_color(c_bot); st.add_vertex(p0 - s0)
-		st.set_normal(n); st.set_color(c1); st.add_vertex(p1 + s1)
-		st.set_normal(n); st.set_color(c1); st.add_vertex(p1 - s1)
-		# Seg 1 -> 2
-		st.set_normal(n); st.set_color(c1); st.add_vertex(p1 - s1)
-		st.set_normal(n); st.set_color(c1); st.add_vertex(p1 + s1)
-		st.set_normal(n); st.set_color(c2); st.add_vertex(p2 + s2)
-		st.set_normal(n); st.set_color(c1); st.add_vertex(p1 - s1)
-		st.set_normal(n); st.set_color(c2); st.add_vertex(p2 + s2)
-		st.set_normal(n); st.set_color(c2); st.add_vertex(p2 - s2)
-		# Upper taper to tip
-		st.set_normal(n); st.set_color(c2); st.add_vertex(p2 - s2)
-		st.set_normal(n); st.set_color(c2); st.add_vertex(p2 + s2)
-		st.set_normal(n); st.set_color(c_top); st.add_vertex(tip)
+		# Left V-facet (0->1->2->tip)
+		st.set_normal(n_l); st.set_color(c_bot); st.add_vertex(p0 - s0)
+		st.set_normal(n_l); st.set_color(c_bot); st.add_vertex(p0 + crease)
+		st.set_normal(n_l); st.set_color(c1); st.add_vertex(p1 + crease * 0.8)
+		st.set_normal(n_l); st.set_color(c_bot); st.add_vertex(p0 - s0)
+		st.set_normal(n_l); st.set_color(c1); st.add_vertex(p1 + crease * 0.8)
+		st.set_normal(n_l); st.set_color(c1); st.add_vertex(p1 - s1)
+
+		st.set_normal(n_l); st.set_color(c1); st.add_vertex(p1 - s1)
+		st.set_normal(n_l); st.set_color(c1); st.add_vertex(p1 + crease * 0.8)
+		st.set_normal(n_l); st.set_color(c2); st.add_vertex(p2 + crease * 0.45)
+		st.set_normal(n_l); st.set_color(c1); st.add_vertex(p1 - s1)
+		st.set_normal(n_l); st.set_color(c2); st.add_vertex(p2 + crease * 0.45)
+		st.set_normal(n_l); st.set_color(c2); st.add_vertex(p2 - s2)
+
+		st.set_normal(n_l); st.set_color(c2); st.add_vertex(p2 - s2)
+		st.set_normal(n_l); st.set_color(c2); st.add_vertex(p2 + crease * 0.45)
+		st.set_normal(n_l); st.set_color(c_top); st.add_vertex(tip)
+
+		# Right V-facet (0->1->2->tip)
+		st.set_normal(n_r); st.set_color(c_bot); st.add_vertex(p0 + crease)
+		st.set_normal(n_r); st.set_color(c_bot); st.add_vertex(p0 + s0)
+		st.set_normal(n_r); st.set_color(c1); st.add_vertex(p1 + s1)
+		st.set_normal(n_r); st.set_color(c_bot); st.add_vertex(p0 + crease)
+		st.set_normal(n_r); st.set_color(c1); st.add_vertex(p1 + s1)
+		st.set_normal(n_r); st.set_color(c1); st.add_vertex(p1 + crease * 0.8)
+
+		st.set_normal(n_r); st.set_color(c1); st.add_vertex(p1 + crease * 0.8)
+		st.set_normal(n_r); st.set_color(c1); st.add_vertex(p1 + s1)
+		st.set_normal(n_r); st.set_color(c2); st.add_vertex(p2 + s2)
+		st.set_normal(n_r); st.set_color(c1); st.add_vertex(p1 + crease * 0.8)
+		st.set_normal(n_r); st.set_color(c2); st.add_vertex(p2 + s2)
+		st.set_normal(n_r); st.set_color(c2); st.add_vertex(p2 + crease * 0.45)
+
+		st.set_normal(n_r); st.set_color(c2); st.add_vertex(p2 + crease * 0.45)
+		st.set_normal(n_r); st.set_color(c2); st.add_vertex(p2 + s2)
+		st.set_normal(n_r); st.set_color(c_top); st.add_vertex(tip)
 
 	return st.commit()
 
@@ -174,7 +195,7 @@ func populate_smart_grass(model_lib: ModelLibrary, on_progress: Callable = Calla
 
 	var span := FIELD_HALF_SIZE * 2.0
 	var chunk_sz := span / float(CHUNKS_PER_SIDE)
-	var attempts_per_chunk := 620
+	var attempts_per_chunk := 820
 	var total_chunks := CHUNKS_PER_SIDE * CHUNKS_PER_SIDE
 	var total_placed := 0
 	var chunk_idx := 0

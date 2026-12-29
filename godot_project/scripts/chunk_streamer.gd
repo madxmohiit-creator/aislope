@@ -112,7 +112,14 @@ func _build_async() -> void:
 	print("Highvale World Ready: 50 trees, 50 stones, 50 details, %d smart grass clumps, real models=%s" % [grass_count, str(real_counts)])
 
 func _build_terrain() -> void:
-	var segs: int = 160
+	_report(0.12, "Generating PBR height, normal, roughness & AO maps...")
+	var grass_pbr := PBRTextureGenerator.build_material_set("grass", 128)
+	var rock_pbr := PBRTextureGenerator.build_material_set("rock", 128)
+	var snow_pbr := PBRTextureGenerator.build_material_set("snow", 128)
+	var sand_pbr := PBRTextureGenerator.build_material_set("sand", 128)
+	var world_ao_tex := PBRTextureGenerator.bake_world_ao_and_height_map(192)
+
+	var segs: int = 216
 	var span: float = TerrainMath.WORLD_HALF_SIZE * 2.0
 	var st := SurfaceTool.new()
 	st.begin(Mesh.PRIMITIVE_TRIANGLES)
@@ -127,32 +134,53 @@ func _build_terrain() -> void:
 			heights[gz * (segs + 1) + gx] = TerrainMath.sample_height(vx, vz)
 
 	for gz in range(segs):
+		var v0 := float(gz) / float(segs)
+		var v1 := float(gz + 1) / float(segs)
 		for gx in range(segs):
+			var u0 := float(gx) / float(segs)
+			var u1 := float(gx + 1) / float(segs)
 			var i00 := gz * (segs + 1) + gx
 			var i10 := i00 + 1
 			var i01 := i00 + (segs + 1)
 			var i11 := i01 + 1
 
-			var x0 := float(gx) / float(segs) * span - TerrainMath.WORLD_HALF_SIZE
-			var x1 := float(gx + 1) / float(segs) * span - TerrainMath.WORLD_HALF_SIZE
-			var z0 := float(gz) / float(segs) * span - TerrainMath.WORLD_HALF_SIZE
-			var z1 := float(gz + 1) / float(segs) * span - TerrainMath.WORLD_HALF_SIZE
+			var x0 := u0 * span - TerrainMath.WORLD_HALF_SIZE
+			var x1 := u1 * span - TerrainMath.WORLD_HALF_SIZE
+			var z0 := v0 * span - TerrainMath.WORLD_HALF_SIZE
+			var z1 := v1 * span - TerrainMath.WORLD_HALF_SIZE
 
-			_emit_vertex(st, x0, heights[i00], z0)
-			_emit_vertex(st, x1, heights[i10], z0)
-			_emit_vertex(st, x0, heights[i01], z1)
+			_emit_vertex(st, x0, heights[i00], z0, u0 * 24.0, v0 * 24.0)
+			_emit_vertex(st, x1, heights[i10], z0, u1 * 24.0, v0 * 24.0)
+			_emit_vertex(st, x0, heights[i01], z1, u0 * 24.0, v1 * 24.0)
 
-			_emit_vertex(st, x1, heights[i10], z0)
-			_emit_vertex(st, x1, heights[i11], z1)
-			_emit_vertex(st, x0, heights[i01], z1)
+			_emit_vertex(st, x1, heights[i10], z0, u1 * 24.0, v0 * 24.0)
+			_emit_vertex(st, x1, heights[i11], z1, u1 * 24.0, v1 * 24.0)
+			_emit_vertex(st, x0, heights[i01], z1, u0 * 24.0, v1 * 24.0)
 
 	st.generate_normals()
+	st.generate_tangents()
 	var arr_mesh := st.commit()
 
 	var terrain_mat := ShaderMaterial.new()
 	terrain_mat.shader = preload("res://shaders/terrain_triplanar.gdshader")
 	terrain_mat.set_shader_parameter("snow_line_y", 74.0)
 	terrain_mat.set_shader_parameter("water_level_y", TerrainMath.WATER_LEVEL)
+	terrain_mat.set_shader_parameter("world_half_size", TerrainMath.WORLD_HALF_SIZE)
+	terrain_mat.set_shader_parameter("tex_scale", 0.14)
+	terrain_mat.set_shader_parameter("normal_strength", 1.15)
+	terrain_mat.set_shader_parameter("grass_albedo", grass_pbr["albedo"])
+	terrain_mat.set_shader_parameter("grass_normal", grass_pbr["normal"])
+	terrain_mat.set_shader_parameter("grass_orm", grass_pbr["orm"])
+	terrain_mat.set_shader_parameter("rock_albedo", rock_pbr["albedo"])
+	terrain_mat.set_shader_parameter("rock_normal", rock_pbr["normal"])
+	terrain_mat.set_shader_parameter("rock_orm", rock_pbr["orm"])
+	terrain_mat.set_shader_parameter("snow_albedo", snow_pbr["albedo"])
+	terrain_mat.set_shader_parameter("snow_normal", snow_pbr["normal"])
+	terrain_mat.set_shader_parameter("snow_orm", snow_pbr["orm"])
+	terrain_mat.set_shader_parameter("sand_albedo", sand_pbr["albedo"])
+	terrain_mat.set_shader_parameter("sand_normal", sand_pbr["normal"])
+	terrain_mat.set_shader_parameter("sand_orm", sand_pbr["orm"])
+	terrain_mat.set_shader_parameter("world_ao_map", world_ao_tex)
 
 	var mesh_inst := MeshInstance3D.new()
 	mesh_inst.name = "EmeraldBasinTerrain"
@@ -170,7 +198,7 @@ func _build_terrain() -> void:
 	body.add_child(col)
 	add_child(body)
 
-func _emit_vertex(st: SurfaceTool, x: float, y: float, z: float) -> void:
+func _emit_vertex(st: SurfaceTool, x: float, y: float, z: float, u: float, v: float) -> void:
 	var n := TerrainMath.sample_normal(x, z, 2.2)
 	var slope := rad_to_deg(acos(clampf(n.y, -1.0, 1.0)))
 	var col := Color(0.28, 0.45, 0.21)
@@ -188,6 +216,7 @@ func _emit_vertex(st: SurfaceTool, x: float, y: float, z: float) -> void:
 		col = col.lerp(Color(0.37, 0.39, 0.43), clampf((slope - 27.0) / 18.0, 0.0, 1.0))
 	if y >= 72.0 and slope < 64.0:
 		col = col.lerp(Color(0.88, 0.92, 0.96), clampf((y - 72.0) / 18.0, 0.0, 1.0))
+	st.set_uv(Vector2(u, v))
 	st.set_color(col)
 	st.add_vertex(Vector3(x, y, z))
 
