@@ -1,7 +1,7 @@
 class_name TouchControls
 extends Control
 
-## Multi-touch virtual thumbstick, Sprint toggle, and Jump button for Android (.apk).
+## Multi-touch virtual thumbstick, Sprint toggle, Crouch toggle, and Jump button for Android (.apk).
 ## Automatically shown on mobile devices and toggleable on Windows desktop.
 
 @export var player_path: NodePath
@@ -15,6 +15,7 @@ var _stick_touch_id: int = -1
 var _stick_origin: Vector2 = Vector2.ZERO
 var _stick_vec: Vector2 = Vector2.ZERO
 var _sprint_active: bool = false
+var _crouch_active: bool = false
 var _font: Font = null
 
 func _ready() -> void:
@@ -35,10 +36,13 @@ func _update_layout() -> void:
 	queue_redraw()
 
 func _jump_center() -> Vector2:
-	return Vector2(size.x - 86.0, maxf(180.0, size.y - 118.0))
+	return Vector2(size.x - 86.0, maxf(180.0, size.y - 122.0))
 
 func _sprint_center() -> Vector2:
-	return Vector2(size.x - 166.0, maxf(180.0, size.y - 88.0))
+	return Vector2(size.x - 166.0, maxf(180.0, size.y - 90.0))
+
+func _crouch_center() -> Vector2:
+	return Vector2(size.x - 94.0, maxf(180.0, size.y - 204.0))
 
 func _input(event: InputEvent) -> void:
 	if not visible:
@@ -55,6 +59,13 @@ func _input(event: InputEvent) -> void:
 				_sprint_active = not _sprint_active
 				if _player:
 					_player.set("touch_sprint", _sprint_active)
+				queue_redraw()
+				get_viewport().set_input_as_handled()
+				return
+			if pos.distance_to(_crouch_center()) <= ACTION_BTN_R * 0.85 + 10.0:
+				_crouch_active = not _crouch_active
+				if _player:
+					_player.set("touch_crouch", _crouch_active)
 				queue_redraw()
 				get_viewport().set_input_as_handled()
 				return
@@ -102,3 +113,11 @@ func _draw() -> void:
 	draw_arc(sc, ACTION_BTN_R * 0.82, 0.0, TAU, 28, Color(0.82, 0.90, 0.96, 0.58), 1.8)
 	if _font:
 		draw_string(_font, sc + Vector2(-15.0, 4.0), "RUN", HORIZONTAL_ALIGNMENT_LEFT, -1, 12, Color(1, 1, 1, 0.95))
+
+	# Crouch toggle
+	var cc := _crouch_center()
+	var c_col := Color(0.68, 0.44, 0.18, 0.76) if _crouch_active else Color(0.10, 0.14, 0.18, 0.58)
+	draw_circle(cc, ACTION_BTN_R * 0.80, c_col)
+	draw_arc(cc, ACTION_BTN_R * 0.80, 0.0, TAU, 28, Color(0.88, 0.90, 0.94, 0.58), 1.8)
+	if _font:
+		draw_string(_font, cc + Vector2(-21.0, 4.0), "DUCK", HORIZONTAL_ALIGNMENT_LEFT, -1, 11, Color(1, 1, 1, 0.95))

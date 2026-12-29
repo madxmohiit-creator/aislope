@@ -1,5227 +1,2558 @@
 {
-  "flora": [
-    {
-      "id": "flora_001",
-      "name": "Ancient Douglas Fir",
-      "category": "tree",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 18.7,
-      "heightMaxM": 35.7,
-      "crownSpreadM": 7.7,
-      "colorHex": "#26412f",
-      "maxSlopeDeg": 36,
-      "moistureMin": 0.35,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_002",
-      "name": "Highland Douglas Fir",
-      "category": "tree",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 20.9,
-      "heightMaxM": 39.9,
-      "crownSpreadM": 8.2,
-      "colorHex": "#2b4a34",
-      "maxSlopeDeg": 36,
-      "moistureMin": 0.35,
-      "densityWeight": 0.8,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_003",
-      "name": "Wind-Bent Douglas Fir",
-      "category": "tree",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 23.1,
-      "heightMaxM": 44.1,
-      "crownSpreadM": 8.7,
-      "colorHex": "#213829",
-      "maxSlopeDeg": 36,
-      "moistureMin": 0.35,
-      "densityWeight": 1,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_004",
-      "name": "Moss-Laden Douglas Fir",
-      "category": "tree",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 25.3,
-      "heightMaxM": 48.3,
-      "crownSpreadM": 9.2,
-      "colorHex": "#315239",
-      "maxSlopeDeg": 36,
-      "moistureMin": 0.35,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_005",
-      "name": "Ancient Sitka Spruce",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "temperate_forest"
-      ],
-      "heightMinM": 17,
-      "heightMaxM": 32.3,
-      "crownSpreadM": 6.8,
-      "colorHex": "#243f35",
-      "maxSlopeDeg": 38,
-      "moistureMin": 0.45,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_006",
-      "name": "Highland Sitka Spruce",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "temperate_forest"
-      ],
-      "heightMinM": 19,
-      "heightMaxM": 36.1,
-      "crownSpreadM": 7.2,
-      "colorHex": "#2a4a3d",
-      "maxSlopeDeg": 38,
-      "moistureMin": 0.45,
-      "densityWeight": 0.8,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_007",
-      "name": "Wind-Bent Sitka Spruce",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "temperate_forest"
-      ],
-      "heightMinM": 21,
-      "heightMaxM": 39.9,
-      "crownSpreadM": 7.7,
-      "colorHex": "#1f362d",
-      "maxSlopeDeg": 38,
-      "moistureMin": 0.45,
-      "densityWeight": 1,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_008",
-      "name": "Moss-Laden Sitka Spruce",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "temperate_forest"
-      ],
-      "heightMinM": 23,
-      "heightMaxM": 43.7,
-      "crownSpreadM": 8.1,
-      "colorHex": "#315244",
-      "maxSlopeDeg": 38,
-      "moistureMin": 0.45,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_009",
-      "name": "Ancient Alpine Larch",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 9.3,
-      "heightMaxM": 17.8,
-      "crownSpreadM": 5,
-      "colorHex": "#5b6f38",
-      "maxSlopeDeg": 42,
-      "moistureMin": 0.25,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_010",
-      "name": "Highland Alpine Larch",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 10.4,
-      "heightMaxM": 19.9,
-      "crownSpreadM": 5.3,
-      "colorHex": "#6b7e3e",
-      "maxSlopeDeg": 42,
-      "moistureMin": 0.25,
-      "densityWeight": 0.8,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_011",
-      "name": "Wind-Bent Alpine Larch",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 11.6,
-      "heightMaxM": 22.1,
-      "crownSpreadM": 5.6,
-      "colorHex": "#827c36",
-      "maxSlopeDeg": 42,
-      "moistureMin": 0.25,
-      "densityWeight": 1,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_012",
-      "name": "Moss-Laden Alpine Larch",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 12.6,
-      "heightMaxM": 24.1,
-      "crownSpreadM": 5.9,
-      "colorHex": "#4a5f31",
-      "maxSlopeDeg": 42,
-      "moistureMin": 0.25,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_013",
-      "name": "Ancient Red Cedar",
-      "category": "tree",
-      "biomes": [
-        "temperate_forest",
-        "lake_shore"
-      ],
-      "heightMinM": 15.3,
-      "heightMaxM": 28.9,
-      "crownSpreadM": 7.2,
-      "colorHex": "#2c4a32",
-      "maxSlopeDeg": 32,
-      "moistureMin": 0.5,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_014",
-      "name": "Highland Red Cedar",
-      "category": "tree",
-      "biomes": [
-        "temperate_forest",
-        "lake_shore"
-      ],
-      "heightMinM": 17.1,
-      "heightMaxM": 32.3,
-      "crownSpreadM": 7.7,
-      "colorHex": "#26422c",
-      "maxSlopeDeg": 32,
-      "moistureMin": 0.5,
-      "densityWeight": 0.8,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_015",
-      "name": "Wind-Bent Red Cedar",
-      "category": "tree",
-      "biomes": [
-        "temperate_forest",
-        "lake_shore"
-      ],
-      "heightMinM": 18.9,
-      "heightMaxM": 35.7,
-      "crownSpreadM": 8.2,
-      "colorHex": "#335436",
-      "maxSlopeDeg": 32,
-      "moistureMin": 0.5,
-      "densityWeight": 1,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_016",
-      "name": "Moss-Laden Red Cedar",
-      "category": "tree",
-      "biomes": [
-        "temperate_forest",
-        "lake_shore"
-      ],
-      "heightMinM": 20.7,
-      "heightMaxM": 39.1,
-      "crownSpreadM": 8.6,
-      "colorHex": "#3d5832",
-      "maxSlopeDeg": 32,
-      "moistureMin": 0.5,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_017",
-      "name": "Ancient Mountain Pine",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 7.6,
-      "heightMaxM": 15.3,
-      "crownSpreadM": 5.6,
-      "colorHex": "#2d4633",
-      "maxSlopeDeg": 46,
-      "moistureMin": 0.2,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_018",
-      "name": "Highland Mountain Pine",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 8.5,
-      "heightMaxM": 17.1,
-      "crownSpreadM": 6,
-      "colorHex": "#365038",
-      "maxSlopeDeg": 46,
-      "moistureMin": 0.2,
-      "densityWeight": 0.8,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_019",
-      "name": "Wind-Bent Mountain Pine",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 9.5,
-      "heightMaxM": 18.9,
-      "crownSpreadM": 6.3,
-      "colorHex": "#253b2b",
-      "maxSlopeDeg": 46,
-      "moistureMin": 0.2,
-      "densityWeight": 1,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_020",
-      "name": "Moss-Laden Mountain Pine",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 10.3,
-      "heightMaxM": 20.7,
-      "crownSpreadM": 6.7,
-      "colorHex": "#415a3f",
-      "maxSlopeDeg": 46,
-      "moistureMin": 0.2,
-      "densityWeight": 0.6,
-      "archetype": "conifer"
-    },
-    {
-      "id": "flora_021",
-      "name": "Ancient Valley Oak",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest"
-      ],
-      "heightMinM": 11.9,
-      "heightMaxM": 22.1,
-      "crownSpreadM": 11.7,
-      "colorHex": "#4a6b32",
-      "maxSlopeDeg": 24,
-      "moistureMin": 0.3,
-      "densityWeight": 0.6,
-      "archetype": "broadleaf"
-    },
-    {
-      "id": "flora_022",
-      "name": "Highland Valley Oak",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest"
-      ],
-      "heightMinM": 13.3,
-      "heightMaxM": 24.7,
-      "crownSpreadM": 12.5,
-      "colorHex": "#577838",
-      "maxSlopeDeg": 24,
-      "moistureMin": 0.3,
-      "densityWeight": 0.8,
-      "archetype": "broadleaf"
-    },
-    {
-      "id": "flora_023",
-      "name": "Wind-Bent Valley Oak",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest"
-      ],
-      "heightMinM": 14.7,
-      "heightMaxM": 27.3,
-      "crownSpreadM": 13.3,
-      "colorHex": "#3f5f2b",
-      "maxSlopeDeg": 24,
-      "moistureMin": 0.3,
-      "densityWeight": 1,
-      "archetype": "broadleaf"
-    },
-    {
-      "id": "flora_024",
-      "name": "Moss-Laden Valley Oak",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest"
-      ],
-      "heightMinM": 16.1,
-      "heightMaxM": 29.9,
-      "crownSpreadM": 14,
-      "colorHex": "#698039",
-      "maxSlopeDeg": 24,
-      "moistureMin": 0.3,
-      "densityWeight": 0.6,
-      "archetype": "broadleaf"
-    },
-    {
-      "id": "flora_025",
-      "name": "Ancient Silver Birch",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore",
-        "temperate_forest"
-      ],
-      "heightMinM": 8.5,
-      "heightMaxM": 16.1,
-      "crownSpreadM": 5.9,
-      "colorHex": "#62833c",
-      "maxSlopeDeg": 26,
-      "moistureMin": 0.4,
-      "densityWeight": 0.6,
-      "archetype": "birch"
-    },
-    {
-      "id": "flora_026",
-      "name": "Highland Silver Birch",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore",
-        "temperate_forest"
-      ],
-      "heightMinM": 9.5,
-      "heightMaxM": 18.1,
-      "crownSpreadM": 6.2,
-      "colorHex": "#749141",
-      "maxSlopeDeg": 26,
-      "moistureMin": 0.4,
-      "densityWeight": 0.8,
-      "archetype": "birch"
-    },
-    {
-      "id": "flora_027",
-      "name": "Wind-Bent Silver Birch",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore",
-        "temperate_forest"
-      ],
-      "heightMinM": 10.5,
-      "heightMaxM": 19.9,
-      "crownSpreadM": 6.6,
-      "colorHex": "#8ba046",
-      "maxSlopeDeg": 26,
-      "moistureMin": 0.4,
-      "densityWeight": 1,
-      "archetype": "birch"
-    },
-    {
-      "id": "flora_028",
-      "name": "Moss-Laden Silver Birch",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore",
-        "temperate_forest"
-      ],
-      "heightMinM": 11.5,
-      "heightMaxM": 21.8,
-      "crownSpreadM": 7,
-      "colorHex": "#567537",
-      "maxSlopeDeg": 26,
-      "moistureMin": 0.4,
-      "densityWeight": 0.6,
-      "archetype": "birch"
-    },
-    {
-      "id": "flora_029",
-      "name": "Ancient River Alder",
-      "category": "tree",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 6.8,
-      "heightMaxM": 13.6,
-      "crownSpreadM": 5.4,
-      "colorHex": "#446936",
-      "maxSlopeDeg": 20,
-      "moistureMin": 0.6,
-      "densityWeight": 0.6,
-      "archetype": "broadleaf"
-    },
-    {
-      "id": "flora_030",
-      "name": "Highland River Alder",
-      "category": "tree",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 7.6,
-      "heightMaxM": 15.2,
-      "crownSpreadM": 5.8,
-      "colorHex": "#4f753d",
-      "maxSlopeDeg": 20,
-      "moistureMin": 0.6,
-      "densityWeight": 0.8,
-      "archetype": "broadleaf"
-    },
-    {
-      "id": "flora_031",
-      "name": "Wind-Bent River Alder",
-      "category": "tree",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 8.4,
-      "heightMaxM": 16.8,
-      "crownSpreadM": 6.1,
-      "colorHex": "#3b5c2f",
-      "maxSlopeDeg": 20,
-      "moistureMin": 0.6,
-      "densityWeight": 1,
-      "archetype": "broadleaf"
-    },
-    {
-      "id": "flora_032",
-      "name": "Moss-Laden River Alder",
-      "category": "tree",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 9.2,
-      "heightMaxM": 18.4,
-      "crownSpreadM": 6.5,
-      "colorHex": "#5a8042",
-      "maxSlopeDeg": 20,
-      "moistureMin": 0.6,
-      "densityWeight": 0.6,
-      "archetype": "broadleaf"
-    },
-    {
-      "id": "flora_033",
-      "name": "Ancient Quaking Aspen",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 9.3,
-      "heightMaxM": 18.7,
-      "crownSpreadM": 6.1,
-      "colorHex": "#7b933f",
-      "maxSlopeDeg": 28,
-      "moistureMin": 0.35,
-      "densityWeight": 0.6,
-      "archetype": "birch"
-    },
-    {
-      "id": "flora_034",
-      "name": "Highland Quaking Aspen",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 10.4,
-      "heightMaxM": 20.9,
-      "crownSpreadM": 6.5,
-      "colorHex": "#8d9e44",
-      "maxSlopeDeg": 28,
-      "moistureMin": 0.35,
-      "densityWeight": 0.8,
-      "archetype": "birch"
-    },
-    {
-      "id": "flora_035",
-      "name": "Wind-Bent Quaking Aspen",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 11.6,
-      "heightMaxM": 23.1,
-      "crownSpreadM": 6.9,
-      "colorHex": "#a89f43",
-      "maxSlopeDeg": 28,
-      "moistureMin": 0.35,
-      "densityWeight": 1,
-      "archetype": "birch"
-    },
-    {
-      "id": "flora_036",
-      "name": "Moss-Laden Quaking Aspen",
-      "category": "tree",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 12.6,
-      "heightMaxM": 25.3,
-      "crownSpreadM": 7.3,
-      "colorHex": "#67823a",
-      "maxSlopeDeg": 28,
-      "moistureMin": 0.35,
-      "densityWeight": 0.6,
-      "archetype": "birch"
-    },
-    {
-      "id": "flora_037",
-      "name": "Ancient Snag Deadwood",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "cave_mouth"
-      ],
-      "heightMinM": 6,
-      "heightMaxM": 13.6,
-      "crownSpreadM": 3.1,
-      "colorHex": "#5b5248",
-      "maxSlopeDeg": 44,
-      "moistureMin": 0.1,
-      "densityWeight": 0.6,
-      "archetype": "deadwood"
-    },
-    {
-      "id": "flora_038",
-      "name": "Highland Snag Deadwood",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "cave_mouth"
-      ],
-      "heightMinM": 6.6,
-      "heightMaxM": 15.2,
-      "crownSpreadM": 3.3,
-      "colorHex": "#4e463d",
-      "maxSlopeDeg": 44,
-      "moistureMin": 0.1,
-      "densityWeight": 0.8,
-      "archetype": "deadwood"
-    },
-    {
-      "id": "flora_039",
-      "name": "Wind-Bent Snag Deadwood",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "cave_mouth"
-      ],
-      "heightMinM": 7.4,
-      "heightMaxM": 16.8,
-      "crownSpreadM": 3.5,
-      "colorHex": "#695e52",
-      "maxSlopeDeg": 44,
-      "moistureMin": 0.1,
-      "densityWeight": 1,
-      "archetype": "deadwood"
-    },
-    {
-      "id": "flora_040",
-      "name": "Moss-Laden Snag Deadwood",
-      "category": "tree",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "cave_mouth"
-      ],
-      "heightMinM": 8,
-      "heightMaxM": 18.4,
-      "crownSpreadM": 3.7,
-      "colorHex": "#443d36",
-      "maxSlopeDeg": 44,
-      "moistureMin": 0.1,
-      "densityWeight": 0.6,
-      "archetype": "deadwood"
-    },
-    {
-      "id": "flora_041",
-      "name": "Dwarf Alpine Fescue",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.2,
-      "heightMaxM": 0.43,
-      "crownSpreadM": 0.36,
-      "colorHex": "#5c7c3d",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_042",
-      "name": "Mature Alpine Fescue",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.23,
-      "heightMaxM": 0.51,
-      "crownSpreadM": 0.43,
-      "colorHex": "#5c7c3d",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_043",
-      "name": "Dry-Tipped Alpine Fescue",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.27,
-      "heightMaxM": 0.58,
-      "crownSpreadM": 0.5,
-      "colorHex": "#5c7c3d",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_044",
-      "name": "Sun-Bleached Alpine Fescue",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.3,
-      "heightMaxM": 0.66,
-      "crownSpreadM": 0.56,
-      "colorHex": "#5c7c3d",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_045",
-      "name": "Dwarf Meadow Timothy",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley"
-      ],
-      "heightMinM": 0.27,
-      "heightMaxM": 0.66,
-      "crownSpreadM": 0.56,
-      "colorHex": "#6b8a42",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_046",
-      "name": "Mature Meadow Timothy",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley"
-      ],
-      "heightMinM": 0.32,
-      "heightMaxM": 0.78,
-      "crownSpreadM": 0.66,
-      "colorHex": "#6b8a42",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_047",
-      "name": "Dry-Tipped Meadow Timothy",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley"
-      ],
-      "heightMinM": 0.37,
-      "heightMaxM": 0.9,
-      "crownSpreadM": 0.77,
-      "colorHex": "#6b8a42",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_048",
-      "name": "Sun-Bleached Meadow Timothy",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley"
-      ],
-      "heightMinM": 0.42,
-      "heightMaxM": 1.02,
-      "crownSpreadM": 0.87,
-      "colorHex": "#6b8a42",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_049",
-      "name": "Dwarf Tufted Hairgrass",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore"
-      ],
-      "heightMinM": 0.23,
-      "heightMaxM": 0.55,
-      "crownSpreadM": 0.46,
-      "colorHex": "#527337",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_050",
-      "name": "Mature Tufted Hairgrass",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore"
-      ],
-      "heightMinM": 0.28,
-      "heightMaxM": 0.64,
-      "crownSpreadM": 0.55,
-      "colorHex": "#527337",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_051",
-      "name": "Dry-Tipped Tufted Hairgrass",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore"
-      ],
-      "heightMinM": 0.32,
-      "heightMaxM": 0.74,
-      "crownSpreadM": 0.63,
-      "colorHex": "#527337",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_052",
-      "name": "Sun-Bleached Tufted Hairgrass",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore"
-      ],
-      "heightMinM": 0.36,
-      "heightMaxM": 0.84,
-      "crownSpreadM": 0.71,
-      "colorHex": "#527337",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_053",
-      "name": "Dwarf Canyon Rye",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.31,
-      "heightMaxM": 0.7,
-      "crownSpreadM": 0.6,
-      "colorHex": "#838b47",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_054",
-      "name": "Mature Canyon Rye",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.37,
-      "heightMaxM": 0.83,
-      "crownSpreadM": 0.7,
-      "colorHex": "#838b47",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_055",
-      "name": "Dry-Tipped Canyon Rye",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.42,
-      "heightMaxM": 0.95,
-      "crownSpreadM": 0.81,
-      "colorHex": "#838b47",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_056",
-      "name": "Sun-Bleached Canyon Rye",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.48,
-      "heightMaxM": 1.08,
-      "crownSpreadM": 0.92,
-      "colorHex": "#838b47",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_057",
-      "name": "Dwarf River Sedge",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.35,
-      "heightMaxM": 0.82,
-      "crownSpreadM": 0.7,
-      "colorHex": "#456b38",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_058",
-      "name": "Mature River Sedge",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.41,
-      "heightMaxM": 0.97,
-      "crownSpreadM": 0.82,
-      "colorHex": "#456b38",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_059",
-      "name": "Dry-Tipped River Sedge",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.48,
-      "heightMaxM": 1.11,
-      "crownSpreadM": 0.95,
-      "colorHex": "#456b38",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_060",
-      "name": "Sun-Bleached River Sedge",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.54,
-      "heightMaxM": 1.26,
-      "crownSpreadM": 1.07,
-      "colorHex": "#456b38",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_061",
-      "name": "Dwarf Frost Bentgrass",
-      "category": "grass",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.12,
-      "heightMaxM": 0.3,
-      "crownSpreadM": 0.25,
-      "colorHex": "#6a7d56",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_062",
-      "name": "Mature Frost Bentgrass",
-      "category": "grass",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.14,
-      "heightMaxM": 0.35,
-      "crownSpreadM": 0.3,
-      "colorHex": "#6a7d56",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_063",
-      "name": "Dry-Tipped Frost Bentgrass",
-      "category": "grass",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.16,
-      "heightMaxM": 0.4,
-      "crownSpreadM": 0.34,
-      "colorHex": "#6a7d56",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_064",
-      "name": "Sun-Bleached Frost Bentgrass",
-      "category": "grass",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.18,
-      "heightMaxM": 0.46,
-      "crownSpreadM": 0.39,
-      "colorHex": "#6a7d56",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_065",
-      "name": "Dwarf Sword Fern",
-      "category": "fern",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "heightMinM": 0.35,
-      "heightMaxM": 0.9,
-      "crownSpreadM": 0.76,
-      "colorHex": "#39612f",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_066",
-      "name": "Mature Sword Fern",
-      "category": "fern",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "heightMinM": 0.41,
-      "heightMaxM": 1.06,
-      "crownSpreadM": 0.9,
-      "colorHex": "#39612f",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_067",
-      "name": "Dry-Tipped Sword Fern",
-      "category": "fern",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "heightMinM": 0.48,
-      "heightMaxM": 1.22,
-      "crownSpreadM": 1.04,
-      "colorHex": "#39612f",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_068",
-      "name": "Sun-Bleached Sword Fern",
-      "category": "fern",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "heightMinM": 0.54,
-      "heightMaxM": 1.38,
-      "crownSpreadM": 1.17,
-      "colorHex": "#39612f",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_069",
-      "name": "Dwarf Bracken Frond",
-      "category": "fern",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "heightMinM": 0.43,
-      "heightMaxM": 0.98,
-      "crownSpreadM": 0.83,
-      "colorHex": "#486c31",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_070",
-      "name": "Mature Bracken Frond",
-      "category": "fern",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "heightMinM": 0.51,
-      "heightMaxM": 1.15,
-      "crownSpreadM": 0.98,
-      "colorHex": "#486c31",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_071",
-      "name": "Dry-Tipped Bracken Frond",
-      "category": "fern",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "heightMinM": 0.58,
-      "heightMaxM": 1.33,
-      "crownSpreadM": 1.13,
-      "colorHex": "#486c31",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_072",
-      "name": "Sun-Bleached Bracken Frond",
-      "category": "fern",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "heightMinM": 0.66,
-      "heightMaxM": 1.5,
-      "crownSpreadM": 1.28,
-      "colorHex": "#486c31",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_073",
-      "name": "Dwarf Huckleberry Shrub",
-      "category": "shrub",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.51,
-      "heightMaxM": 1.09,
-      "crownSpreadM": 0.93,
-      "colorHex": "#3f5f30",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_074",
-      "name": "Mature Huckleberry Shrub",
-      "category": "shrub",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.6,
-      "heightMaxM": 1.29,
-      "crownSpreadM": 1.09,
-      "colorHex": "#3f5f30",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_075",
-      "name": "Dry-Tipped Huckleberry Shrub",
-      "category": "shrub",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.69,
-      "heightMaxM": 1.48,
-      "crownSpreadM": 1.26,
-      "colorHex": "#3f5f30",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_076",
-      "name": "Sun-Bleached Huckleberry Shrub",
-      "category": "shrub",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.78,
-      "heightMaxM": 1.68,
-      "crownSpreadM": 1.43,
-      "colorHex": "#3f5f30",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_077",
-      "name": "Dwarf Mountain Juniper",
-      "category": "shrub",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.35,
-      "heightMaxM": 0.94,
-      "crownSpreadM": 0.8,
-      "colorHex": "#345238",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_078",
-      "name": "Mature Mountain Juniper",
-      "category": "shrub",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.41,
-      "heightMaxM": 1.1,
-      "crownSpreadM": 0.94,
-      "colorHex": "#345238",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_079",
-      "name": "Dry-Tipped Mountain Juniper",
-      "category": "shrub",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.48,
-      "heightMaxM": 1.27,
-      "crownSpreadM": 1.08,
-      "colorHex": "#345238",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_080",
-      "name": "Sun-Bleached Mountain Juniper",
-      "category": "shrub",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.54,
-      "heightMaxM": 1.44,
-      "crownSpreadM": 1.22,
-      "colorHex": "#345238",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_081",
-      "name": "Dwarf Silver Sagebrush",
-      "category": "shrub",
-      "biomes": [
-        "meadow_valley",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.43,
-      "heightMaxM": 1.05,
-      "crownSpreadM": 0.9,
-      "colorHex": "#6c7b67",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_082",
-      "name": "Mature Silver Sagebrush",
-      "category": "shrub",
-      "biomes": [
-        "meadow_valley",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.51,
-      "heightMaxM": 1.24,
-      "crownSpreadM": 1.06,
-      "colorHex": "#6c7b67",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_083",
-      "name": "Dry-Tipped Silver Sagebrush",
-      "category": "shrub",
-      "biomes": [
-        "meadow_valley",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.58,
-      "heightMaxM": 1.43,
-      "crownSpreadM": 1.22,
-      "colorHex": "#6c7b67",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_084",
-      "name": "Sun-Bleached Silver Sagebrush",
-      "category": "shrub",
-      "biomes": [
-        "meadow_valley",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.66,
-      "heightMaxM": 1.62,
-      "crownSpreadM": 1.38,
-      "colorHex": "#6c7b67",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_085",
-      "name": "Dwarf Wild Lupine",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore"
-      ],
-      "heightMinM": 0.23,
-      "heightMaxM": 0.51,
-      "crownSpreadM": 0.43,
-      "colorHex": "#6f6ca8",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_086",
-      "name": "Mature Wild Lupine",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore"
-      ],
-      "heightMinM": 0.28,
-      "heightMaxM": 0.6,
-      "crownSpreadM": 0.51,
-      "colorHex": "#6f6ca8",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_087",
-      "name": "Dry-Tipped Wild Lupine",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore"
-      ],
-      "heightMinM": 0.32,
-      "heightMaxM": 0.69,
-      "crownSpreadM": 0.59,
-      "colorHex": "#6f6ca8",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_088",
-      "name": "Sun-Bleached Wild Lupine",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "lake_shore"
-      ],
-      "heightMinM": 0.36,
-      "heightMaxM": 0.78,
-      "crownSpreadM": 0.66,
-      "colorHex": "#6f6ca8",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_089",
-      "name": "Dwarf Golden Arnica",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.16,
-      "heightMaxM": 0.39,
-      "crownSpreadM": 0.33,
-      "colorHex": "#c49d3b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_090",
-      "name": "Mature Golden Arnica",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.18,
-      "heightMaxM": 0.46,
-      "crownSpreadM": 0.39,
-      "colorHex": "#c49d3b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_091",
-      "name": "Dry-Tipped Golden Arnica",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.21,
-      "heightMaxM": 0.53,
-      "crownSpreadM": 0.45,
-      "colorHex": "#c49d3b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_092",
-      "name": "Sun-Bleached Golden Arnica",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.24,
-      "heightMaxM": 0.6,
-      "crownSpreadM": 0.51,
-      "colorHex": "#c49d3b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_093",
-      "name": "Dwarf Snow Buttercup",
-      "category": "wildflower",
-      "biomes": [
-        "subalpine_conifer",
-        "snow_peak"
-      ],
-      "heightMinM": 0.12,
-      "heightMaxM": 0.27,
-      "crownSpreadM": 0.23,
-      "colorHex": "#d0b84b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_094",
-      "name": "Mature Snow Buttercup",
-      "category": "wildflower",
-      "biomes": [
-        "subalpine_conifer",
-        "snow_peak"
-      ],
-      "heightMinM": 0.14,
-      "heightMaxM": 0.32,
-      "crownSpreadM": 0.27,
-      "colorHex": "#d0b84b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_095",
-      "name": "Dry-Tipped Snow Buttercup",
-      "category": "wildflower",
-      "biomes": [
-        "subalpine_conifer",
-        "snow_peak"
-      ],
-      "heightMinM": 0.16,
-      "heightMaxM": 0.37,
-      "crownSpreadM": 0.32,
-      "colorHex": "#d0b84b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_096",
-      "name": "Sun-Bleached Snow Buttercup",
-      "category": "wildflower",
-      "biomes": [
-        "subalpine_conifer",
-        "snow_peak"
-      ],
-      "heightMinM": 0.18,
-      "heightMaxM": 0.42,
-      "crownSpreadM": 0.36,
-      "colorHex": "#d0b84b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_097",
-      "name": "Dwarf Stream Reed",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.7,
-      "heightMaxM": 1.44,
-      "crownSpreadM": 1.23,
-      "colorHex": "#586d3e",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_098",
-      "name": "Mature Stream Reed",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.83,
-      "heightMaxM": 1.7,
-      "crownSpreadM": 1.45,
-      "colorHex": "#586d3e",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_099",
-      "name": "Dry-Tipped Stream Reed",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.95,
-      "heightMaxM": 1.96,
-      "crownSpreadM": 1.67,
-      "colorHex": "#586d3e",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_100",
-      "name": "Sun-Bleached Stream Reed",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 1.08,
-      "heightMaxM": 2.22,
-      "crownSpreadM": 1.89,
-      "colorHex": "#586d3e",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_101",
-      "name": "Dwarf Red Osier Twig",
-      "category": "shrub",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.62,
-      "heightMaxM": 1.29,
-      "crownSpreadM": 1.09,
-      "colorHex": "#6c4936",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.5,
-      "densityWeight": 0.8,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_102",
-      "name": "Mature Red Osier Twig",
-      "category": "shrub",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.74,
-      "heightMaxM": 1.52,
-      "crownSpreadM": 1.29,
-      "colorHex": "#6c4936",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.5,
-      "densityWeight": 1.1,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_103",
-      "name": "Dry-Tipped Red Osier Twig",
-      "category": "shrub",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.85,
-      "heightMaxM": 1.75,
-      "crownSpreadM": 1.49,
-      "colorHex": "#6c4936",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.5,
-      "densityWeight": 0.65,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_104",
-      "name": "Sun-Bleached Red Osier Twig",
-      "category": "shrub",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "heightMinM": 0.96,
-      "heightMaxM": 1.98,
-      "crownSpreadM": 1.68,
-      "colorHex": "#6c4936",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.5,
-      "densityWeight": 0.95,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_105",
-      "name": "Dwarf Subalpine Heather",
-      "category": "shrub",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.17,
-      "heightMaxM": 0.39,
-      "crownSpreadM": 0.33,
-      "colorHex": "#596342",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_106",
-      "name": "Mature Subalpine Heather",
-      "category": "shrub",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.2,
-      "heightMaxM": 0.46,
-      "crownSpreadM": 0.39,
-      "colorHex": "#596342",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_107",
-      "name": "Dry-Tipped Subalpine Heather",
-      "category": "shrub",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.23,
-      "heightMaxM": 0.53,
-      "crownSpreadM": 0.45,
-      "colorHex": "#596342",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_108",
-      "name": "Sun-Bleached Subalpine Heather",
-      "category": "shrub",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff"
-      ],
-      "heightMinM": 0.26,
-      "heightMaxM": 0.6,
-      "crownSpreadM": 0.51,
-      "colorHex": "#596342",
-      "maxSlopeDeg": 40,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "bush"
-    },
-    {
-      "id": "flora_109",
-      "name": "Dwarf Indian Paintbrush",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.22,
-      "heightMaxM": 0.47,
-      "crownSpreadM": 0.4,
-      "colorHex": "#b45a40",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_110",
-      "name": "Mature Indian Paintbrush",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.26,
-      "heightMaxM": 0.55,
-      "crownSpreadM": 0.47,
-      "colorHex": "#b45a40",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_111",
-      "name": "Dry-Tipped Indian Paintbrush",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.3,
-      "heightMaxM": 0.64,
-      "crownSpreadM": 0.54,
-      "colorHex": "#b45a40",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_112",
-      "name": "Sun-Bleached Indian Paintbrush",
-      "category": "wildflower",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "heightMinM": 0.34,
-      "heightMaxM": 0.72,
-      "crownSpreadM": 0.61,
-      "colorHex": "#b45a40",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_113",
-      "name": "Dwarf Creek Moss Turf",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "cave_mouth"
-      ],
-      "heightMinM": 0.06,
-      "heightMaxM": 0.19,
-      "crownSpreadM": 0.16,
-      "colorHex": "#466a35",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_114",
-      "name": "Mature Creek Moss Turf",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "cave_mouth"
-      ],
-      "heightMinM": 0.07,
-      "heightMaxM": 0.22,
-      "crownSpreadM": 0.19,
-      "colorHex": "#466a35",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.65,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_115",
-      "name": "Dry-Tipped Creek Moss Turf",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "cave_mouth"
-      ],
-      "heightMinM": 0.08,
-      "heightMaxM": 0.25,
-      "crownSpreadM": 0.22,
-      "colorHex": "#466a35",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_116",
-      "name": "Sun-Bleached Creek Moss Turf",
-      "category": "grass",
-      "biomes": [
-        "riverbed",
-        "cave_mouth"
-      ],
-      "heightMinM": 0.1,
-      "heightMaxM": 0.29,
-      "crownSpreadM": 0.24,
-      "colorHex": "#466a35",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.5,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_117",
-      "name": "Dwarf Golden Oatgrass",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley"
-      ],
-      "heightMinM": 0.35,
-      "heightMaxM": 0.74,
-      "crownSpreadM": 0.63,
-      "colorHex": "#9c924b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.95,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_118",
-      "name": "Mature Golden Oatgrass",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley"
-      ],
-      "heightMinM": 0.41,
-      "heightMaxM": 0.87,
-      "crownSpreadM": 0.74,
-      "colorHex": "#9c924b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.5,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_119",
-      "name": "Dry-Tipped Golden Oatgrass",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley"
-      ],
-      "heightMinM": 0.48,
-      "heightMaxM": 1.01,
-      "crownSpreadM": 0.86,
-      "colorHex": "#9c924b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 0.8,
-      "archetype": "tuft"
-    },
-    {
-      "id": "flora_120",
-      "name": "Sun-Bleached Golden Oatgrass",
-      "category": "grass",
-      "biomes": [
-        "meadow_valley"
-      ],
-      "heightMinM": 0.54,
-      "heightMaxM": 1.14,
-      "crownSpreadM": 0.97,
-      "colorHex": "#9c924b",
-      "maxSlopeDeg": 34,
-      "moistureMin": 0.15,
-      "densityWeight": 1.1,
-      "archetype": "tuft"
+  "trees": [
+    {
+      "id": "tree_01",
+      "name": "Coastal Sitka Spruce",
+      "biome": "conifer_forest",
+      "shape": "tiered_spruce",
+      "trunkHeight": 11.5,
+      "trunkRadius": 0.42,
+      "trunkColor": "#4a3525",
+      "canopyHeight": 11,
+      "canopyRadius": 3.6,
+      "canopyTiers": 5,
+      "leafColor": "#1f3f29",
+      "leafAccentColor": "#2f5a38",
+      "minAlt": 18,
+      "maxAlt": 62,
+      "maxSlope": 32,
+      "count": 20
+    },
+    {
+      "id": "tree_02",
+      "name": "Alpine Douglas Fir",
+      "biome": "conifer_forest",
+      "shape": "spire_pine",
+      "trunkHeight": 13.5,
+      "trunkRadius": 0.46,
+      "trunkColor": "#523726",
+      "canopyHeight": 12,
+      "canopyRadius": 3.4,
+      "canopyTiers": 5,
+      "leafColor": "#1d3a24",
+      "leafAccentColor": "#2d5232",
+      "minAlt": 19,
+      "maxAlt": 60,
+      "maxSlope": 32,
+      "count": 20
+    },
+    {
+      "id": "tree_03",
+      "name": "Silver Hemlock",
+      "biome": "conifer_forest",
+      "shape": "tiered_spruce",
+      "trunkHeight": 10,
+      "trunkRadius": 0.36,
+      "trunkColor": "#5a4a3f",
+      "canopyHeight": 9.5,
+      "canopyRadius": 3.2,
+      "canopyTiers": 4,
+      "leafColor": "#274b37",
+      "leafAccentColor": "#3e6b4f",
+      "minAlt": 22,
+      "maxAlt": 68,
+      "maxSlope": 34,
+      "count": 18
+    },
+    {
+      "id": "tree_04",
+      "name": "Blue Mountain Spruce",
+      "biome": "conifer_forest",
+      "shape": "tiered_spruce",
+      "trunkHeight": 9.5,
+      "trunkRadius": 0.35,
+      "trunkColor": "#4b3d33",
+      "canopyHeight": 8.8,
+      "canopyRadius": 3,
+      "canopyTiers": 5,
+      "leafColor": "#2c5556",
+      "leafAccentColor": "#487d7d",
+      "minAlt": 26,
+      "maxAlt": 70,
+      "maxSlope": 34,
+      "count": 18
+    },
+    {
+      "id": "tree_05",
+      "name": "Giant Western Redcedar",
+      "biome": "conifer_forest",
+      "shape": "cedar_fan",
+      "trunkHeight": 14,
+      "trunkRadius": 0.56,
+      "trunkColor": "#5e3826",
+      "canopyHeight": 11.5,
+      "canopyRadius": 4.2,
+      "canopyTiers": 5,
+      "leafColor": "#214228",
+      "leafAccentColor": "#3a613c",
+      "minAlt": 17,
+      "maxAlt": 50,
+      "maxSlope": 28,
+      "count": 16
+    },
+    {
+      "id": "tree_06",
+      "name": "Ponderosa Pine",
+      "biome": "conifer_forest",
+      "shape": "spire_pine",
+      "trunkHeight": 12,
+      "trunkRadius": 0.44,
+      "trunkColor": "#7a4c2d",
+      "canopyHeight": 9,
+      "canopyRadius": 3.4,
+      "canopyTiers": 4,
+      "leafColor": "#2d5127",
+      "leafAccentColor": "#457235",
+      "minAlt": 16,
+      "maxAlt": 56,
+      "maxSlope": 32,
+      "count": 18
+    },
+    {
+      "id": "tree_07",
+      "name": "Lodgepole Pine",
+      "biome": "conifer_forest",
+      "shape": "spire_pine",
+      "trunkHeight": 10.5,
+      "trunkRadius": 0.3,
+      "trunkColor": "#594233",
+      "canopyHeight": 7.5,
+      "canopyRadius": 2.3,
+      "canopyTiers": 3,
+      "leafColor": "#284a26",
+      "leafAccentColor": "#3f6835",
+      "minAlt": 20,
+      "maxAlt": 68,
+      "maxSlope": 34,
+      "count": 18
+    },
+    {
+      "id": "tree_08",
+      "name": "Engelmann Spruce",
+      "biome": "conifer_forest",
+      "shape": "tiered_spruce",
+      "trunkHeight": 11,
+      "trunkRadius": 0.38,
+      "trunkColor": "#4d382c",
+      "canopyHeight": 9.8,
+      "canopyRadius": 2.9,
+      "canopyTiers": 5,
+      "leafColor": "#214430",
+      "leafAccentColor": "#376449",
+      "minAlt": 30,
+      "maxAlt": 74,
+      "maxSlope": 35,
+      "count": 18
+    },
+    {
+      "id": "tree_09",
+      "name": "Norway Spruce",
+      "biome": "conifer_forest",
+      "shape": "tiered_spruce",
+      "trunkHeight": 12.5,
+      "trunkRadius": 0.4,
+      "trunkColor": "#533927",
+      "canopyHeight": 11.2,
+      "canopyRadius": 3.4,
+      "canopyTiers": 6,
+      "leafColor": "#1b3822",
+      "leafAccentColor": "#2d5234",
+      "minAlt": 18,
+      "maxAlt": 58,
+      "maxSlope": 31,
+      "count": 16
+    },
+    {
+      "id": "tree_10",
+      "name": "Noble Fir",
+      "biome": "conifer_forest",
+      "shape": "spire_pine",
+      "trunkHeight": 13,
+      "trunkRadius": 0.44,
+      "trunkColor": "#4f443c",
+      "canopyHeight": 10.6,
+      "canopyRadius": 3.2,
+      "canopyTiers": 5,
+      "leafColor": "#25483a",
+      "leafAccentColor": "#3f6a58",
+      "minAlt": 28,
+      "maxAlt": 72,
+      "maxSlope": 34,
+      "count": 16
+    },
+    {
+      "id": "tree_11",
+      "name": "Scots Pine",
+      "biome": "conifer_forest",
+      "shape": "cedar_fan",
+      "trunkHeight": 9.2,
+      "trunkRadius": 0.34,
+      "trunkColor": "#8b5431",
+      "canopyHeight": 6.2,
+      "canopyRadius": 3.5,
+      "canopyTiers": 3,
+      "leafColor": "#315230",
+      "leafAccentColor": "#4e7346",
+      "minAlt": 16,
+      "maxAlt": 54,
+      "maxSlope": 30,
+      "count": 16
+    },
+    {
+      "id": "tree_12",
+      "name": "Larch Timberline",
+      "biome": "conifer_forest",
+      "shape": "spire_pine",
+      "trunkHeight": 9,
+      "trunkRadius": 0.3,
+      "trunkColor": "#564030",
+      "canopyHeight": 7.6,
+      "canopyRadius": 2.5,
+      "canopyTiers": 4,
+      "leafColor": "#7b842b",
+      "leafAccentColor": "#b8a836",
+      "minAlt": 32,
+      "maxAlt": 76,
+      "maxSlope": 35,
+      "count": 16
+    },
+    {
+      "id": "tree_13",
+      "name": "White Valley Oak",
+      "biome": "broadleaf_grove",
+      "shape": "broad_oak",
+      "trunkHeight": 6.8,
+      "trunkRadius": 0.52,
+      "trunkColor": "#4e3e30",
+      "canopyHeight": 8.5,
+      "canopyRadius": 5.8,
+      "canopyTiers": 3,
+      "leafColor": "#386228",
+      "leafAccentColor": "#568a38",
+      "minAlt": 15,
+      "maxAlt": 38,
+      "maxSlope": 24,
+      "count": 18
+    },
+    {
+      "id": "tree_14",
+      "name": "Golden Sugar Maple",
+      "biome": "broadleaf_grove",
+      "shape": "autumn_maple",
+      "trunkHeight": 6.2,
+      "trunkRadius": 0.38,
+      "trunkColor": "#5b4c3d",
+      "canopyHeight": 7.4,
+      "canopyRadius": 4.8,
+      "canopyTiers": 3,
+      "leafColor": "#c57a22",
+      "leafAccentColor": "#e8b038",
+      "minAlt": 15,
+      "maxAlt": 40,
+      "maxSlope": 26,
+      "count": 16
+    },
+    {
+      "id": "tree_15",
+      "name": "Crimson Red Maple",
+      "biome": "broadleaf_grove",
+      "shape": "autumn_maple",
+      "trunkHeight": 6,
+      "trunkRadius": 0.36,
+      "trunkColor": "#554539",
+      "canopyHeight": 7.2,
+      "canopyRadius": 4.5,
+      "canopyTiers": 3,
+      "leafColor": "#a63226",
+      "leafAccentColor": "#d6562e",
+      "minAlt": 15,
+      "maxAlt": 40,
+      "maxSlope": 26,
+      "count": 16
+    },
+    {
+      "id": "tree_16",
+      "name": "Paper Silver Birch",
+      "biome": "broadleaf_grove",
+      "shape": "birch_clump",
+      "trunkHeight": 7.6,
+      "trunkRadius": 0.22,
+      "trunkColor": "#d7d2c7",
+      "canopyHeight": 6.8,
+      "canopyRadius": 3.2,
+      "canopyTiers": 3,
+      "leafColor": "#5d8c32",
+      "leafAccentColor": "#8ab548",
+      "minAlt": 15,
+      "maxAlt": 46,
+      "maxSlope": 28,
+      "count": 22
+    },
+    {
+      "id": "tree_17",
+      "name": "Quaking Aspen",
+      "biome": "broadleaf_grove",
+      "shape": "birch_clump",
+      "trunkHeight": 8.2,
+      "trunkRadius": 0.2,
+      "trunkColor": "#cbc8bd",
+      "canopyHeight": 6.5,
+      "canopyRadius": 2.9,
+      "canopyTiers": 3,
+      "leafColor": "#c5ae2b",
+      "leafAccentColor": "#e6d14b",
+      "minAlt": 18,
+      "maxAlt": 56,
+      "maxSlope": 30,
+      "count": 22
+    },
+    {
+      "id": "tree_18",
+      "name": "European Beech",
+      "biome": "broadleaf_grove",
+      "shape": "broad_oak",
+      "trunkHeight": 7.5,
+      "trunkRadius": 0.42,
+      "trunkColor": "#746c63",
+      "canopyHeight": 8,
+      "canopyRadius": 5.2,
+      "canopyTiers": 3,
+      "leafColor": "#3f682b",
+      "leafAccentColor": "#668e3b",
+      "minAlt": 15,
+      "maxAlt": 42,
+      "maxSlope": 26,
+      "count": 16
+    },
+    {
+      "id": "tree_19",
+      "name": "Emerald Linden",
+      "biome": "broadleaf_grove",
+      "shape": "broad_oak",
+      "trunkHeight": 6.4,
+      "trunkRadius": 0.38,
+      "trunkColor": "#5c4e41",
+      "canopyHeight": 7.8,
+      "canopyRadius": 4.6,
+      "canopyTiers": 3,
+      "leafColor": "#427331",
+      "leafAccentColor": "#6da149",
+      "minAlt": 15,
+      "maxAlt": 38,
+      "maxSlope": 24,
+      "count": 16
+    },
+    {
+      "id": "tree_20",
+      "name": "Alpine Hornbeam",
+      "biome": "broadleaf_grove",
+      "shape": "broad_oak",
+      "trunkHeight": 5.8,
+      "trunkRadius": 0.34,
+      "trunkColor": "#696259",
+      "canopyHeight": 6.8,
+      "canopyRadius": 4.2,
+      "canopyTiers": 3,
+      "leafColor": "#3d6229",
+      "leafAccentColor": "#5c883c",
+      "minAlt": 16,
+      "maxAlt": 44,
+      "maxSlope": 28,
+      "count": 14
+    },
+    {
+      "id": "tree_21",
+      "name": "Spring Cherry Blossom",
+      "biome": "valley_meadow",
+      "shape": "cherry_blossom",
+      "trunkHeight": 5.2,
+      "trunkRadius": 0.3,
+      "trunkColor": "#4a3228",
+      "canopyHeight": 5.8,
+      "canopyRadius": 4.4,
+      "canopyTiers": 3,
+      "leafColor": "#e496ad",
+      "leafAccentColor": "#f7c4d3",
+      "minAlt": 15,
+      "maxAlt": 36,
+      "maxSlope": 22,
+      "count": 14
+    },
+    {
+      "id": "tree_22",
+      "name": "Wild Apple Orchard",
+      "biome": "valley_meadow",
+      "shape": "broad_oak",
+      "trunkHeight": 4.2,
+      "trunkRadius": 0.28,
+      "trunkColor": "#523e2c",
+      "canopyHeight": 4.8,
+      "canopyRadius": 3.8,
+      "canopyTiers": 2,
+      "leafColor": "#47762c",
+      "leafAccentColor": "#d15145",
+      "minAlt": 15,
+      "maxAlt": 32,
+      "maxSlope": 20,
+      "count": 14
+    },
+    {
+      "id": "tree_23",
+      "name": "Copper Walnut",
+      "biome": "valley_meadow",
+      "shape": "broad_oak",
+      "trunkHeight": 7,
+      "trunkRadius": 0.46,
+      "trunkColor": "#4a3a2e",
+      "canopyHeight": 7.6,
+      "canopyRadius": 5.2,
+      "canopyTiers": 3,
+      "leafColor": "#4d682c",
+      "leafAccentColor": "#788c3b",
+      "minAlt": 15,
+      "maxAlt": 35,
+      "maxSlope": 22,
+      "count": 14
+    },
+    {
+      "id": "tree_24",
+      "name": "Highland Rowan",
+      "biome": "valley_meadow",
+      "shape": "cherry_blossom",
+      "trunkHeight": 5,
+      "trunkRadius": 0.24,
+      "trunkColor": "#62564a",
+      "canopyHeight": 5.2,
+      "canopyRadius": 3.4,
+      "canopyTiers": 2,
+      "leafColor": "#4f782e",
+      "leafAccentColor": "#c94b2a",
+      "minAlt": 16,
+      "maxAlt": 48,
+      "maxSlope": 26,
+      "count": 16
+    },
+    {
+      "id": "tree_25",
+      "name": "Italian Valley Cypress",
+      "biome": "valley_meadow",
+      "shape": "columnar_cypress",
+      "trunkHeight": 9.5,
+      "trunkRadius": 0.26,
+      "trunkColor": "#524031",
+      "canopyHeight": 10.5,
+      "canopyRadius": 1.45,
+      "canopyTiers": 4,
+      "leafColor": "#244225",
+      "leafAccentColor": "#395e34",
+      "minAlt": 15,
+      "maxAlt": 36,
+      "maxSlope": 24,
+      "count": 16
+    },
+    {
+      "id": "tree_26",
+      "name": "Slender Lombardy Poplar",
+      "biome": "valley_meadow",
+      "shape": "columnar_cypress",
+      "trunkHeight": 10.2,
+      "trunkRadius": 0.28,
+      "trunkColor": "#685e52",
+      "canopyHeight": 10.8,
+      "canopyRadius": 1.75,
+      "canopyTiers": 4,
+      "leafColor": "#4a6f2e",
+      "leafAccentColor": "#729c3f",
+      "minAlt": 15,
+      "maxAlt": 40,
+      "maxSlope": 25,
+      "count": 16
+    },
+    {
+      "id": "tree_27",
+      "name": "Weeping Lakeside Willow",
+      "biome": "river_bank",
+      "shape": "weeping_willow",
+      "trunkHeight": 5.8,
+      "trunkRadius": 0.46,
+      "trunkColor": "#5a4c3a",
+      "canopyHeight": 7.2,
+      "canopyRadius": 5.6,
+      "canopyTiers": 3,
+      "leafColor": "#4f7a38",
+      "leafAccentColor": "#7aa854",
+      "minAlt": 14,
+      "maxAlt": 24,
+      "maxSlope": 22,
+      "count": 16
+    },
+    {
+      "id": "tree_28",
+      "name": "Emerald River Alder",
+      "biome": "river_bank",
+      "shape": "birch_clump",
+      "trunkHeight": 6,
+      "trunkRadius": 0.26,
+      "trunkColor": "#605548",
+      "canopyHeight": 6.2,
+      "canopyRadius": 3.3,
+      "canopyTiers": 3,
+      "leafColor": "#36602d",
+      "leafAccentColor": "#5a8a43",
+      "minAlt": 14,
+      "maxAlt": 28,
+      "maxSlope": 26,
+      "count": 18
+    },
+    {
+      "id": "tree_29",
+      "name": "Black Cottonwood",
+      "biome": "river_bank",
+      "shape": "broad_oak",
+      "trunkHeight": 9.2,
+      "trunkRadius": 0.48,
+      "trunkColor": "#574c41",
+      "canopyHeight": 8.5,
+      "canopyRadius": 5,
+      "canopyTiers": 3,
+      "leafColor": "#4c7433",
+      "leafAccentColor": "#7ba34b",
+      "minAlt": 14,
+      "maxAlt": 28,
+      "maxSlope": 24,
+      "count": 14
+    },
+    {
+      "id": "tree_30",
+      "name": "Red-Twigged River Birch",
+      "biome": "river_bank",
+      "shape": "birch_clump",
+      "trunkHeight": 6.4,
+      "trunkRadius": 0.24,
+      "trunkColor": "#a46b4b",
+      "canopyHeight": 6,
+      "canopyRadius": 3.4,
+      "canopyTiers": 3,
+      "leafColor": "#467330",
+      "leafAccentColor": "#74a348",
+      "minAlt": 14,
+      "maxAlt": 30,
+      "maxSlope": 26,
+      "count": 16
+    },
+    {
+      "id": "tree_31",
+      "name": "Swamp Cypress",
+      "biome": "river_bank",
+      "shape": "cedar_fan",
+      "trunkHeight": 10.5,
+      "trunkRadius": 0.52,
+      "trunkColor": "#5f4837",
+      "canopyHeight": 8.8,
+      "canopyRadius": 3.8,
+      "canopyTiers": 4,
+      "leafColor": "#416634",
+      "leafAccentColor": "#6c9149",
+      "minAlt": 14,
+      "maxAlt": 22,
+      "maxSlope": 20,
+      "count": 14
+    },
+    {
+      "id": "tree_32",
+      "name": "Shoreline Fan Palm",
+      "biome": "river_bank",
+      "shape": "palm_reed",
+      "trunkHeight": 7.2,
+      "trunkRadius": 0.26,
+      "trunkColor": "#786043",
+      "canopyHeight": 3.4,
+      "canopyRadius": 3.8,
+      "canopyTiers": 2,
+      "leafColor": "#3b7232",
+      "leafAccentColor": "#619c46",
+      "minAlt": 14,
+      "maxAlt": 20,
+      "maxSlope": 18,
+      "count": 12
+    },
+    {
+      "id": "tree_33",
+      "name": "Golden Osier Willow",
+      "biome": "river_bank",
+      "shape": "weeping_willow",
+      "trunkHeight": 4.8,
+      "trunkRadius": 0.28,
+      "trunkColor": "#7e6438",
+      "canopyHeight": 5.8,
+      "canopyRadius": 4,
+      "canopyTiers": 3,
+      "leafColor": "#688c34",
+      "leafAccentColor": "#9ab84b",
+      "minAlt": 14,
+      "maxAlt": 25,
+      "maxSlope": 22,
+      "count": 14
+    },
+    {
+      "id": "tree_34",
+      "name": "Lagoon Sycamore",
+      "biome": "river_bank",
+      "shape": "broad_oak",
+      "trunkHeight": 8,
+      "trunkRadius": 0.44,
+      "trunkColor": "#8b8473",
+      "canopyHeight": 7.5,
+      "canopyRadius": 4.9,
+      "canopyTiers": 3,
+      "leafColor": "#436d2d",
+      "leafAccentColor": "#6c9844",
+      "minAlt": 14,
+      "maxAlt": 27,
+      "maxSlope": 22,
+      "count": 14
+    },
+    {
+      "id": "tree_35",
+      "name": "Creek Hazelnut Tree",
+      "biome": "river_bank",
+      "shape": "umbrella_acacia",
+      "trunkHeight": 4.4,
+      "trunkRadius": 0.22,
+      "trunkColor": "#5c4a38",
+      "canopyHeight": 4.6,
+      "canopyRadius": 3.5,
+      "canopyTiers": 2,
+      "leafColor": "#4e752c",
+      "leafAccentColor": "#769c3e",
+      "minAlt": 14,
+      "maxAlt": 32,
+      "maxSlope": 24,
+      "count": 14
+    },
+    {
+      "id": "tree_36",
+      "name": "Driftwood Shore Snag",
+      "biome": "river_bank",
+      "shape": "dead_snag",
+      "trunkHeight": 5.4,
+      "trunkRadius": 0.34,
+      "trunkColor": "#7b7265",
+      "canopyHeight": 2.4,
+      "canopyRadius": 1.6,
+      "canopyTiers": 1,
+      "leafColor": "#7b7265",
+      "leafAccentColor": "#918778",
+      "minAlt": 14,
+      "maxAlt": 24,
+      "maxSlope": 26,
+      "count": 12
+    },
+    {
+      "id": "tree_37",
+      "name": "Gnarled Bristlecone Pine",
+      "biome": "subalpine",
+      "shape": "gnarled_alpine",
+      "trunkHeight": 4.6,
+      "trunkRadius": 0.4,
+      "trunkColor": "#6d5a48",
+      "canopyHeight": 4.2,
+      "canopyRadius": 3.4,
+      "canopyTiers": 2,
+      "leafColor": "#2a4d34",
+      "leafAccentColor": "#466e4a",
+      "minAlt": 46,
+      "maxAlt": 84,
+      "maxSlope": 40,
+      "count": 16
+    },
+    {
+      "id": "tree_38",
+      "name": "Whitebark Krummholz",
+      "biome": "subalpine",
+      "shape": "gnarled_alpine",
+      "trunkHeight": 3.8,
+      "trunkRadius": 0.34,
+      "trunkColor": "#827466",
+      "canopyHeight": 3.6,
+      "canopyRadius": 3.2,
+      "canopyTiers": 2,
+      "leafColor": "#2d503a",
+      "leafAccentColor": "#4d7456",
+      "minAlt": 52,
+      "maxAlt": 88,
+      "maxSlope": 42,
+      "count": 16
+    },
+    {
+      "id": "tree_39",
+      "name": "Subalpine Fir",
+      "biome": "subalpine",
+      "shape": "spire_pine",
+      "trunkHeight": 7.5,
+      "trunkRadius": 0.28,
+      "trunkColor": "#5a4c42",
+      "canopyHeight": 7.6,
+      "canopyRadius": 2.1,
+      "canopyTiers": 5,
+      "leafColor": "#1f3e31",
+      "leafAccentColor": "#3a614f",
+      "minAlt": 42,
+      "maxAlt": 80,
+      "maxSlope": 38,
+      "count": 18
+    },
+    {
+      "id": "tree_40",
+      "name": "Mountain Hemlock",
+      "biome": "subalpine",
+      "shape": "tiered_spruce",
+      "trunkHeight": 7.8,
+      "trunkRadius": 0.32,
+      "trunkColor": "#544136",
+      "canopyHeight": 7.2,
+      "canopyRadius": 2.7,
+      "canopyTiers": 4,
+      "leafColor": "#24423a",
+      "leafAccentColor": "#3f695d",
+      "minAlt": 44,
+      "maxAlt": 78,
+      "maxSlope": 38,
+      "count": 16
+    },
+    {
+      "id": "tree_41",
+      "name": "Highland Juniper",
+      "biome": "subalpine",
+      "shape": "gnarled_alpine",
+      "trunkHeight": 3.4,
+      "trunkRadius": 0.28,
+      "trunkColor": "#684936",
+      "canopyHeight": 3.2,
+      "canopyRadius": 2.8,
+      "canopyTiers": 2,
+      "leafColor": "#355a4b",
+      "leafAccentColor": "#547e6c",
+      "minAlt": 40,
+      "maxAlt": 78,
+      "maxSlope": 40,
+      "count": 16
+    },
+    {
+      "id": "tree_42",
+      "name": "Frost-Tipped Spruce",
+      "biome": "subalpine",
+      "shape": "tiered_spruce",
+      "trunkHeight": 8.4,
+      "trunkRadius": 0.34,
+      "trunkColor": "#4f443d",
+      "canopyHeight": 8,
+      "canopyRadius": 2.8,
+      "canopyTiers": 5,
+      "leafColor": "#2c5150",
+      "leafAccentColor": "#a8c2c8",
+      "minAlt": 50,
+      "maxAlt": 86,
+      "maxSlope": 38,
+      "count": 18
+    },
+    {
+      "id": "tree_43",
+      "name": "Charred Lightning Snag",
+      "biome": "subalpine",
+      "shape": "dead_snag",
+      "trunkHeight": 7,
+      "trunkRadius": 0.3,
+      "trunkColor": "#2f2b2a",
+      "canopyHeight": 2.6,
+      "canopyRadius": 1.8,
+      "canopyTiers": 1,
+      "leafColor": "#3b3532",
+      "leafAccentColor": "#524a46",
+      "minAlt": 38,
+      "maxAlt": 82,
+      "maxSlope": 42,
+      "count": 10
+    },
+    {
+      "id": "tree_44",
+      "name": "Alpine Wind-Flagged Pine",
+      "biome": "subalpine",
+      "shape": "gnarled_alpine",
+      "trunkHeight": 5.2,
+      "trunkRadius": 0.32,
+      "trunkColor": "#624e3d",
+      "canopyHeight": 4.8,
+      "canopyRadius": 3,
+      "canopyTiers": 2,
+      "leafColor": "#284b36",
+      "leafAccentColor": "#40684d",
+      "minAlt": 48,
+      "maxAlt": 84,
+      "maxSlope": 40,
+      "count": 14
+    },
+    {
+      "id": "tree_45",
+      "name": "Golden Umbrella Acacia",
+      "biome": "valley_meadow",
+      "shape": "umbrella_acacia",
+      "trunkHeight": 6.4,
+      "trunkRadius": 0.34,
+      "trunkColor": "#5f4530",
+      "canopyHeight": 3.6,
+      "canopyRadius": 5.8,
+      "canopyTiers": 2,
+      "leafColor": "#5c7a29",
+      "leafAccentColor": "#8aa63d",
+      "minAlt": 15,
+      "maxAlt": 34,
+      "maxSlope": 22,
+      "count": 12
+    },
+    {
+      "id": "tree_46",
+      "name": "Silver-Leaf Olive",
+      "biome": "valley_meadow",
+      "shape": "umbrella_acacia",
+      "trunkHeight": 4.8,
+      "trunkRadius": 0.38,
+      "trunkColor": "#6f6556",
+      "canopyHeight": 4.2,
+      "canopyRadius": 4.4,
+      "canopyTiers": 2,
+      "leafColor": "#667a62",
+      "leafAccentColor": "#8ea188",
+      "minAlt": 15,
+      "maxAlt": 34,
+      "maxSlope": 24,
+      "count": 14
+    },
+    {
+      "id": "tree_47",
+      "name": "Amber Ginkgo",
+      "biome": "broadleaf_grove",
+      "shape": "birch_clump",
+      "trunkHeight": 7.2,
+      "trunkRadius": 0.32,
+      "trunkColor": "#665b4c",
+      "canopyHeight": 6.6,
+      "canopyRadius": 3.8,
+      "canopyTiers": 3,
+      "leafColor": "#d19b24",
+      "leafAccentColor": "#f2ca44",
+      "minAlt": 16,
+      "maxAlt": 38,
+      "maxSlope": 24,
+      "count": 12
+    },
+    {
+      "id": "tree_48",
+      "name": "Blue Atlas Cedar",
+      "biome": "conifer_forest",
+      "shape": "cedar_fan",
+      "trunkHeight": 10.8,
+      "trunkRadius": 0.46,
+      "trunkColor": "#55453c",
+      "canopyHeight": 9.2,
+      "canopyRadius": 4.6,
+      "canopyTiers": 4,
+      "leafColor": "#355e6a",
+      "leafAccentColor": "#578896",
+      "minAlt": 18,
+      "maxAlt": 54,
+      "maxSlope": 30,
+      "count": 14
+    },
+    {
+      "id": "tree_49",
+      "name": "Crimson Japanese Maple",
+      "biome": "valley_meadow",
+      "shape": "autumn_maple",
+      "trunkHeight": 4.4,
+      "trunkRadius": 0.24,
+      "trunkColor": "#4e3b32",
+      "canopyHeight": 4.4,
+      "canopyRadius": 3.6,
+      "canopyTiers": 2,
+      "leafColor": "#8f2428",
+      "leafAccentColor": "#c43b3c",
+      "minAlt": 15,
+      "maxAlt": 34,
+      "maxSlope": 22,
+      "count": 12
+    },
+    {
+      "id": "tree_50",
+      "name": "Pale Ghost Gum",
+      "biome": "broadleaf_grove",
+      "shape": "birch_clump",
+      "trunkHeight": 9,
+      "trunkRadius": 0.34,
+      "trunkColor": "#cfd2cc",
+      "canopyHeight": 6.2,
+      "canopyRadius": 4,
+      "canopyTiers": 2,
+      "leafColor": "#4e7459",
+      "leafAccentColor": "#749c7e",
+      "minAlt": 16,
+      "maxAlt": 42,
+      "maxSlope": 26,
+      "count": 14
     }
   ],
   "stones": [
     {
-      "id": "stone_001",
-      "name": "Fine Weathered Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.99,
-      "scaleMaxM": 4.68,
-      "roughness": 0.79,
-      "colorHex": "#6f7478",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
+      "id": "stone_01",
+      "name": "Smooth River Granite",
+      "biome": "river_bank",
+      "shape": "river_cobble",
+      "baseColor": "#6c7075",
+      "accentColor": "#8d9297",
+      "roughness": 0.62,
+      "metallic": 0.04,
+      "scaleX": 1.3,
+      "scaleY": 0.58,
+      "scaleZ": 1.1,
+      "sinkRatio": 0.45,
+      "minAlt": 10,
+      "maxAlt": 24,
+      "maxSlope": 28,
+      "count": 22
     },
     {
-      "id": "stone_002",
-      "name": "Standard Weathered Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 1.8,
-      "scaleMaxM": 8.5,
-      "roughness": 0.79,
-      "colorHex": "#6f7478",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
+      "id": "stone_02",
+      "name": "Wet Basalt Cobble",
+      "biome": "river_bank",
+      "shape": "river_cobble",
+      "baseColor": "#383c42",
+      "accentColor": "#525861",
+      "roughness": 0.38,
+      "metallic": 0.08,
+      "scaleX": 1.1,
+      "scaleY": 0.52,
+      "scaleZ": 0.95,
+      "sinkRatio": 0.45,
+      "minAlt": 10,
+      "maxAlt": 22,
+      "maxSlope": 28,
+      "count": 22
     },
     {
-      "id": "stone_003",
-      "name": "Heavy Weathered Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 2.61,
-      "scaleMaxM": 12.32,
-      "roughness": 0.79,
-      "colorHex": "#6f7478",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
+      "id": "stone_03",
+      "name": "Lagoon Quartz Pebble Cluster",
+      "biome": "river_bank",
+      "shape": "river_cobble",
+      "baseColor": "#b9bec2",
+      "accentColor": "#d8dde0",
+      "roughness": 0.48,
+      "metallic": 0.05,
+      "scaleX": 0.95,
+      "scaleY": 0.48,
+      "scaleZ": 0.88,
+      "sinkRatio": 0.42,
+      "minAlt": 10,
+      "maxAlt": 20,
+      "maxSlope": 24,
+      "count": 20
     },
     {
-      "id": "stone_004",
-      "name": "Colossal Weathered Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 3.6,
-      "scaleMaxM": 17,
-      "roughness": 0.79,
-      "colorHex": "#6f7478",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
+      "id": "stone_04",
+      "name": "Slate River Slab",
+      "biome": "river_bank",
+      "shape": "slab",
+      "baseColor": "#4e555e",
+      "accentColor": "#69727d",
+      "roughness": 0.68,
+      "metallic": 0.04,
+      "scaleX": 2.2,
+      "scaleY": 0.36,
+      "scaleZ": 1.65,
+      "sinkRatio": 0.4,
+      "minAlt": 11,
+      "maxAlt": 26,
+      "maxSlope": 26,
+      "count": 18
     },
     {
-      "id": "stone_005",
-      "name": "Fine Fractured Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.99,
-      "scaleMaxM": 4.68,
+      "id": "stone_05",
+      "name": "Sandstone Creek Boulder",
+      "biome": "river_bank",
+      "shape": "boulder",
+      "baseColor": "#9b7c5b",
+      "accentColor": "#b89670",
+      "roughness": 0.86,
+      "metallic": 0.02,
+      "scaleX": 1.65,
+      "scaleY": 0.95,
+      "scaleZ": 1.45,
+      "sinkRatio": 0.42,
+      "minAlt": 12,
+      "maxAlt": 28,
+      "maxSlope": 28,
+      "count": 18
+    },
+    {
+      "id": "stone_06",
+      "name": "Blue-Gray Water Stone",
+      "biome": "river_bank",
+      "shape": "river_cobble",
+      "baseColor": "#4c606d",
+      "accentColor": "#698190",
+      "roughness": 0.44,
+      "metallic": 0.06,
+      "scaleX": 1.25,
+      "scaleY": 0.62,
+      "scaleZ": 1.1,
+      "sinkRatio": 0.44,
+      "minAlt": 10,
+      "maxAlt": 24,
+      "maxSlope": 28,
+      "count": 18
+    },
+    {
+      "id": "stone_07",
+      "name": "Mossy Brook Boulder",
+      "biome": "river_bank",
+      "shape": "moss_cap",
+      "baseColor": "#5c6258",
+      "accentColor": "#436a36",
+      "roughness": 0.84,
+      "metallic": 0.02,
+      "scaleX": 1.8,
+      "scaleY": 1.1,
+      "scaleZ": 1.6,
+      "sinkRatio": 0.42,
+      "minAlt": 13,
+      "maxAlt": 30,
+      "maxSlope": 28,
+      "count": 20
+    },
+    {
+      "id": "stone_08",
+      "name": "Polished Jadeite Cobble",
+      "biome": "river_bank",
+      "shape": "river_cobble",
+      "baseColor": "#3d6556",
+      "accentColor": "#5f8d79",
+      "roughness": 0.36,
+      "metallic": 0.08,
+      "scaleX": 0.9,
+      "scaleY": 0.5,
+      "scaleZ": 0.82,
+      "sinkRatio": 0.42,
+      "minAlt": 11,
+      "maxAlt": 22,
+      "maxSlope": 25,
+      "count": 14
+    },
+    {
+      "id": "stone_09",
+      "name": "Amber Travertine Stone",
+      "biome": "river_bank",
+      "shape": "layered_shale",
+      "baseColor": "#a88a62",
+      "accentColor": "#c8ae84",
+      "roughness": 0.78,
+      "metallic": 0.02,
+      "scaleX": 1.5,
+      "scaleY": 0.72,
+      "scaleZ": 1.3,
+      "sinkRatio": 0.42,
+      "minAlt": 12,
+      "maxAlt": 28,
+      "maxSlope": 28,
+      "count": 14
+    },
+    {
+      "id": "stone_10",
+      "name": "Copper-Veined River Rock",
+      "biome": "river_bank",
+      "shape": "boulder",
+      "baseColor": "#58534e",
+      "accentColor": "#8a6b4f",
+      "roughness": 0.66,
+      "metallic": 0.14,
+      "scaleX": 1.35,
+      "scaleY": 0.82,
+      "scaleZ": 1.2,
+      "sinkRatio": 0.44,
+      "minAlt": 11,
+      "maxAlt": 26,
+      "maxSlope": 28,
+      "count": 14
+    },
+    {
+      "id": "stone_11",
+      "name": "Moss-Capped Fieldstone",
+      "biome": "valley_meadow",
+      "shape": "moss_cap",
+      "baseColor": "#696c68",
+      "accentColor": "#4e7434",
+      "roughness": 0.86,
+      "metallic": 0.02,
+      "scaleX": 2.1,
+      "scaleY": 1.15,
+      "scaleZ": 1.8,
+      "sinkRatio": 0.42,
+      "minAlt": 15,
+      "maxAlt": 40,
+      "maxSlope": 26,
+      "count": 20
+    },
+    {
+      "id": "stone_12",
+      "name": "Lichen Meadow Boulder",
+      "biome": "valley_meadow",
+      "shape": "boulder",
+      "baseColor": "#7a7d76",
+      "accentColor": "#9ca473",
+      "roughness": 0.88,
+      "metallic": 0.02,
+      "scaleX": 1.9,
+      "scaleY": 1.05,
+      "scaleZ": 1.7,
+      "sinkRatio": 0.42,
+      "minAlt": 15,
+      "maxAlt": 44,
+      "maxSlope": 26,
+      "count": 20
+    },
+    {
+      "id": "stone_13",
+      "name": "Warm Limestone Block",
+      "biome": "valley_meadow",
+      "shape": "slab",
+      "baseColor": "#b8b09c",
+      "accentColor": "#d2cab4",
+      "roughness": 0.84,
+      "metallic": 0.02,
+      "scaleX": 2.3,
+      "scaleY": 0.85,
+      "scaleZ": 1.8,
+      "sinkRatio": 0.38,
+      "minAlt": 15,
+      "maxAlt": 38,
+      "maxSlope": 26,
+      "count": 18
+    },
+    {
+      "id": "stone_14",
+      "name": "Ferruginous Ironstone",
+      "biome": "valley_meadow",
+      "shape": "boulder",
+      "baseColor": "#7c4e3d",
+      "accentColor": "#9e674f",
+      "roughness": 0.82,
+      "metallic": 0.1,
+      "scaleX": 1.7,
+      "scaleY": 1,
+      "scaleZ": 1.5,
+      "sinkRatio": 0.42,
+      "minAlt": 15,
+      "maxAlt": 46,
+      "maxSlope": 28,
+      "count": 16
+    },
+    {
+      "id": "stone_15",
+      "name": "Sun-Bleached Chalk Rock",
+      "biome": "valley_meadow",
+      "shape": "boulder",
+      "baseColor": "#c8c7be",
+      "accentColor": "#e0dfd7",
+      "roughness": 0.9,
+      "metallic": 0.01,
+      "scaleX": 1.55,
+      "scaleY": 0.95,
+      "scaleZ": 1.4,
+      "sinkRatio": 0.4,
+      "minAlt": 15,
+      "maxAlt": 36,
+      "maxSlope": 24,
+      "count": 14
+    },
+    {
+      "id": "stone_16",
+      "name": "Forest Diorite Outcrop",
+      "biome": "conifer_forest",
+      "shape": "boulder",
+      "baseColor": "#5a5f63",
+      "accentColor": "#7b8186",
+      "roughness": 0.84,
+      "metallic": 0.04,
+      "scaleX": 2.8,
+      "scaleY": 1.7,
+      "scaleZ": 2.4,
+      "sinkRatio": 0.42,
+      "minAlt": 20,
+      "maxAlt": 58,
+      "maxSlope": 32,
+      "count": 20
+    },
+    {
+      "id": "stone_17",
+      "name": "Greenstone Moss Rock",
+      "biome": "conifer_forest",
+      "shape": "moss_cap",
+      "baseColor": "#4f5d52",
+      "accentColor": "#3b6836",
+      "roughness": 0.82,
+      "metallic": 0.03,
+      "scaleX": 2.4,
+      "scaleY": 1.4,
+      "scaleZ": 2.1,
+      "sinkRatio": 0.42,
+      "minAlt": 19,
+      "maxAlt": 54,
+      "maxSlope": 30,
+      "count": 18
+    },
+    {
+      "id": "stone_18",
+      "name": "Split Pinewood Granite",
+      "biome": "conifer_forest",
+      "shape": "slab",
+      "baseColor": "#73757a",
+      "accentColor": "#94979d",
+      "roughness": 0.86,
+      "metallic": 0.03,
+      "scaleX": 2.9,
+      "scaleY": 1.1,
+      "scaleZ": 2,
+      "sinkRatio": 0.4,
+      "minAlt": 20,
+      "maxAlt": 58,
+      "maxSlope": 32,
+      "count": 16
+    },
+    {
+      "id": "stone_19",
+      "name": "Weathered Gneiss Block",
+      "biome": "conifer_forest",
+      "shape": "layered_shale",
+      "baseColor": "#676561",
+      "accentColor": "#8b8780",
       "roughness": 0.85,
-      "colorHex": "#7d8286",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
+      "metallic": 0.03,
+      "scaleX": 2.6,
+      "scaleY": 1.5,
+      "scaleZ": 2.2,
+      "sinkRatio": 0.42,
+      "minAlt": 20,
+      "maxAlt": 62,
+      "maxSlope": 32,
+      "count": 16
     },
     {
-      "id": "stone_006",
-      "name": "Standard Fractured Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 1.8,
-      "scaleMaxM": 8.5,
+      "id": "stone_20",
+      "name": "Root-Gripped Forest Rock",
+      "biome": "conifer_forest",
+      "shape": "moss_cap",
+      "baseColor": "#5c564d",
+      "accentColor": "#465d35",
+      "roughness": 0.88,
+      "metallic": 0.02,
+      "scaleX": 1.9,
+      "scaleY": 1.2,
+      "scaleZ": 1.8,
+      "sinkRatio": 0.45,
+      "minAlt": 18,
+      "maxAlt": 52,
+      "maxSlope": 30,
+      "count": 18
+    },
+    {
+      "id": "stone_21",
+      "name": "Quartzite Woodland Stone",
+      "biome": "broadleaf_grove",
+      "shape": "boulder",
+      "baseColor": "#9b9a95",
+      "accentColor": "#c2c0b9",
+      "roughness": 0.74,
+      "metallic": 0.04,
+      "scaleX": 1.6,
+      "scaleY": 1,
+      "scaleZ": 1.5,
+      "sinkRatio": 0.4,
+      "minAlt": 15,
+      "maxAlt": 44,
+      "maxSlope": 28,
+      "count": 16
+    },
+    {
+      "id": "stone_22",
+      "name": "Silver-Speckled Syenite",
+      "biome": "broadleaf_grove",
+      "shape": "boulder",
+      "baseColor": "#76727a",
+      "accentColor": "#a5a1ac",
+      "roughness": 0.72,
+      "metallic": 0.08,
+      "scaleX": 1.9,
+      "scaleY": 1.15,
+      "scaleZ": 1.7,
+      "sinkRatio": 0.42,
+      "minAlt": 16,
+      "maxAlt": 48,
+      "maxSlope": 28,
+      "count": 16
+    },
+    {
+      "id": "stone_23",
+      "name": "Columnar Hex Basalt",
+      "biome": "subalpine",
+      "shape": "basalt_hex",
+      "baseColor": "#32363d",
+      "accentColor": "#4b525b",
+      "roughness": 0.74,
+      "metallic": 0.08,
+      "scaleX": 1.4,
+      "scaleY": 2.8,
+      "scaleZ": 1.4,
+      "sinkRatio": 0.35,
+      "minAlt": 24,
+      "maxAlt": 84,
+      "maxSlope": 42,
+      "count": 18
+    },
+    {
+      "id": "stone_24",
+      "name": "Tall Basalt Organ Cluster",
+      "biome": "subalpine",
+      "shape": "basalt_hex",
+      "baseColor": "#2b2e35",
+      "accentColor": "#454a54",
+      "roughness": 0.72,
+      "metallic": 0.09,
+      "scaleX": 2.1,
+      "scaleY": 3.6,
+      "scaleZ": 2,
+      "sinkRatio": 0.35,
+      "minAlt": 28,
+      "maxAlt": 88,
+      "maxSlope": 44,
+      "count": 14
+    },
+    {
+      "id": "stone_25",
+      "name": "Red Layered Shale",
+      "biome": "subalpine",
+      "shape": "layered_shale",
+      "baseColor": "#874c3c",
+      "accentColor": "#ad6a56",
+      "roughness": 0.88,
+      "metallic": 0.02,
+      "scaleX": 2.8,
+      "scaleY": 1.5,
+      "scaleZ": 2.3,
+      "sinkRatio": 0.4,
+      "minAlt": 24,
+      "maxAlt": 74,
+      "maxSlope": 40,
+      "count": 16
+    },
+    {
+      "id": "stone_26",
+      "name": "Ochre Sandstone Cliff",
+      "biome": "valley_meadow",
+      "shape": "layered_shale",
+      "baseColor": "#b3844e",
+      "accentColor": "#d1a56f",
+      "roughness": 0.9,
+      "metallic": 0.02,
+      "scaleX": 3.4,
+      "scaleY": 1.8,
+      "scaleZ": 2.6,
+      "sinkRatio": 0.38,
+      "minAlt": 16,
+      "maxAlt": 52,
+      "maxSlope": 36,
+      "count": 16
+    },
+    {
+      "id": "stone_27",
+      "name": "Dark Slate Shelf",
+      "biome": "subalpine",
+      "shape": "slab",
+      "baseColor": "#3c424b",
+      "accentColor": "#58606c",
+      "roughness": 0.78,
+      "metallic": 0.05,
+      "scaleX": 3.2,
+      "scaleY": 0.9,
+      "scaleZ": 2.6,
+      "sinkRatio": 0.38,
+      "minAlt": 28,
+      "maxAlt": 84,
+      "maxSlope": 42,
+      "count": 16
+    },
+    {
+      "id": "stone_28",
+      "name": "Fractured Granite Spire",
+      "biome": "subalpine",
+      "shape": "spire",
+      "baseColor": "#6f747b",
+      "accentColor": "#99a0a8",
+      "roughness": 0.84,
+      "metallic": 0.03,
+      "scaleX": 1.8,
+      "scaleY": 4.2,
+      "scaleZ": 1.7,
+      "sinkRatio": 0.32,
+      "minAlt": 34,
+      "maxAlt": 110,
+      "maxSlope": 48,
+      "count": 16
+    },
+    {
+      "id": "stone_29",
+      "name": "Jagged Crag Monolith",
+      "biome": "subalpine",
+      "shape": "monolith",
+      "baseColor": "#565a62",
+      "accentColor": "#797e88",
+      "roughness": 0.86,
+      "metallic": 0.03,
+      "scaleX": 2.6,
+      "scaleY": 4.8,
+      "scaleZ": 2.2,
+      "sinkRatio": 0.3,
+      "minAlt": 36,
+      "maxAlt": 120,
+      "maxSlope": 48,
+      "count": 14
+    },
+    {
+      "id": "stone_30",
+      "name": "Serpentine Cliff Slab",
+      "biome": "subalpine",
+      "shape": "slab",
+      "baseColor": "#475b50",
+      "accentColor": "#688073",
+      "roughness": 0.76,
+      "metallic": 0.05,
+      "scaleX": 2.8,
+      "scaleY": 1,
+      "scaleZ": 2.2,
+      "sinkRatio": 0.38,
+      "minAlt": 26,
+      "maxAlt": 76,
+      "maxSlope": 40,
+      "count": 14
+    },
+    {
+      "id": "stone_31",
+      "name": "Obsidian Shard Ridge",
+      "biome": "subalpine",
+      "shape": "spire",
+      "baseColor": "#1f2128",
+      "accentColor": "#3e4452",
+      "roughness": 0.26,
+      "metallic": 0.28,
+      "scaleX": 1.3,
+      "scaleY": 3.2,
+      "scaleZ": 1.2,
+      "sinkRatio": 0.36,
+      "minAlt": 36,
+      "maxAlt": 96,
+      "maxSlope": 46,
+      "count": 12
+    },
+    {
+      "id": "stone_32",
+      "name": "Terraced Dolomite Slab",
+      "biome": "subalpine",
+      "shape": "layered_shale",
+      "baseColor": "#92918b",
+      "accentColor": "#b5b4ad",
+      "roughness": 0.82,
+      "metallic": 0.02,
+      "scaleX": 3,
+      "scaleY": 1.4,
+      "scaleZ": 2.4,
+      "sinkRatio": 0.4,
+      "minAlt": 30,
+      "maxAlt": 86,
+      "maxSlope": 40,
+      "count": 14
+    },
+    {
+      "id": "stone_33",
+      "name": "Natural Stone Archway",
+      "biome": "valley_meadow",
+      "shape": "arch_cluster",
+      "baseColor": "#6c6e70",
+      "accentColor": "#8e9296",
+      "roughness": 0.86,
+      "metallic": 0.02,
+      "scaleX": 4.4,
+      "scaleY": 3.1,
+      "scaleZ": 2.4,
+      "sinkRatio": 0.28,
+      "minAlt": 16,
+      "maxAlt": 60,
+      "maxSlope": 30,
+      "count": 8
+    },
+    {
+      "id": "stone_34",
+      "name": "Twin Ridge Monoliths",
+      "biome": "subalpine",
+      "shape": "arch_cluster",
+      "baseColor": "#595e66",
+      "accentColor": "#7f858f",
       "roughness": 0.85,
-      "colorHex": "#7d8286",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_007",
-      "name": "Heavy Fractured Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 2.61,
-      "scaleMaxM": 12.32,
-      "roughness": 0.85,
-      "colorHex": "#7d8286",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_008",
-      "name": "Colossal Fractured Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 3.6,
-      "scaleMaxM": 17,
-      "roughness": 0.85,
-      "colorHex": "#7d8286",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_009",
-      "name": "Fine Iron-Stained Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.99,
-      "scaleMaxM": 4.68,
-      "roughness": 0.91,
-      "colorHex": "#5e6367",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_010",
-      "name": "Standard Iron-Stained Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 1.8,
-      "scaleMaxM": 8.5,
-      "roughness": 0.91,
-      "colorHex": "#5e6367",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_011",
-      "name": "Heavy Iron-Stained Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 2.61,
-      "scaleMaxM": 12.32,
-      "roughness": 0.91,
-      "colorHex": "#5e6367",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_012",
-      "name": "Colossal Iron-Stained Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 3.6,
-      "scaleMaxM": 17,
-      "roughness": 0.91,
-      "colorHex": "#5e6367",
-      "mossAffinity": 0.45,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_013",
-      "name": "Fine Lichen-Capped Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.99,
-      "scaleMaxM": 4.68,
-      "roughness": 0.97,
-      "colorHex": "#898b88",
-      "mossAffinity": 0.7,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_014",
-      "name": "Standard Lichen-Capped Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 1.8,
-      "scaleMaxM": 8.5,
-      "roughness": 0.97,
-      "colorHex": "#898b88",
-      "mossAffinity": 0.7,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_015",
-      "name": "Heavy Lichen-Capped Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 2.61,
-      "scaleMaxM": 12.32,
-      "roughness": 0.97,
-      "colorHex": "#898b88",
-      "mossAffinity": 0.7,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_016",
-      "name": "Colossal Lichen-Capped Granite Boulder",
-      "category": "boulder",
-      "biomes": [
-        "subalpine_conifer",
-        "alpine_cliff",
-        "meadow_valley"
-      ],
-      "scaleMinM": 3.6,
-      "scaleMaxM": 17,
-      "roughness": 0.97,
-      "colorHex": "#898b88",
-      "mossAffinity": 0.7,
-      "maxSlopeDeg": 45,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_017",
-      "name": "Fine Weathered River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.07,
-      "scaleMaxM": 0.36,
-      "roughness": 0.33,
-      "colorHex": "#5c6165",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_018",
-      "name": "Standard Weathered River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.12,
-      "scaleMaxM": 0.65,
-      "roughness": 0.33,
-      "colorHex": "#5c6165",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_019",
-      "name": "Heavy Weathered River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.17,
-      "scaleMaxM": 0.94,
-      "roughness": 0.33,
-      "colorHex": "#5c6165",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_020",
-      "name": "Colossal Weathered River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.24,
-      "scaleMaxM": 1.3,
-      "roughness": 0.33,
-      "colorHex": "#5c6165",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_021",
-      "name": "Fine Fractured River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.07,
-      "scaleMaxM": 0.36,
-      "roughness": 0.39,
-      "colorHex": "#6b6862",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_022",
-      "name": "Standard Fractured River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.12,
-      "scaleMaxM": 0.65,
-      "roughness": 0.39,
-      "colorHex": "#6b6862",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_023",
-      "name": "Heavy Fractured River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.17,
-      "scaleMaxM": 0.94,
-      "roughness": 0.39,
-      "colorHex": "#6b6862",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_024",
-      "name": "Colossal Fractured River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.24,
-      "scaleMaxM": 1.3,
-      "roughness": 0.39,
-      "colorHex": "#6b6862",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_025",
-      "name": "Fine Iron-Stained River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.07,
-      "scaleMaxM": 0.36,
-      "roughness": 0.45,
-      "colorHex": "#4f5459",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_026",
-      "name": "Standard Iron-Stained River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.12,
-      "scaleMaxM": 0.65,
-      "roughness": 0.45,
-      "colorHex": "#4f5459",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_027",
-      "name": "Heavy Iron-Stained River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.17,
-      "scaleMaxM": 0.94,
-      "roughness": 0.45,
-      "colorHex": "#4f5459",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_028",
-      "name": "Colossal Iron-Stained River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.24,
-      "scaleMaxM": 1.3,
-      "roughness": 0.45,
-      "colorHex": "#4f5459",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_029",
-      "name": "Fine Lichen-Capped River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.07,
-      "scaleMaxM": 0.36,
-      "roughness": 0.51,
-      "colorHex": "#77716a",
-      "mossAffinity": 0.6,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_030",
-      "name": "Standard Lichen-Capped River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.12,
-      "scaleMaxM": 0.65,
-      "roughness": 0.51,
-      "colorHex": "#77716a",
-      "mossAffinity": 0.6,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_031",
-      "name": "Heavy Lichen-Capped River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.17,
-      "scaleMaxM": 0.94,
-      "roughness": 0.51,
-      "colorHex": "#77716a",
-      "mossAffinity": 0.6,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_032",
-      "name": "Colossal Lichen-Capped River Cobble",
-      "category": "river_stone",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleMinM": 0.24,
-      "scaleMaxM": 1.3,
-      "roughness": 0.51,
-      "colorHex": "#77716a",
-      "mossAffinity": 0.6,
-      "maxSlopeDeg": 28,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_033",
-      "name": "Fine Weathered Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 0.83,
-      "scaleMaxM": 3.96,
-      "roughness": 0.69,
-      "colorHex": "#3e4347",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_034",
-      "name": "Standard Weathered Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 1.5,
-      "scaleMaxM": 7.2,
-      "roughness": 0.69,
-      "colorHex": "#3e4347",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_035",
-      "name": "Heavy Weathered Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 2.17,
-      "scaleMaxM": 10.44,
-      "roughness": 0.69,
-      "colorHex": "#3e4347",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_036",
-      "name": "Colossal Weathered Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 3,
-      "scaleMaxM": 14.4,
-      "roughness": 0.69,
-      "colorHex": "#3e4347",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_037",
-      "name": "Fine Fractured Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 0.83,
-      "scaleMaxM": 3.96,
-      "roughness": 0.75,
-      "colorHex": "#484d52",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_038",
-      "name": "Standard Fractured Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 1.5,
-      "scaleMaxM": 7.2,
-      "roughness": 0.75,
-      "colorHex": "#484d52",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_039",
-      "name": "Heavy Fractured Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 2.17,
-      "scaleMaxM": 10.44,
-      "roughness": 0.75,
-      "colorHex": "#484d52",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_040",
-      "name": "Colossal Fractured Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 3,
-      "scaleMaxM": 14.4,
-      "roughness": 0.75,
-      "colorHex": "#484d52",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_041",
-      "name": "Fine Iron-Stained Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 0.83,
-      "scaleMaxM": 3.96,
-      "roughness": 0.81,
-      "colorHex": "#34393e",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_042",
-      "name": "Standard Iron-Stained Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 1.5,
-      "scaleMaxM": 7.2,
-      "roughness": 0.81,
-      "colorHex": "#34393e",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_043",
-      "name": "Heavy Iron-Stained Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 2.17,
-      "scaleMaxM": 10.44,
-      "roughness": 0.81,
-      "colorHex": "#34393e",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_044",
-      "name": "Colossal Iron-Stained Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 3,
-      "scaleMaxM": 14.4,
-      "roughness": 0.81,
-      "colorHex": "#34393e",
-      "mossAffinity": 0.25,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_045",
-      "name": "Fine Lichen-Capped Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 0.83,
-      "scaleMaxM": 3.96,
-      "roughness": 0.87,
-      "colorHex": "#52575c",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_046",
-      "name": "Standard Lichen-Capped Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 1.5,
-      "scaleMaxM": 7.2,
-      "roughness": 0.87,
-      "colorHex": "#52575c",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_047",
-      "name": "Heavy Lichen-Capped Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 2.17,
-      "scaleMaxM": 10.44,
-      "roughness": 0.87,
-      "colorHex": "#52575c",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_048",
-      "name": "Colossal Lichen-Capped Basalt Column",
-      "category": "basalt",
-      "biomes": [
-        "alpine_cliff",
-        "cave_mouth",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 3,
-      "scaleMaxM": 14.4,
-      "roughness": 0.87,
-      "colorHex": "#52575c",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 70,
-      "archetype": "column"
-    },
-    {
-      "id": "stone_049",
-      "name": "Fine Weathered Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 1.93,
-      "scaleMaxM": 6.6,
-      "roughness": 0.75,
-      "colorHex": "#787c7e",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_050",
-      "name": "Standard Weathered Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 3.5,
-      "scaleMaxM": 12,
-      "roughness": 0.75,
-      "colorHex": "#787c7e",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_051",
-      "name": "Heavy Weathered Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 5.08,
-      "scaleMaxM": 17.4,
-      "roughness": 0.75,
-      "colorHex": "#787c7e",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_052",
-      "name": "Colossal Weathered Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 7,
-      "scaleMaxM": 24,
-      "roughness": 0.75,
-      "colorHex": "#787c7e",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_053",
-      "name": "Fine Fractured Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 1.93,
-      "scaleMaxM": 6.6,
-      "roughness": 0.81,
-      "colorHex": "#696e71",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_054",
-      "name": "Standard Fractured Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 3.5,
-      "scaleMaxM": 12,
-      "roughness": 0.81,
-      "colorHex": "#696e71",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_055",
-      "name": "Heavy Fractured Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 5.08,
-      "scaleMaxM": 17.4,
-      "roughness": 0.81,
-      "colorHex": "#696e71",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_056",
-      "name": "Colossal Fractured Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 7,
-      "scaleMaxM": 24,
-      "roughness": 0.81,
-      "colorHex": "#696e71",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_057",
-      "name": "Fine Iron-Stained Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 1.93,
-      "scaleMaxM": 6.6,
-      "roughness": 0.87,
-      "colorHex": "#858886",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_058",
-      "name": "Standard Iron-Stained Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 3.5,
-      "scaleMaxM": 12,
-      "roughness": 0.87,
-      "colorHex": "#858886",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_059",
-      "name": "Heavy Iron-Stained Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 5.08,
-      "scaleMaxM": 17.4,
-      "roughness": 0.87,
-      "colorHex": "#858886",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_060",
-      "name": "Colossal Iron-Stained Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 7,
-      "scaleMaxM": 24,
-      "roughness": 0.87,
-      "colorHex": "#858886",
-      "mossAffinity": 0.5,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_061",
-      "name": "Fine Lichen-Capped Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 1.93,
-      "scaleMaxM": 6.6,
-      "roughness": 0.93,
-      "colorHex": "#5e6366",
-      "mossAffinity": 0.75,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_062",
-      "name": "Standard Lichen-Capped Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 3.5,
-      "scaleMaxM": 12,
-      "roughness": 0.93,
-      "colorHex": "#5e6366",
-      "mossAffinity": 0.75,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_063",
-      "name": "Heavy Lichen-Capped Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 5.08,
-      "scaleMaxM": 17.4,
-      "roughness": 0.93,
-      "colorHex": "#5e6366",
-      "mossAffinity": 0.75,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_064",
-      "name": "Colossal Lichen-Capped Glacial Erratic",
-      "category": "monolith",
-      "biomes": [
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleMinM": 7,
-      "scaleMaxM": 24,
-      "roughness": 0.93,
-      "colorHex": "#5e6366",
-      "mossAffinity": 0.75,
-      "maxSlopeDeg": 32,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_065",
-      "name": "Fine Weathered Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 0.5,
-      "scaleMaxM": 2.48,
-      "roughness": 0.73,
-      "colorHex": "#57595a",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_066",
-      "name": "Standard Weathered Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 0.9,
-      "scaleMaxM": 4.5,
-      "roughness": 0.73,
-      "colorHex": "#57595a",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_067",
-      "name": "Heavy Weathered Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 1.3,
-      "scaleMaxM": 6.52,
-      "roughness": 0.73,
-      "colorHex": "#57595a",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_068",
-      "name": "Colossal Weathered Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 1.8,
-      "scaleMaxM": 9,
-      "roughness": 0.73,
-      "colorHex": "#57595a",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_069",
-      "name": "Fine Fractured Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 0.5,
-      "scaleMaxM": 2.48,
-      "roughness": 0.79,
-      "colorHex": "#64625d",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_070",
-      "name": "Standard Fractured Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 0.9,
-      "scaleMaxM": 4.5,
-      "roughness": 0.79,
-      "colorHex": "#64625d",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_071",
-      "name": "Heavy Fractured Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 1.3,
-      "scaleMaxM": 6.52,
-      "roughness": 0.79,
-      "colorHex": "#64625d",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_072",
-      "name": "Colossal Fractured Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 1.8,
-      "scaleMaxM": 9,
-      "roughness": 0.79,
-      "colorHex": "#64625d",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_073",
-      "name": "Fine Iron-Stained Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 0.5,
-      "scaleMaxM": 2.48,
-      "roughness": 0.85,
-      "colorHex": "#4c4f51",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_074",
-      "name": "Standard Iron-Stained Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 0.9,
-      "scaleMaxM": 4.5,
-      "roughness": 0.85,
-      "colorHex": "#4c4f51",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_075",
-      "name": "Heavy Iron-Stained Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 1.3,
-      "scaleMaxM": 6.52,
-      "roughness": 0.85,
-      "colorHex": "#4c4f51",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_076",
-      "name": "Colossal Iron-Stained Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 1.8,
-      "scaleMaxM": 9,
-      "roughness": 0.85,
-      "colorHex": "#4c4f51",
-      "mossAffinity": 0.4,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_077",
-      "name": "Fine Lichen-Capped Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 0.5,
-      "scaleMaxM": 2.48,
-      "roughness": 0.91,
-      "colorHex": "#706c64",
-      "mossAffinity": 0.65,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_078",
-      "name": "Standard Lichen-Capped Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 0.9,
-      "scaleMaxM": 4.5,
-      "roughness": 0.91,
-      "colorHex": "#706c64",
-      "mossAffinity": 0.65,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_079",
-      "name": "Heavy Lichen-Capped Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 1.3,
-      "scaleMaxM": 6.52,
-      "roughness": 0.91,
-      "colorHex": "#706c64",
-      "mossAffinity": 0.65,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_080",
-      "name": "Colossal Lichen-Capped Shale Slab",
-      "category": "slab",
-      "biomes": [
-        "riverbed",
-        "cave_mouth",
-        "alpine_cliff"
-      ],
-      "scaleMinM": 1.8,
-      "scaleMaxM": 9,
-      "roughness": 0.91,
-      "colorHex": "#706c64",
-      "mossAffinity": 0.65,
-      "maxSlopeDeg": 40,
-      "archetype": "flat_slab"
-    },
-    {
-      "id": "stone_081",
-      "name": "Fine Weathered Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.03,
-      "scaleMaxM": 0.12,
-      "roughness": 0.39,
-      "colorHex": "#9ea09b",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_082",
-      "name": "Standard Weathered Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.05,
-      "scaleMaxM": 0.22,
-      "roughness": 0.39,
-      "colorHex": "#9ea09b",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_083",
-      "name": "Heavy Weathered Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.07,
-      "scaleMaxM": 0.32,
-      "roughness": 0.39,
-      "colorHex": "#9ea09b",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_084",
-      "name": "Colossal Weathered Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.1,
-      "scaleMaxM": 0.44,
-      "roughness": 0.39,
-      "colorHex": "#9ea09b",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_085",
-      "name": "Fine Fractured Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.03,
-      "scaleMaxM": 0.12,
-      "roughness": 0.45,
-      "colorHex": "#8e8d87",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_086",
-      "name": "Standard Fractured Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.05,
-      "scaleMaxM": 0.22,
-      "roughness": 0.45,
-      "colorHex": "#8e8d87",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_087",
-      "name": "Heavy Fractured Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.07,
-      "scaleMaxM": 0.32,
-      "roughness": 0.45,
-      "colorHex": "#8e8d87",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_088",
-      "name": "Colossal Fractured Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.1,
-      "scaleMaxM": 0.44,
-      "roughness": 0.45,
-      "colorHex": "#8e8d87",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_089",
-      "name": "Fine Iron-Stained Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.03,
-      "scaleMaxM": 0.12,
-      "roughness": 0.51,
-      "colorHex": "#aea99f",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_090",
-      "name": "Standard Iron-Stained Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.05,
-      "scaleMaxM": 0.22,
-      "roughness": 0.51,
-      "colorHex": "#aea99f",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_091",
-      "name": "Heavy Iron-Stained Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.07,
-      "scaleMaxM": 0.32,
-      "roughness": 0.51,
-      "colorHex": "#aea99f",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_092",
-      "name": "Colossal Iron-Stained Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.1,
-      "scaleMaxM": 0.44,
-      "roughness": 0.51,
-      "colorHex": "#aea99f",
-      "mossAffinity": 0.1,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_093",
-      "name": "Fine Lichen-Capped Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.03,
-      "scaleMaxM": 0.12,
-      "roughness": 0.57,
-      "colorHex": "#7d7f7d",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_094",
-      "name": "Standard Lichen-Capped Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.05,
-      "scaleMaxM": 0.22,
-      "roughness": 0.57,
-      "colorHex": "#7d7f7d",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_095",
-      "name": "Heavy Lichen-Capped Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.07,
-      "scaleMaxM": 0.32,
-      "roughness": 0.57,
-      "colorHex": "#7d7f7d",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_096",
-      "name": "Colossal Lichen-Capped Quartz Pebble",
-      "category": "pebble",
-      "biomes": [
-        "riverbed",
-        "lake_shore",
-        "meadow_valley"
-      ],
-      "scaleMinM": 0.1,
-      "scaleMaxM": 0.44,
-      "roughness": 0.57,
-      "colorHex": "#7d7f7d",
-      "mossAffinity": 0.35,
-      "maxSlopeDeg": 30,
-      "archetype": "rounded"
-    },
-    {
-      "id": "stone_097",
-      "name": "Fine Weathered Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.19,
-      "scaleMaxM": 1.04,
-      "roughness": 0.83,
-      "colorHex": "#666c73",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_098",
-      "name": "Standard Weathered Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.35,
-      "scaleMaxM": 1.9,
-      "roughness": 0.83,
-      "colorHex": "#666c73",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_099",
-      "name": "Heavy Weathered Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.51,
-      "scaleMaxM": 2.75,
-      "roughness": 0.83,
-      "colorHex": "#666c73",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_100",
-      "name": "Colossal Weathered Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.7,
-      "scaleMaxM": 3.8,
-      "roughness": 0.83,
-      "colorHex": "#666c73",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_101",
-      "name": "Fine Fractured Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.19,
-      "scaleMaxM": 1.04,
-      "roughness": 0.89,
-      "colorHex": "#757b82",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_102",
-      "name": "Standard Fractured Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.35,
-      "scaleMaxM": 1.9,
-      "roughness": 0.89,
-      "colorHex": "#757b82",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_103",
-      "name": "Heavy Fractured Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.51,
-      "scaleMaxM": 2.75,
-      "roughness": 0.89,
-      "colorHex": "#757b82",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_104",
-      "name": "Colossal Fractured Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.7,
-      "scaleMaxM": 3.8,
-      "roughness": 0.89,
-      "colorHex": "#757b82",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_105",
-      "name": "Fine Iron-Stained Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.19,
-      "scaleMaxM": 1.04,
-      "roughness": 0.95,
-      "colorHex": "#595e64",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_106",
-      "name": "Standard Iron-Stained Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.35,
-      "scaleMaxM": 1.9,
-      "roughness": 0.95,
-      "colorHex": "#595e64",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_107",
-      "name": "Heavy Iron-Stained Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.51,
-      "scaleMaxM": 2.75,
-      "roughness": 0.95,
-      "colorHex": "#595e64",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_108",
-      "name": "Colossal Iron-Stained Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.7,
-      "scaleMaxM": 3.8,
-      "roughness": 0.95,
-      "colorHex": "#595e64",
-      "mossAffinity": 0.08,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_109",
-      "name": "Fine Lichen-Capped Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.19,
-      "scaleMaxM": 1.04,
-      "roughness": 0.98,
-      "colorHex": "#868c93",
-      "mossAffinity": 0.33,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_110",
-      "name": "Standard Lichen-Capped Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.35,
-      "scaleMaxM": 1.9,
-      "roughness": 0.98,
-      "colorHex": "#868c93",
-      "mossAffinity": 0.33,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_111",
-      "name": "Heavy Lichen-Capped Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.51,
-      "scaleMaxM": 2.75,
-      "roughness": 0.98,
-      "colorHex": "#868c93",
-      "mossAffinity": 0.33,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
-    },
-    {
-      "id": "stone_112",
-      "name": "Colossal Lichen-Capped Alpine Scree Block",
-      "category": "cobble",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleMinM": 0.7,
-      "scaleMaxM": 3.8,
-      "roughness": 0.98,
-      "colorHex": "#868c93",
-      "mossAffinity": 0.33,
-      "maxSlopeDeg": 58,
-      "archetype": "angular"
+      "metallic": 0.03,
+      "scaleX": 3.8,
+      "scaleY": 3.6,
+      "scaleZ": 2.2,
+      "sinkRatio": 0.3,
+      "minAlt": 32,
+      "maxAlt": 96,
+      "maxSlope": 42,
+      "count": 10
+    },
+    {
+      "id": "stone_35",
+      "name": "Rusty Banded Chert",
+      "biome": "subalpine",
+      "shape": "layered_shale",
+      "baseColor": "#7e5b47",
+      "accentColor": "#a47e65",
+      "roughness": 0.8,
+      "metallic": 0.05,
+      "scaleX": 2.2,
+      "scaleY": 1.2,
+      "scaleZ": 1.9,
+      "sinkRatio": 0.4,
+      "minAlt": 26,
+      "maxAlt": 74,
+      "maxSlope": 38,
+      "count": 14
+    },
+    {
+      "id": "stone_36",
+      "name": "Gabbro Quarry Block",
+      "biome": "conifer_forest",
+      "shape": "monolith",
+      "baseColor": "#3d4145",
+      "accentColor": "#5b6066",
+      "roughness": 0.8,
+      "metallic": 0.08,
+      "scaleX": 2.6,
+      "scaleY": 2.2,
+      "scaleZ": 2.4,
+      "sinkRatio": 0.38,
+      "minAlt": 20,
+      "maxAlt": 66,
+      "maxSlope": 36,
+      "count": 14
+    },
+    {
+      "id": "stone_37",
+      "name": "Glacial Erratic Boulder",
+      "biome": "snow_peak",
+      "shape": "glacial_erratic",
+      "baseColor": "#7d8792",
+      "accentColor": "#dce5ef",
+      "roughness": 0.78,
+      "metallic": 0.03,
+      "scaleX": 3.2,
+      "scaleY": 2.2,
+      "scaleZ": 2.8,
+      "sinkRatio": 0.36,
+      "minAlt": 56,
+      "maxAlt": 140,
+      "maxSlope": 42,
+      "count": 16
+    },
+    {
+      "id": "stone_38",
+      "name": "Snow-Dusted Granite",
+      "biome": "snow_peak",
+      "shape": "glacial_erratic",
+      "baseColor": "#68717c",
+      "accentColor": "#e6eef5",
+      "roughness": 0.8,
+      "metallic": 0.02,
+      "scaleX": 2.6,
+      "scaleY": 1.8,
+      "scaleZ": 2.3,
+      "sinkRatio": 0.38,
+      "minAlt": 52,
+      "maxAlt": 136,
+      "maxSlope": 44,
+      "count": 18
+    },
+    {
+      "id": "stone_39",
+      "name": "Frost-Cracked Quartzite",
+      "biome": "snow_peak",
+      "shape": "spire",
+      "baseColor": "#9ca5ae",
+      "accentColor": "#e4edf4",
+      "roughness": 0.7,
+      "metallic": 0.05,
+      "scaleX": 1.8,
+      "scaleY": 2.9,
+      "scaleZ": 1.6,
+      "sinkRatio": 0.34,
+      "minAlt": 58,
+      "maxAlt": 148,
+      "maxSlope": 46,
+      "count": 14
+    },
+    {
+      "id": "stone_40",
+      "name": "Blue Glacial Ice-Rock",
+      "biome": "snow_peak",
+      "shape": "glacial_erratic",
+      "baseColor": "#5c7d96",
+      "accentColor": "#c5dff0",
+      "roughness": 0.34,
+      "metallic": 0.12,
+      "scaleX": 2.5,
+      "scaleY": 1.9,
+      "scaleZ": 2.2,
+      "sinkRatio": 0.36,
+      "minAlt": 62,
+      "maxAlt": 155,
+      "maxSlope": 44,
+      "count": 14
+    },
+    {
+      "id": "stone_41",
+      "name": "High Scree Rubble",
+      "biome": "snow_peak",
+      "shape": "boulder",
+      "baseColor": "#646970",
+      "accentColor": "#9aa2ab",
+      "roughness": 0.9,
+      "metallic": 0.02,
+      "scaleX": 1.4,
+      "scaleY": 0.8,
+      "scaleZ": 1.3,
+      "sinkRatio": 0.44,
+      "minAlt": 48,
+      "maxAlt": 132,
+      "maxSlope": 46,
+      "count": 22
+    },
+    {
+      "id": "stone_42",
+      "name": "Rime-Coated Monolith",
+      "biome": "snow_peak",
+      "shape": "monolith",
+      "baseColor": "#59626d",
+      "accentColor": "#e8f0f6",
+      "roughness": 0.76,
+      "metallic": 0.03,
+      "scaleX": 2.4,
+      "scaleY": 4,
+      "scaleZ": 2,
+      "sinkRatio": 0.32,
+      "minAlt": 60,
+      "maxAlt": 150,
+      "maxSlope": 48,
+      "count": 12
+    },
+    {
+      "id": "stone_43",
+      "name": "White Marble Ridge Stone",
+      "biome": "snow_peak",
+      "shape": "slab",
+      "baseColor": "#c9ccd0",
+      "accentColor": "#eef1f3",
+      "roughness": 0.6,
+      "metallic": 0.04,
+      "scaleX": 2.8,
+      "scaleY": 1.1,
+      "scaleZ": 2.2,
+      "sinkRatio": 0.38,
+      "minAlt": 50,
+      "maxAlt": 130,
+      "maxSlope": 42,
+      "count": 12
+    },
+    {
+      "id": "stone_44",
+      "name": "Frozen Slate Fin",
+      "biome": "snow_peak",
+      "shape": "spire",
+      "baseColor": "#424a56",
+      "accentColor": "#cad6e2",
+      "roughness": 0.74,
+      "metallic": 0.05,
+      "scaleX": 1.4,
+      "scaleY": 3.4,
+      "scaleZ": 1.1,
+      "sinkRatio": 0.32,
+      "minAlt": 62,
+      "maxAlt": 148,
+      "maxSlope": 48,
+      "count": 14
+    },
+    {
+      "id": "stone_45",
+      "name": "Amethyst Geode Boulder",
+      "biome": "subalpine",
+      "shape": "boulder",
+      "baseColor": "#4e4756",
+      "accentColor": "#8d5fb5",
+      "roughness": 0.44,
+      "metallic": 0.18,
+      "scaleX": 1.6,
+      "scaleY": 1.2,
+      "scaleZ": 1.5,
+      "sinkRatio": 0.4,
+      "minAlt": 22,
+      "maxAlt": 74,
+      "maxSlope": 36,
+      "count": 12
+    },
+    {
+      "id": "stone_46",
+      "name": "Emerald Malachite Rock",
+      "biome": "river_bank",
+      "shape": "boulder",
+      "baseColor": "#3a5c4e",
+      "accentColor": "#36a477",
+      "roughness": 0.46,
+      "metallic": 0.16,
+      "scaleX": 1.4,
+      "scaleY": 0.95,
+      "scaleZ": 1.3,
+      "sinkRatio": 0.42,
+      "minAlt": 12,
+      "maxAlt": 34,
+      "maxSlope": 30,
+      "count": 12
+    },
+    {
+      "id": "stone_47",
+      "name": "Golden Pyrite Outcrop",
+      "biome": "subalpine",
+      "shape": "monolith",
+      "baseColor": "#55534e",
+      "accentColor": "#caa43d",
+      "roughness": 0.42,
+      "metallic": 0.36,
+      "scaleX": 1.8,
+      "scaleY": 1.8,
+      "scaleZ": 1.6,
+      "sinkRatio": 0.38,
+      "minAlt": 24,
+      "maxAlt": 78,
+      "maxSlope": 38,
+      "count": 10
+    },
+    {
+      "id": "stone_48",
+      "name": "Pink Rose Feldspar",
+      "biome": "valley_meadow",
+      "shape": "boulder",
+      "baseColor": "#b28d8c",
+      "accentColor": "#d6b2b0",
+      "roughness": 0.66,
+      "metallic": 0.04,
+      "scaleX": 1.7,
+      "scaleY": 1,
+      "scaleZ": 1.5,
+      "sinkRatio": 0.4,
+      "minAlt": 16,
+      "maxAlt": 46,
+      "maxSlope": 28,
+      "count": 12
+    },
+    {
+      "id": "stone_49",
+      "name": "Volcanic Pumice Cluster",
+      "biome": "subalpine",
+      "shape": "boulder",
+      "baseColor": "#78746f",
+      "accentColor": "#9b9690",
+      "roughness": 0.96,
+      "metallic": 0.01,
+      "scaleX": 1.6,
+      "scaleY": 1,
+      "scaleZ": 1.5,
+      "sinkRatio": 0.42,
+      "minAlt": 24,
+      "maxAlt": 72,
+      "maxSlope": 36,
+      "count": 14
+    },
+    {
+      "id": "stone_50",
+      "name": "Carved Ancient Standing Stone",
+      "biome": "valley_meadow",
+      "shape": "monolith",
+      "baseColor": "#6f7276",
+      "accentColor": "#a0a49e",
+      "roughness": 0.82,
+      "metallic": 0.04,
+      "scaleX": 1.2,
+      "scaleY": 3.6,
+      "scaleZ": 0.85,
+      "sinkRatio": 0.22,
+      "minAlt": 16,
+      "maxAlt": 46,
+      "maxSlope": 22,
+      "count": 8
     }
   ],
-  "microDetails": [
-    {
-      "id": "detail_001",
-      "name": "Minor Fresh Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 2.94,
-      "clusterRadiusM": 1.05,
-      "colorHex": "#4a3b2e"
-    },
-    {
-      "id": "detail_002",
-      "name": "Mid Fresh Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 4.2,
-      "clusterRadiusM": 1.5,
-      "colorHex": "#4a3b2e"
-    },
-    {
-      "id": "detail_003",
-      "name": "Clustered Fresh Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 5.88,
-      "clusterRadiusM": 2.1,
-      "colorHex": "#4a3b2e"
-    },
-    {
-      "id": "detail_004",
-      "name": "Minor Aged Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 2.94,
-      "clusterRadiusM": 1.05,
-      "colorHex": "#594737"
-    },
-    {
-      "id": "detail_005",
-      "name": "Mid Aged Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 4.2,
-      "clusterRadiusM": 1.5,
-      "colorHex": "#594737"
-    },
-    {
-      "id": "detail_006",
-      "name": "Clustered Aged Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 5.88,
-      "clusterRadiusM": 2.1,
-      "colorHex": "#594737"
-    },
-    {
-      "id": "detail_007",
-      "name": "Minor Damp Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 2.94,
-      "clusterRadiusM": 1.05,
-      "colorHex": "#3f3429"
-    },
-    {
-      "id": "detail_008",
-      "name": "Mid Damp Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 4.2,
-      "clusterRadiusM": 1.5,
-      "colorHex": "#3f3429"
-    },
-    {
-      "id": "detail_009",
-      "name": "Clustered Damp Fallen Timber Log",
-      "category": "fallen_log",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 5.88,
-      "clusterRadiusM": 2.1,
-      "colorHex": "#3f3429"
-    },
-    {
-      "id": "detail_010",
-      "name": "Minor Fresh Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.8,
-      "clusterRadiusM": 0.63,
-      "colorHex": "#4f4033"
-    },
-    {
-      "id": "detail_011",
-      "name": "Mid Fresh Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.15,
-      "clusterRadiusM": 0.9,
-      "colorHex": "#4f4033"
-    },
-    {
-      "id": "detail_012",
-      "name": "Clustered Fresh Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.61,
-      "clusterRadiusM": 1.26,
-      "colorHex": "#4f4033"
-    },
-    {
-      "id": "detail_013",
-      "name": "Minor Aged Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.8,
-      "clusterRadiusM": 0.63,
-      "colorHex": "#5c4b3c"
-    },
-    {
-      "id": "detail_014",
-      "name": "Mid Aged Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.15,
-      "clusterRadiusM": 0.9,
-      "colorHex": "#5c4b3c"
-    },
-    {
-      "id": "detail_015",
-      "name": "Clustered Aged Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.61,
-      "clusterRadiusM": 1.26,
-      "colorHex": "#5c4b3c"
-    },
-    {
-      "id": "detail_016",
-      "name": "Minor Damp Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.8,
-      "clusterRadiusM": 0.63,
-      "colorHex": "#45382c"
-    },
-    {
-      "id": "detail_017",
-      "name": "Mid Damp Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.15,
-      "clusterRadiusM": 0.9,
-      "colorHex": "#45382c"
-    },
-    {
-      "id": "detail_018",
-      "name": "Clustered Damp Hollow Cedar Stump",
-      "category": "stump",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.61,
-      "clusterRadiusM": 1.26,
-      "colorHex": "#45382c"
-    },
-    {
-      "id": "detail_019",
-      "name": "Minor Fresh Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.2,
-      "clusterRadiusM": 0.28,
-      "colorHex": "#b08a62"
-    },
-    {
-      "id": "detail_020",
-      "name": "Mid Fresh Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.28,
-      "clusterRadiusM": 0.4,
-      "colorHex": "#b08a62"
-    },
-    {
-      "id": "detail_021",
-      "name": "Clustered Fresh Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.39,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#b08a62"
-    },
-    {
-      "id": "detail_022",
-      "name": "Minor Aged Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.2,
-      "clusterRadiusM": 0.28,
-      "colorHex": "#8f5a3f"
-    },
-    {
-      "id": "detail_023",
-      "name": "Mid Aged Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.28,
-      "clusterRadiusM": 0.4,
-      "colorHex": "#8f5a3f"
-    },
-    {
-      "id": "detail_024",
-      "name": "Clustered Aged Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.39,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#8f5a3f"
-    },
-    {
-      "id": "detail_025",
-      "name": "Minor Damp Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.2,
-      "clusterRadiusM": 0.28,
-      "colorHex": "#c7a47b"
-    },
-    {
-      "id": "detail_026",
-      "name": "Mid Damp Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.28,
-      "clusterRadiusM": 0.4,
-      "colorHex": "#c7a47b"
-    },
-    {
-      "id": "detail_027",
-      "name": "Clustered Damp Bracket Fungus Cluster",
-      "category": "mushroom",
-      "biomes": [
-        "temperate_forest",
-        "cave_mouth"
-      ],
-      "scaleM": 0.39,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#c7a47b"
-    },
-    {
-      "id": "detail_028",
-      "name": "Minor Fresh Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 1.01,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#4d5f34"
-    },
-    {
-      "id": "detail_029",
-      "name": "Mid Fresh Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 1.45,
-      "clusterRadiusM": 0.8,
-      "colorHex": "#4d5f34"
-    },
-    {
-      "id": "detail_030",
-      "name": "Clustered Fresh Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 2.03,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#4d5f34"
-    },
-    {
-      "id": "detail_031",
-      "name": "Minor Aged Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 1.01,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#5c432e"
-    },
-    {
-      "id": "detail_032",
-      "name": "Mid Aged Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 1.45,
-      "clusterRadiusM": 0.8,
-      "colorHex": "#5c432e"
-    },
-    {
-      "id": "detail_033",
-      "name": "Clustered Aged Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 2.03,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#5c432e"
-    },
-    {
-      "id": "detail_034",
-      "name": "Minor Damp Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 1.01,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#65723c"
-    },
-    {
-      "id": "detail_035",
-      "name": "Mid Damp Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 1.45,
-      "clusterRadiusM": 0.8,
-      "colorHex": "#65723c"
-    },
-    {
-      "id": "detail_036",
-      "name": "Clustered Damp Lakeside Cattail",
-      "category": "reed",
-      "biomes": [
-        "lake_shore",
-        "riverbed"
-      ],
-      "scaleM": 2.03,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#65723c"
-    },
-    {
-      "id": "detail_037",
-      "name": "Minor Fresh Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.1,
-      "clusterRadiusM": 0.42,
-      "colorHex": "#5b3f2b"
-    },
-    {
-      "id": "detail_038",
-      "name": "Mid Fresh Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.14,
-      "clusterRadiusM": 0.6,
-      "colorHex": "#5b3f2b"
-    },
-    {
-      "id": "detail_039",
-      "name": "Clustered Fresh Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.2,
-      "clusterRadiusM": 0.84,
-      "colorHex": "#5b3f2b"
-    },
-    {
-      "id": "detail_040",
-      "name": "Minor Aged Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.1,
-      "clusterRadiusM": 0.42,
-      "colorHex": "#4e3523"
-    },
-    {
-      "id": "detail_041",
-      "name": "Mid Aged Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.14,
-      "clusterRadiusM": 0.6,
-      "colorHex": "#4e3523"
-    },
-    {
-      "id": "detail_042",
-      "name": "Clustered Aged Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.2,
-      "clusterRadiusM": 0.84,
-      "colorHex": "#4e3523"
-    },
-    {
-      "id": "detail_043",
-      "name": "Minor Damp Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.1,
-      "clusterRadiusM": 0.42,
-      "colorHex": "#6b4d35"
-    },
-    {
-      "id": "detail_044",
-      "name": "Mid Damp Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.14,
-      "clusterRadiusM": 0.6,
-      "colorHex": "#6b4d35"
-    },
-    {
-      "id": "detail_045",
-      "name": "Clustered Damp Conifer Cone Scatter",
-      "category": "pinecone",
-      "biomes": [
-        "temperate_forest",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.2,
-      "clusterRadiusM": 0.84,
-      "colorHex": "#6b4d35"
-    },
-    {
-      "id": "detail_046",
-      "name": "Minor Fresh Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 1.96,
-      "clusterRadiusM": 0.77,
-      "colorHex": "#8a8275"
-    },
-    {
-      "id": "detail_047",
-      "name": "Mid Fresh Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 2.8,
-      "clusterRadiusM": 1.1,
-      "colorHex": "#8a8275"
-    },
-    {
-      "id": "detail_048",
-      "name": "Clustered Fresh Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 3.92,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#8a8275"
-    },
-    {
-      "id": "detail_049",
-      "name": "Minor Aged Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 1.96,
-      "clusterRadiusM": 0.77,
-      "colorHex": "#7b7367"
-    },
-    {
-      "id": "detail_050",
-      "name": "Mid Aged Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 2.8,
-      "clusterRadiusM": 1.1,
-      "colorHex": "#7b7367"
-    },
-    {
-      "id": "detail_051",
-      "name": "Clustered Aged Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 3.92,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#7b7367"
-    },
-    {
-      "id": "detail_052",
-      "name": "Minor Damp Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 1.96,
-      "clusterRadiusM": 0.77,
-      "colorHex": "#989082"
-    },
-    {
-      "id": "detail_053",
-      "name": "Mid Damp Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 2.8,
-      "clusterRadiusM": 1.1,
-      "colorHex": "#989082"
-    },
-    {
-      "id": "detail_054",
-      "name": "Clustered Damp Bleached Driftwood",
-      "category": "driftwood",
-      "biomes": [
-        "riverbed",
-        "lake_shore"
-      ],
-      "scaleM": 3.92,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#989082"
-    },
-    {
-      "id": "detail_055",
-      "name": "Minor Fresh Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.52,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#544638"
-    },
-    {
-      "id": "detail_056",
-      "name": "Mid Fresh Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.75,
-      "clusterRadiusM": 0.8,
-      "colorHex": "#544638"
-    },
-    {
-      "id": "detail_057",
-      "name": "Clustered Fresh Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.05,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#544638"
-    },
-    {
-      "id": "detail_058",
-      "name": "Minor Aged Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.52,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#473c30"
-    },
-    {
-      "id": "detail_059",
-      "name": "Mid Aged Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.75,
-      "clusterRadiusM": 0.8,
-      "colorHex": "#473c30"
-    },
-    {
-      "id": "detail_060",
-      "name": "Clustered Aged Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.05,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#473c30"
-    },
-    {
-      "id": "detail_061",
-      "name": "Minor Damp Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.52,
-      "clusterRadiusM": 0.56,
-      "colorHex": "#615242"
-    },
-    {
-      "id": "detail_062",
-      "name": "Mid Damp Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 0.75,
-      "clusterRadiusM": 0.8,
-      "colorHex": "#615242"
-    },
-    {
-      "id": "detail_063",
-      "name": "Clustered Damp Dead Twig Bundle",
-      "category": "twig_cluster",
-      "biomes": [
-        "temperate_forest",
-        "meadow_valley"
-      ],
-      "scaleM": 1.05,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#615242"
-    },
-    {
-      "id": "detail_064",
-      "name": "Minor Fresh Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.42,
-      "clusterRadiusM": 0.35,
-      "colorHex": "#8a944a"
-    },
-    {
-      "id": "detail_065",
-      "name": "Mid Fresh Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.6,
-      "clusterRadiusM": 0.5,
-      "colorHex": "#8a944a"
-    },
-    {
-      "id": "detail_066",
-      "name": "Clustered Fresh Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.84,
-      "clusterRadiusM": 0.7,
-      "colorHex": "#8a944a"
-    },
-    {
-      "id": "detail_067",
-      "name": "Minor Aged Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.42,
-      "clusterRadiusM": 0.35,
-      "colorHex": "#7c8958"
-    },
-    {
-      "id": "detail_068",
-      "name": "Mid Aged Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.6,
-      "clusterRadiusM": 0.5,
-      "colorHex": "#7c8958"
-    },
-    {
-      "id": "detail_069",
-      "name": "Clustered Aged Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.84,
-      "clusterRadiusM": 0.7,
-      "colorHex": "#7c8958"
-    },
-    {
-      "id": "detail_070",
-      "name": "Minor Damp Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.42,
-      "clusterRadiusM": 0.35,
-      "colorHex": "#9ea157"
-    },
-    {
-      "id": "detail_071",
-      "name": "Mid Damp Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.6,
-      "clusterRadiusM": 0.5,
-      "colorHex": "#9ea157"
-    },
-    {
-      "id": "detail_072",
-      "name": "Clustered Damp Map Lichen Patch",
-      "category": "lichen",
-      "biomes": [
-        "alpine_cliff",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.84,
-      "clusterRadiusM": 0.7,
-      "colorHex": "#9ea157"
-    },
-    {
-      "id": "detail_073",
-      "name": "Minor Fresh Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 1.47,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#686d72"
-    },
-    {
-      "id": "detail_074",
-      "name": "Mid Fresh Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 2.1,
-      "clusterRadiusM": 2.2,
-      "colorHex": "#686d72"
-    },
-    {
-      "id": "detail_075",
-      "name": "Clustered Fresh Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 2.94,
-      "clusterRadiusM": 3.08,
-      "colorHex": "#686d72"
-    },
-    {
-      "id": "detail_076",
-      "name": "Minor Aged Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 1.47,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#787c80"
-    },
-    {
-      "id": "detail_077",
-      "name": "Mid Aged Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 2.1,
-      "clusterRadiusM": 2.2,
-      "colorHex": "#787c80"
-    },
-    {
-      "id": "detail_078",
-      "name": "Clustered Aged Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 2.94,
-      "clusterRadiusM": 3.08,
-      "colorHex": "#787c80"
-    },
-    {
-      "id": "detail_079",
-      "name": "Minor Damp Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 1.47,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#5a5f64"
-    },
-    {
-      "id": "detail_080",
-      "name": "Mid Damp Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 2.1,
-      "clusterRadiusM": 2.2,
-      "colorHex": "#5a5f64"
-    },
-    {
-      "id": "detail_081",
-      "name": "Clustered Damp Talus Scree Fan",
-      "category": "scree_pile",
-      "biomes": [
-        "alpine_cliff",
-        "snow_peak"
-      ],
-      "scaleM": 2.94,
-      "clusterRadiusM": 3.08,
-      "colorHex": "#5a5f64"
-    },
-    {
-      "id": "detail_082",
-      "name": "Minor Fresh Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 0.88,
-      "clusterRadiusM": 0.77,
-      "colorHex": "#3e612d"
-    },
-    {
-      "id": "detail_083",
-      "name": "Mid Fresh Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 1.25,
-      "clusterRadiusM": 1.1,
-      "colorHex": "#3e612d"
-    },
-    {
-      "id": "detail_084",
-      "name": "Clustered Fresh Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 1.75,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#3e612d"
-    },
-    {
-      "id": "detail_085",
-      "name": "Minor Aged Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 0.88,
-      "clusterRadiusM": 0.77,
-      "colorHex": "#496e35"
-    },
-    {
-      "id": "detail_086",
-      "name": "Mid Aged Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 1.25,
-      "clusterRadiusM": 1.1,
-      "colorHex": "#496e35"
-    },
-    {
-      "id": "detail_087",
-      "name": "Clustered Aged Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 1.75,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#496e35"
-    },
-    {
-      "id": "detail_088",
-      "name": "Minor Damp Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 0.88,
-      "clusterRadiusM": 0.77,
-      "colorHex": "#345327"
-    },
-    {
-      "id": "detail_089",
-      "name": "Mid Damp Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 1.25,
-      "clusterRadiusM": 1.1,
-      "colorHex": "#345327"
-    },
-    {
-      "id": "detail_090",
-      "name": "Clustered Damp Velvet Moss Mat",
-      "category": "moss_patch",
-      "biomes": [
-        "temperate_forest",
-        "riverbed",
-        "cave_mouth"
-      ],
-      "scaleM": 1.75,
-      "clusterRadiusM": 1.54,
-      "colorHex": "#345327"
-    },
-    {
-      "id": "detail_091",
-      "name": "Minor Fresh Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 1.33,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#3f5561"
-    },
-    {
-      "id": "detail_092",
-      "name": "Mid Fresh Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 1.9,
-      "clusterRadiusM": 1.6,
-      "colorHex": "#3f5561"
-    },
-    {
-      "id": "detail_093",
-      "name": "Clustered Fresh Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 2.66,
-      "clusterRadiusM": 2.24,
-      "colorHex": "#3f5561"
-    },
-    {
-      "id": "detail_094",
-      "name": "Minor Aged Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 1.33,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#485d68"
-    },
-    {
-      "id": "detail_095",
-      "name": "Mid Aged Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 1.9,
-      "clusterRadiusM": 1.6,
-      "colorHex": "#485d68"
-    },
-    {
-      "id": "detail_096",
-      "name": "Clustered Aged Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 2.66,
-      "clusterRadiusM": 2.24,
-      "colorHex": "#485d68"
-    },
-    {
-      "id": "detail_097",
-      "name": "Minor Damp Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 1.33,
-      "clusterRadiusM": 1.12,
-      "colorHex": "#384c57"
-    },
-    {
-      "id": "detail_098",
-      "name": "Mid Damp Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 1.9,
-      "clusterRadiusM": 1.6,
-      "colorHex": "#384c57"
-    },
-    {
-      "id": "detail_099",
-      "name": "Clustered Damp Rain Puddle Basin",
-      "category": "puddle_edge",
-      "biomes": [
-        "meadow_valley",
-        "temperate_forest",
-        "riverbed"
-      ],
-      "scaleM": 2.66,
-      "clusterRadiusM": 2.24,
-      "colorHex": "#384c57"
-    },
-    {
-      "id": "detail_100",
-      "name": "Minor Fresh Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.66,
-      "clusterRadiusM": 0.42,
-      "colorHex": "#7d7c77"
-    },
-    {
-      "id": "detail_101",
-      "name": "Mid Fresh Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.95,
-      "clusterRadiusM": 0.6,
-      "colorHex": "#7d7c77"
-    },
-    {
-      "id": "detail_102",
-      "name": "Clustered Fresh Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 1.33,
-      "clusterRadiusM": 0.84,
-      "colorHex": "#7d7c77"
-    },
-    {
-      "id": "detail_103",
-      "name": "Minor Aged Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.66,
-      "clusterRadiusM": 0.42,
-      "colorHex": "#6c6d6a"
-    },
-    {
-      "id": "detail_104",
-      "name": "Mid Aged Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.95,
-      "clusterRadiusM": 0.6,
-      "colorHex": "#6c6d6a"
-    },
-    {
-      "id": "detail_105",
-      "name": "Clustered Aged Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 1.33,
-      "clusterRadiusM": 0.84,
-      "colorHex": "#6c6d6a"
-    },
-    {
-      "id": "detail_106",
-      "name": "Minor Damp Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.66,
-      "clusterRadiusM": 0.42,
-      "colorHex": "#8c8a83"
-    },
-    {
-      "id": "detail_107",
-      "name": "Mid Damp Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 0.95,
-      "clusterRadiusM": 0.6,
-      "colorHex": "#8c8a83"
-    },
-    {
-      "id": "detail_108",
-      "name": "Clustered Damp Stacked Trail Cairn",
-      "category": "trail_marker",
-      "biomes": [
-        "alpine_cliff",
-        "meadow_valley",
-        "subalpine_conifer"
-      ],
-      "scaleM": 1.33,
-      "clusterRadiusM": 0.84,
-      "colorHex": "#8c8a83"
+  "details": [
+    {
+      "id": "detail_01",
+      "name": "Emerald Meadow Grass Tuft",
+      "biome": "valley_meadow",
+      "shape": "grass_tuft",
+      "color": "#3f6e28",
+      "secondaryColor": "#669b3a",
+      "height": 0.72,
+      "radius": 0.32,
+      "minAlt": 14.5,
+      "maxAlt": 42,
+      "maxSlope": 28,
+      "nearWater": false,
+      "count": 48
+    },
+    {
+      "id": "detail_02",
+      "name": "Golden Fescue Clump",
+      "biome": "valley_meadow",
+      "shape": "grass_tuft",
+      "color": "#8b8830",
+      "secondaryColor": "#bca944",
+      "height": 0.65,
+      "radius": 0.3,
+      "minAlt": 15,
+      "maxAlt": 48,
+      "maxSlope": 30,
+      "nearWater": false,
+      "count": 38
+    },
+    {
+      "id": "detail_03",
+      "name": "Silver Mountain Tussock",
+      "biome": "subalpine",
+      "shape": "grass_tuft",
+      "color": "#7e8d6a",
+      "secondaryColor": "#b2bfa0",
+      "height": 0.58,
+      "radius": 0.28,
+      "minAlt": 38,
+      "maxAlt": 76,
+      "maxSlope": 36,
+      "nearWater": false,
+      "count": 34
+    },
+    {
+      "id": "detail_04",
+      "name": "Tall Prairie Switchgrass",
+      "biome": "valley_meadow",
+      "shape": "grass_tuft",
+      "color": "#5c8030",
+      "secondaryColor": "#8faa46",
+      "height": 1.15,
+      "radius": 0.36,
+      "minAlt": 14.5,
+      "maxAlt": 34,
+      "maxSlope": 24,
+      "nearWater": false,
+      "count": 36
+    },
+    {
+      "id": "detail_05",
+      "name": "Deep Woodland Fern",
+      "biome": "conifer_forest",
+      "shape": "fern_rosette",
+      "color": "#295627",
+      "secondaryColor": "#467d39",
+      "height": 0.82,
+      "radius": 0.68,
+      "minAlt": 16,
+      "maxAlt": 52,
+      "maxSlope": 32,
+      "nearWater": false,
+      "count": 42
+    },
+    {
+      "id": "detail_06",
+      "name": "Autumn Bracken Fern",
+      "biome": "conifer_forest",
+      "shape": "fern_rosette",
+      "color": "#8e6326",
+      "secondaryColor": "#ba8633",
+      "height": 0.74,
+      "radius": 0.64,
+      "minAlt": 18,
+      "maxAlt": 54,
+      "maxSlope": 32,
+      "nearWater": false,
+      "count": 28
+    },
+    {
+      "id": "detail_07",
+      "name": "Riverside Maidenhair Fern",
+      "biome": "river_bank",
+      "shape": "fern_rosette",
+      "color": "#387439",
+      "secondaryColor": "#62a85b",
+      "height": 0.56,
+      "radius": 0.52,
+      "minAlt": 13.5,
+      "maxAlt": 24,
+      "maxSlope": 28,
+      "nearWater": true,
+      "count": 32
+    },
+    {
+      "id": "detail_08",
+      "name": "Blue Fescue Mound",
+      "biome": "subalpine",
+      "shape": "grass_tuft",
+      "color": "#4e747a",
+      "secondaryColor": "#7ca5ab",
+      "height": 0.48,
+      "radius": 0.28,
+      "minAlt": 30,
+      "maxAlt": 68,
+      "maxSlope": 34,
+      "nearWater": false,
+      "count": 26
+    },
+    {
+      "id": "detail_09",
+      "name": "Alpine Sedge Tuft",
+      "biome": "river_bank",
+      "shape": "grass_tuft",
+      "color": "#436f32",
+      "secondaryColor": "#6e9e4c",
+      "height": 0.85,
+      "radius": 0.32,
+      "minAlt": 13.5,
+      "maxAlt": 24,
+      "maxSlope": 26,
+      "nearWater": true,
+      "count": 34
+    },
+    {
+      "id": "detail_10",
+      "name": "Frost-Tipped Tundra Grass",
+      "biome": "snow_peak",
+      "shape": "grass_tuft",
+      "color": "#848b79",
+      "secondaryColor": "#d2dbe2",
+      "height": 0.42,
+      "radius": 0.26,
+      "minAlt": 56,
+      "maxAlt": 92,
+      "maxSlope": 36,
+      "nearWater": false,
+      "count": 28
+    },
+    {
+      "id": "detail_11",
+      "name": "Violet Lupine Spike",
+      "biome": "valley_meadow",
+      "shape": "wildflower_cluster",
+      "color": "#3a6a2a",
+      "secondaryColor": "#6e4cc2",
+      "height": 0.85,
+      "radius": 0.34,
+      "minAlt": 15,
+      "maxAlt": 46,
+      "maxSlope": 26,
+      "nearWater": false,
+      "count": 30
+    },
+    {
+      "id": "detail_12",
+      "name": "Alpine White Daisy Patch",
+      "biome": "valley_meadow",
+      "shape": "wildflower_cluster",
+      "color": "#3c6b28",
+      "secondaryColor": "#f0f2f4",
+      "height": 0.48,
+      "radius": 0.34,
+      "minAlt": 15,
+      "maxAlt": 42,
+      "maxSlope": 26,
+      "nearWater": false,
+      "count": 32
+    },
+    {
+      "id": "detail_13",
+      "name": "Wild Scarlet Poppy",
+      "biome": "valley_meadow",
+      "shape": "wildflower_cluster",
+      "color": "#3a6427",
+      "secondaryColor": "#d63e30",
+      "height": 0.56,
+      "radius": 0.32,
+      "minAlt": 15,
+      "maxAlt": 38,
+      "maxSlope": 24,
+      "nearWater": false,
+      "count": 26
+    },
+    {
+      "id": "detail_14",
+      "name": "Golden Buttercup Cluster",
+      "biome": "valley_meadow",
+      "shape": "wildflower_cluster",
+      "color": "#427229",
+      "secondaryColor": "#e8be26",
+      "height": 0.42,
+      "radius": 0.32,
+      "minAlt": 14.5,
+      "maxAlt": 38,
+      "maxSlope": 26,
+      "nearWater": false,
+      "count": 30
+    },
+    {
+      "id": "detail_15",
+      "name": "Sky Blue Forget-Me-Not",
+      "biome": "river_bank",
+      "shape": "wildflower_cluster",
+      "color": "#3d6c31",
+      "secondaryColor": "#4ca4e6",
+      "height": 0.38,
+      "radius": 0.3,
+      "minAlt": 14,
+      "maxAlt": 28,
+      "maxSlope": 26,
+      "nearWater": true,
+      "count": 26
+    },
+    {
+      "id": "detail_16",
+      "name": "Pink Mountain Fireweed",
+      "biome": "subalpine",
+      "shape": "wildflower_cluster",
+      "color": "#3c622b",
+      "secondaryColor": "#cc5c9a",
+      "height": 0.92,
+      "radius": 0.36,
+      "minAlt": 24,
+      "maxAlt": 62,
+      "maxSlope": 32,
+      "nearWater": false,
+      "count": 26
+    },
+    {
+      "id": "detail_17",
+      "name": "Orange Indian Paintbrush",
+      "biome": "subalpine",
+      "shape": "wildflower_cluster",
+      "color": "#46662c",
+      "secondaryColor": "#d95b2b",
+      "height": 0.55,
+      "radius": 0.28,
+      "minAlt": 26,
+      "maxAlt": 64,
+      "maxSlope": 32,
+      "nearWater": false,
+      "count": 22
+    },
+    {
+      "id": "detail_18",
+      "name": "Purple Mountain Heather",
+      "biome": "subalpine",
+      "shape": "wildflower_cluster",
+      "color": "#475b35",
+      "secondaryColor": "#92599e",
+      "height": 0.44,
+      "radius": 0.4,
+      "minAlt": 34,
+      "maxAlt": 74,
+      "maxSlope": 36,
+      "nearWater": false,
+      "count": 28
+    },
+    {
+      "id": "detail_19",
+      "name": "Sunflower Meadow Cluster",
+      "biome": "valley_meadow",
+      "shape": "wildflower_cluster",
+      "color": "#3d6625",
+      "secondaryColor": "#ebb31f",
+      "height": 1.32,
+      "radius": 0.42,
+      "minAlt": 15,
+      "maxAlt": 30,
+      "maxSlope": 20,
+      "nearWater": false,
+      "count": 22
+    },
+    {
+      "id": "detail_20",
+      "name": "White Edelweiss Star",
+      "biome": "snow_peak",
+      "shape": "wildflower_cluster",
+      "color": "#5c7258",
+      "secondaryColor": "#f2f4f6",
+      "height": 0.36,
+      "radius": 0.26,
+      "minAlt": 56,
+      "maxAlt": 96,
+      "maxSlope": 38,
+      "nearWater": false,
+      "count": 18
+    },
+    {
+      "id": "detail_21",
+      "name": "Lagoon Cattail Reeds",
+      "biome": "river_bank",
+      "shape": "reed_stalk",
+      "color": "#3e622d",
+      "secondaryColor": "#5c3d22",
+      "height": 1.65,
+      "radius": 0.32,
+      "minAlt": 13,
+      "maxAlt": 16.5,
+      "maxSlope": 24,
+      "nearWater": true,
+      "count": 36
+    },
+    {
+      "id": "detail_22",
+      "name": "Slender Shore Bulrush",
+      "biome": "river_bank",
+      "shape": "reed_stalk",
+      "color": "#4b7134",
+      "secondaryColor": "#769c4c",
+      "height": 1.4,
+      "radius": 0.26,
+      "minAlt": 13,
+      "maxAlt": 16.2,
+      "maxSlope": 24,
+      "nearWater": true,
+      "count": 34
+    },
+    {
+      "id": "detail_23",
+      "name": "Emerald Lily Pad",
+      "biome": "river_bank",
+      "shape": "lily_pad",
+      "color": "#2f6934",
+      "secondaryColor": "#4a8e49",
+      "height": 0.06,
+      "radius": 0.68,
+      "minAlt": 13.8,
+      "maxAlt": 14.2,
+      "maxSlope": 8,
+      "nearWater": true,
+      "count": 34
+    },
+    {
+      "id": "detail_24",
+      "name": "Blooming Water Lily",
+      "biome": "river_bank",
+      "shape": "lily_pad",
+      "color": "#2d6332",
+      "secondaryColor": "#ec9bb2",
+      "height": 0.18,
+      "radius": 0.72,
+      "minAlt": 13.8,
+      "maxAlt": 14.2,
+      "maxSlope": 8,
+      "nearWater": true,
+      "count": 20
+    },
+    {
+      "id": "detail_25",
+      "name": "Bleached Driftwood Log",
+      "biome": "river_bank",
+      "shape": "driftwood",
+      "color": "#9c9385",
+      "secondaryColor": "#b7ae9f",
+      "height": 0.38,
+      "radius": 1.55,
+      "minAlt": 13.5,
+      "maxAlt": 18,
+      "maxSlope": 22,
+      "nearWater": true,
+      "count": 18
+    },
+    {
+      "id": "detail_26",
+      "name": "Flat Stepping Stone",
+      "biome": "river_bank",
+      "shape": "stepping_stone",
+      "color": "#767a80",
+      "secondaryColor": "#979ca2",
+      "height": 0.18,
+      "radius": 0.65,
+      "minAlt": 13.2,
+      "maxAlt": 17,
+      "maxSlope": 18,
+      "nearWater": true,
+      "count": 24
+    },
+    {
+      "id": "detail_27",
+      "name": "Shoreline Shell Scatter",
+      "biome": "river_bank",
+      "shape": "stepping_stone",
+      "color": "#dfd7c7",
+      "secondaryColor": "#f2ead9",
+      "height": 0.08,
+      "radius": 0.36,
+      "minAlt": 13.6,
+      "maxAlt": 15.8,
+      "maxSlope": 18,
+      "nearWater": true,
+      "count": 22
+    },
+    {
+      "id": "detail_28",
+      "name": "Wet Mossy Creek Log",
+      "biome": "river_bank",
+      "shape": "fallen_log",
+      "color": "#4f3e2e",
+      "secondaryColor": "#3b6431",
+      "height": 0.48,
+      "radius": 1.95,
+      "minAlt": 13.5,
+      "maxAlt": 22,
+      "maxSlope": 20,
+      "nearWater": true,
+      "count": 16
+    },
+    {
+      "id": "detail_29",
+      "name": "Red Spotted Toadstool",
+      "biome": "conifer_forest",
+      "shape": "mushroom_cap",
+      "color": "#e5ded1",
+      "secondaryColor": "#c63228",
+      "height": 0.36,
+      "radius": 0.24,
+      "minAlt": 16,
+      "maxAlt": 52,
+      "maxSlope": 28,
+      "nearWater": false,
+      "count": 26
+    },
+    {
+      "id": "detail_30",
+      "name": "Golden Chanterelle Patch",
+      "biome": "conifer_forest",
+      "shape": "mushroom_cap",
+      "color": "#d9a02a",
+      "secondaryColor": "#efb83e",
+      "height": 0.26,
+      "radius": 0.22,
+      "minAlt": 16,
+      "maxAlt": 48,
+      "maxSlope": 28,
+      "nearWater": false,
+      "count": 24
+    },
+    {
+      "id": "detail_31",
+      "name": "Pale Forest Puffball",
+      "biome": "conifer_forest",
+      "shape": "mushroom_cap",
+      "color": "#d8d4c8",
+      "secondaryColor": "#edeae0",
+      "height": 0.22,
+      "radius": 0.22,
+      "minAlt": 17,
+      "maxAlt": 46,
+      "maxSlope": 26,
+      "nearWater": false,
+      "count": 20
+    },
+    {
+      "id": "detail_32",
+      "name": "Hollow Fallen Cedar Log",
+      "biome": "conifer_forest",
+      "shape": "fallen_log",
+      "color": "#583d28",
+      "secondaryColor": "#3b622e",
+      "height": 0.58,
+      "radius": 2.6,
+      "minAlt": 17,
+      "maxAlt": 50,
+      "maxSlope": 18,
+      "nearWater": false,
+      "count": 18
+    },
+    {
+      "id": "detail_33",
+      "name": "Old Mossy Tree Stump",
+      "biome": "conifer_forest",
+      "shape": "tree_stump",
+      "color": "#5b422d",
+      "secondaryColor": "#8b7050",
+      "height": 0.68,
+      "radius": 0.58,
+      "minAlt": 16,
+      "maxAlt": 52,
+      "maxSlope": 24,
+      "nearWater": false,
+      "count": 22
+    },
+    {
+      "id": "detail_34",
+      "name": "Birch Bark Stump",
+      "biome": "broadleaf_grove",
+      "shape": "tree_stump",
+      "color": "#d4cfc2",
+      "secondaryColor": "#7c6852",
+      "height": 0.56,
+      "radius": 0.44,
+      "minAlt": 15,
+      "maxAlt": 44,
+      "maxSlope": 24,
+      "nearWater": false,
+      "count": 18
+    },
+    {
+      "id": "detail_35",
+      "name": "Pinecone Litter Cluster",
+      "biome": "conifer_forest",
+      "shape": "mushroom_cap",
+      "color": "#5c3d22",
+      "secondaryColor": "#785231",
+      "height": 0.18,
+      "radius": 0.28,
+      "minAlt": 17,
+      "maxAlt": 54,
+      "maxSlope": 28,
+      "nearWater": false,
+      "count": 24
+    },
+    {
+      "id": "detail_36",
+      "name": "Dark Forest Briar Bush",
+      "biome": "conifer_forest",
+      "shape": "bush_clump",
+      "color": "#2c4e28",
+      "secondaryColor": "#426d35",
+      "height": 0.92,
+      "radius": 0.95,
+      "minAlt": 16,
+      "maxAlt": 48,
+      "maxSlope": 30,
+      "nearWater": false,
+      "count": 28
+    },
+    {
+      "id": "detail_37",
+      "name": "Wild Blueberry Shrub",
+      "biome": "subalpine",
+      "shape": "shrub_berry",
+      "color": "#385e2e",
+      "secondaryColor": "#3d5ca6",
+      "height": 0.72,
+      "radius": 0.78,
+      "minAlt": 24,
+      "maxAlt": 62,
+      "maxSlope": 32,
+      "nearWater": false,
+      "count": 24
+    },
+    {
+      "id": "detail_38",
+      "name": "Crimson Cranberry Bush",
+      "biome": "valley_meadow",
+      "shape": "shrub_berry",
+      "color": "#42662f",
+      "secondaryColor": "#b83230",
+      "height": 0.68,
+      "radius": 0.72,
+      "minAlt": 15,
+      "maxAlt": 40,
+      "maxSlope": 28,
+      "nearWater": false,
+      "count": 24
+    },
+    {
+      "id": "detail_39",
+      "name": "Flowering Rhododendron",
+      "biome": "conifer_forest",
+      "shape": "shrub_berry",
+      "color": "#2e552c",
+      "secondaryColor": "#cf5e96",
+      "height": 1.18,
+      "radius": 1.15,
+      "minAlt": 18,
+      "maxAlt": 52,
+      "maxSlope": 30,
+      "nearWater": false,
+      "count": 22
+    },
+    {
+      "id": "detail_40",
+      "name": "Golden Gorse Bush",
+      "biome": "valley_meadow",
+      "shape": "shrub_berry",
+      "color": "#465d28",
+      "secondaryColor": "#ddb022",
+      "height": 0.88,
+      "radius": 0.92,
+      "minAlt": 15,
+      "maxAlt": 38,
+      "maxSlope": 28,
+      "nearWater": false,
+      "count": 22
+    },
+    {
+      "id": "detail_41",
+      "name": "Silver Sagebrush",
+      "biome": "subalpine",
+      "shape": "bush_clump",
+      "color": "#6e7e68",
+      "secondaryColor": "#93a48c",
+      "height": 0.78,
+      "radius": 0.85,
+      "minAlt": 22,
+      "maxAlt": 64,
+      "maxSlope": 34,
+      "nearWater": false,
+      "count": 26
+    },
+    {
+      "id": "detail_42",
+      "name": "Balanced Trail Cairn",
+      "biome": "subalpine",
+      "shape": "stone_cairn",
+      "color": "#7a7d82",
+      "secondaryColor": "#9ea2a8",
+      "height": 1.15,
+      "radius": 0.46,
+      "minAlt": 20,
+      "maxAlt": 92,
+      "maxSlope": 28,
+      "nearWater": false,
+      "count": 18
+    },
+    {
+      "id": "detail_43",
+      "name": "Snow Ridge Marker Cairn",
+      "biome": "snow_peak",
+      "shape": "stone_cairn",
+      "color": "#6c7580",
+      "secondaryColor": "#e2eaf2",
+      "height": 1.32,
+      "radius": 0.52,
+      "minAlt": 54,
+      "maxAlt": 132,
+      "maxSlope": 34,
+      "nearWater": false,
+      "count": 16
+    },
+    {
+      "id": "detail_44",
+      "name": "Explorer Stone Campfire",
+      "biome": "valley_meadow",
+      "shape": "campfire_ring",
+      "color": "#5c5f63",
+      "secondaryColor": "#e67824",
+      "height": 0.48,
+      "radius": 0.92,
+      "minAlt": 15,
+      "maxAlt": 38,
+      "maxSlope": 14,
+      "nearWater": false,
+      "count": 10
+    },
+    {
+      "id": "detail_45",
+      "name": "Quartz Crystal Cluster",
+      "biome": "subalpine",
+      "shape": "crystal_shard",
+      "color": "#b8d6e8",
+      "secondaryColor": "#e8f4fa",
+      "height": 0.68,
+      "radius": 0.42,
+      "minAlt": 26,
+      "maxAlt": 88,
+      "maxSlope": 38,
+      "nearWater": false,
+      "count": 16
+    },
+    {
+      "id": "detail_46",
+      "name": "Amethyst Shard Cluster",
+      "biome": "subalpine",
+      "shape": "crystal_shard",
+      "color": "#8c56ba",
+      "secondaryColor": "#c896ec",
+      "height": 0.62,
+      "radius": 0.38,
+      "minAlt": 28,
+      "maxAlt": 82,
+      "maxSlope": 38,
+      "nearWater": false,
+      "count": 14
+    },
+    {
+      "id": "detail_47",
+      "name": "Emerald Mineral Shard",
+      "biome": "river_bank",
+      "shape": "crystal_shard",
+      "color": "#2f966f",
+      "secondaryColor": "#68d1a6",
+      "height": 0.54,
+      "radius": 0.34,
+      "minAlt": 13.5,
+      "maxAlt": 32,
+      "maxSlope": 34,
+      "nearWater": true,
+      "count": 14
+    },
+    {
+      "id": "detail_48",
+      "name": "Amber Resin Crystal",
+      "biome": "conifer_forest",
+      "shape": "crystal_shard",
+      "color": "#c97d22",
+      "secondaryColor": "#f0b248",
+      "height": 0.52,
+      "radius": 0.32,
+      "minAlt": 18,
+      "maxAlt": 54,
+      "maxSlope": 32,
+      "nearWater": false,
+      "count": 14
+    },
+    {
+      "id": "detail_49",
+      "name": "Dry Twigs & Brush Pile",
+      "biome": "broadleaf_grove",
+      "shape": "driftwood",
+      "color": "#6a563d",
+      "secondaryColor": "#887152",
+      "height": 0.34,
+      "radius": 1.05,
+      "minAlt": 15,
+      "maxAlt": 44,
+      "maxSlope": 24,
+      "nearWater": false,
+      "count": 20
+    },
+    {
+      "id": "detail_50",
+      "name": "Ancient Cobble Stepping Path",
+      "biome": "valley_meadow",
+      "shape": "stepping_stone",
+      "color": "#82837d",
+      "secondaryColor": "#a5a69f",
+      "height": 0.14,
+      "radius": 0.72,
+      "minAlt": 15,
+      "maxAlt": 32,
+      "maxSlope": 16,
+      "nearWater": false,
+      "count": 22
     }
   ]
 }

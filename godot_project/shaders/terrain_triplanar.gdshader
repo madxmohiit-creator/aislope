@@ -3,9 +3,9 @@ render_mode blend_mix, depth_draw_opaque, cull_back, diffuse_burley, specular_sc
 
 global uniform float weather_wetness;
 
-uniform float snow_line_y = 66.0;
-uniform float tree_line_y = 50.0;
-uniform float water_level_y = 12.0;
+uniform float snow_line_y = 74.0;
+uniform float tree_line_y = 54.0;
+uniform float water_level_y = 14.0;
 
 varying float v_world_y;
 varying vec3 v_world_normal;

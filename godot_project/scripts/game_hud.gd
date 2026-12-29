@@ -1,8 +1,9 @@
 class_name GameHUD
 extends CanvasLayer
 
-## Cross-platform HUD for Highvale: biome/elevation/compass/clock readout,
-## weather switcher, 24h time slider, landmark teleport buttons, and mobile touch toggle.
+## Cross-platform HUD for Highvale (Emerald Basin & Twin Fangs):
+## Shows Biome, Elevation, Compass, 24h Clock, and live Character Animation State
+## (Idle / Walking / Sprinting / Crouching / Jumping / Swimming), plus weather & teleport controls.
 
 @export var player_path: NodePath
 @export var weather_path: NodePath
@@ -14,6 +15,7 @@ var _touch_controls: Control = null
 
 var _biome_label: Label
 var _stats_label: Label
+var _state_label: Label
 var _dock_panel: PanelContainer
 var _dock_body: HBoxContainer
 var _toggle_btn: Button
@@ -49,18 +51,25 @@ func _build_top_left_readout() -> void:
 
 	var vbox := VBoxContainer.new()
 	vbox.add_theme_constant_override("separation", 2)
+
 	_biome_label = Label.new()
-	_biome_label.text = "Valley Meadow"
+	_biome_label.text = "Emerald Meadow"
 	_biome_label.add_theme_font_size_override("font_size", 15)
 	_biome_label.add_theme_color_override("font_color", Color(0.95, 0.97, 1.0))
 
 	_stats_label = Label.new()
-	_stats_label.text = "18 m ASL  |  N  |  10:12"
+	_stats_label.text = "19 m ASL  |  N  |  10:12"
 	_stats_label.add_theme_font_size_override("font_size", 12)
 	_stats_label.add_theme_color_override("font_color", Color(0.74, 0.84, 0.92))
 
+	_state_label = Label.new()
+	_state_label.text = "Idle  •  50 Trees  •  50 Stones  •  50 Details"
+	_state_label.add_theme_font_size_override("font_size", 11)
+	_state_label.add_theme_color_override("font_color", Color(0.58, 0.84, 0.76))
+
 	vbox.add_child(_biome_label)
 	vbox.add_child(_stats_label)
+	vbox.add_child(_state_label)
 	panel.add_child(vbox)
 	add_child(panel)
 
@@ -120,7 +129,7 @@ func _build_bottom_dock() -> void:
 	_time_slider.max_value = 24.0
 	_time_slider.step = 0.1
 	_time_slider.value = 10.2
-	_time_slider.custom_minimum_size = Vector2(92.0, 22.0)
+	_time_slider.custom_minimum_size = Vector2(88.0, 22.0)
 	_time_slider.focus_mode = Control.FOCUS_NONE
 	_time_slider.value_changed.connect(func(v: float) -> void:
 		if _weather and _weather.has_method("set_hour"):
@@ -137,10 +146,11 @@ func _build_bottom_dock() -> void:
 	inner.add_child(_cycle_btn)
 
 	for lm in [
-		["Lake", 10.0, 44.0],
-		["Waterfall", TerrainMath.river_center_x(TerrainMath.WATERFALL_Z), TerrainMath.WATERFALL_Z + 18.0],
-		["Cavern", TerrainMath.CAVE_CENTER_X, TerrainMath.CAVE_CENTER_Z + 10.0],
-		["Pass", 42.0, -128.0],
+		["Spawn", TerrainMath.SPAWN_X, TerrainMath.SPAWN_Z],
+		["Swim", TerrainMath.LAKE_CENTER_X, TerrainMath.LAKE_CENTER_Z],
+		["Falls", TerrainMath.river_center_x(TerrainMath.WATERFALL_Z), TerrainMath.WATERFALL_Z + 22.0],
+		["Cavern", TerrainMath.CAVE_CENTER_X, TerrainMath.CAVE_CENTER_Z + 12.0],
+		["Peak", 96.0, -164.0],
 	]:
 		var lx: float = lm[1]
 		var lz: float = lm[2]
@@ -148,6 +158,11 @@ func _build_bottom_dock() -> void:
 			if _player and _player.has_method("teleport_to"):
 				_player.call("teleport_to", lx, lz)
 		))
+
+	inner.add_child(_make_btn("Crouch", func() -> void:
+		if _player and _player.has_method("toggle_crouch"):
+			_player.call("toggle_crouch")
+	))
 
 	if _touch_controls:
 		inner.add_child(_make_btn("Touch", func() -> void:
@@ -181,6 +196,7 @@ func _process(_delta: float) -> void:
 		var py := _player.global_position.y
 		_biome_label.text = TerrainMath.classify_biome(px, pz, py)
 		var yaw: float = float(_player.call("get_yaw")) if _player.has_method("get_yaw") else 0.0
+		var anim_s: String = str(_player.call("get_anim_state")) if _player.has_method("get_anim_state") else "Idle"
 		var hour := 10.2
 		if _weather:
 			hour = float(_weather.get("hour_of_day"))
@@ -189,3 +205,4 @@ func _process(_delta: float) -> void:
 		var hh := int(floor(hour)) % 24
 		var mm := int(floor((hour - floor(hour)) * 60.0)) % 60
 		_stats_label.text = "%d m ASL  |  %s  |  %02d:%02d" % [int(round(py)), _heading_label(yaw), hh, mm]
+		_state_label.text = "%s  •  C Crouch  •  Space Jump  •  Shift Run" % anim_s

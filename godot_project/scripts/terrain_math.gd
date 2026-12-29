@@ -1,24 +1,33 @@
 class_name TerrainMath
 extends RefCounted
 
-const WORLD_HALF_SIZE: float = 280.0
-const WATER_LEVEL: float = 12.0
-const LAKE_CENTER_X: float = -18.0
-const LAKE_CENTER_Z: float = -18.0
-const LAKE_RADIUS: float = 38.0
-const WATERFALL_Z: float = -62.0
-const WATERFALL_TOP_Y: float = 44.0
-const CAVE_CENTER_X: float = -62.0
-const CAVE_CENTER_Z: float = -84.0
-const CAVE_FLOOR_Y: float = 17.5
+## Remade open-world heightfield: Emerald Basin & Twin Fangs (680m x 680m playable core).
+## Features a deep swimmable Azure Lagoon, braided canyon river, wide Cascade Falls,
+## East Mossy Cavern terrace, West Birch/Maple plateau, and twin snow-capped peaks.
+
+const WORLD_HALF_SIZE: float = 340.0
+const WATER_LEVEL: float = 14.0
+const LAKE_CENTER_X: float = 24.0
+const LAKE_CENTER_Z: float = 12.0
+const LAKE_RADIUS: float = 52.0
+const WATERFALL_Z: float = -78.0
+const WATERFALL_TOP_Y: float = 52.0
+const CAVE_CENTER_X: float = 106.0
+const CAVE_CENTER_Z: float = -86.0
+const CAVE_FLOOR_Y: float = 20.5
+const SPAWN_X: float = -32.0
+const SPAWN_Z: float = 66.0
 
 static func river_center_x(z: float) -> float:
-	return sin(z * 0.017) * 26.0 + cos(z * 0.039 + 0.8) * 11.0 + ((z + 18.0) * -0.45 if z < -18.0 else (z + 18.0) * 0.18)
+	# Enters from NW glacier valley, feeds the Azure Lagoon at (24, 12), winds south
+	if z < 12.0:
+		return 24.0 + (z - 12.0) * 0.42 + sin(z * 0.022) * 18.0 + cos(z * 0.048) * 7.0
+	return 24.0 - (z - 12.0) * 0.24 + sin((z - 12.0) * 0.025) * 24.0 + cos(z * 0.05) * 6.0
 
 static func river_half_width(z: float) -> float:
-	var t := clampf((z + 140.0) / 280.0, 0.0, 1.0)
+	var t := clampf((z + 180.0) / 360.0, 0.0, 1.0)
 	t = t * t * (3.0 - 2.0 * t)
-	return 5.5 + t * 6.5
+	return 6.8 + t * 8.2
 
 static func _smoothstep(e0: float, e1: float, x: float) -> float:
 	var t := clampf((x - e0) / (e1 - e0), 0.0, 1.0)
@@ -52,7 +61,7 @@ static func fbm(x: float, z: float, octaves: int, seed_v: int) -> float:
 		sum += _value_noise(x * freq, z * freq, seed_v + i * 97) * amp
 		norm += amp
 		amp *= 0.5
-		freq *= 2.04
+		freq *= 2.03
 	return sum / norm
 
 static func ridged_fbm(x: float, z: float, octaves: int, seed_v: int) -> float:
@@ -72,52 +81,82 @@ static func ridged_fbm(x: float, z: float, octaves: int, seed_v: int) -> float:
 	return sum / norm
 
 static func distance_to_lake(x: float, z: float) -> float:
-	return Vector2((x - LAKE_CENTER_X) / 1.15, (z - LAKE_CENTER_Z) / 0.92).length()
+	return Vector2((x - LAKE_CENTER_X) / 1.18, (z - LAKE_CENTER_Z) / 0.90).length()
 
 static func sample_height(x: float, z: float) -> float:
-	var broad := fbm(x * 0.0042, z * 0.0042, 4, 101)
-	var medium := fbm(x * 0.012, z * 0.012, 4, 223)
-	var fine := fbm(x * 0.036, z * 0.036, 3, 577)
+	var broad := fbm(x * 0.0038, z * 0.0038, 4, 307)
+	var medium := fbm(x * 0.011, z * 0.011, 4, 619)
+	var fine := fbm(x * 0.032, z * 0.032, 3, 911)
 
-	var north := _smoothstep(30.0, -230.0, z)
-	var ring := _smoothstep(105.0, 285.0, Vector2(x * 0.95, z - 12.0).length())
-	var ridged := ridged_fbm(x * 0.0072, z * 0.0072, 5, 811)
-	var crag := ridged_fbm(x * 0.019, z * 0.019, 3, 947)
+	var north := _smoothstep(45.0, -255.0, z)
+	var ring := _smoothstep(135.0, 345.0, Vector2(x * 0.96, z - 8.0).length())
+	var ridged := ridged_fbm(x * 0.0068, z * 0.0068, 5, 1217)
+	var crag := ridged_fbm(x * 0.018, z * 0.018, 3, 1543)
 
-	var h := 16.5 + broad * 14.0 + medium * 5.2 + fine * 1.25
-	h += pow(north, 1.45) * (28.0 + ridged * 82.0 + crag * 18.0)
-	h += pow(ring, 1.3) * (22.0 + ridged * 58.0 + crag * 12.0)
+	var h := 19.2 + broad * 15.0 + medium * 5.8 + fine * 1.35
+	h += pow(north, 1.38) * (30.0 + ridged * 86.0 + crag * 18.0)
+	h += pow(ring, 1.28) * (26.0 + ridged * 64.0 + crag * 14.0)
 
-	h += exp(-((x - 74.0) * (x - 74.0) + (z + 188.0) * (z + 188.0)) / 5600.0) * 84.0
-	h += exp(-((x + 92.0) * (x + 92.0) + (z + 198.0) * (z + 198.0)) / 6200.0) * 92.0
-	h += exp(-((x - CAVE_CENTER_X) * (x - CAVE_CENTER_X) + (z - (CAVE_CENTER_Z - 26.0)) * (z - (CAVE_CENTER_Z - 26.0))) / 1550.0) * 44.0
+	# Mount Valen (NE glacier peak) & Mount Solis (NW glacier peak)
+	h += exp(-((x - 132.0) * (x - 132.0) + (z + 218.0) * (z + 218.0)) / 6800.0) * 96.0
+	h += exp(-((x + 138.0) * (x + 138.0) + (z + 212.0) * (z + 212.0)) / 6400.0) * 88.0
 
+	# Western sunlit birch & maple plateau
+	var west_plat := exp(-((x + 112.0) * (x + 112.0) + (z - 18.0) * (z - 18.0)) / 4200.0)
+	h = h * (1.0 - west_plat * 0.65) + (28.5 + medium * 2.5) * (west_plat * 0.65)
+
+	# Eastern cliff headland behind cavern
+	h += exp(-((x - (CAVE_CENTER_X + 26.0)) * (x - (CAVE_CENTER_X + 26.0)) + (z - CAVE_CENTER_Z) * (z - CAVE_CENTER_Z)) / 1850.0) * 52.0
+
+	# Upper plateau feeding Cascade Falls
 	var wf_x := river_center_x(WATERFALL_Z)
-	var near_wf := exp(-((x - wf_x) * (x - wf_x)) / 2800.0)
+	var near_wf := exp(-((x - wf_x) * (x - wf_x)) / 3200.0)
 	var above_wf := _smoothstep(-WATERFALL_Z - 6.0, -WATERFALL_Z + 18.0, -z)
 	if z < WATERFALL_Z + 14.0:
-		var target := WATERFALL_TOP_Y + 4.0 + medium * 4.0 + fine * 1.2
+		var target := WATERFALL_TOP_Y + 4.5 + medium * 4.2 + fine * 1.1
 		h = maxf(h, target * near_wf * above_wf + h * (1.0 - near_wf * above_wf))
 
+	# Eroded river canyon & swimmable lower channel
 	var r_dist := absf(x - river_center_x(z))
 	var r_w := river_half_width(z)
-	var canyon := _smoothstep(r_w * 3.8, r_w * 0.4, r_dist)
-	var core := _smoothstep(r_w * 1.15, 0.0, r_dist)
-	var bed := (WATERFALL_TOP_Y - 1.2) if z < WATERFALL_Z else (WATER_LEVEL - 3.0)
+	var canyon := _smoothstep(r_w * 3.8, r_w * 0.45, r_dist)
+	var core := _smoothstep(r_w * 1.25, 0.0, r_dist)
+	var bed := (WATERFALL_TOP_Y - 1.4) if z < WATERFALL_Z else (WATER_LEVEL - 4.2)
 	var r_str := 0.55 if z < WATERFALL_Z else 1.0
-	h = h * (1.0 - canyon * 0.58 * r_str) + (bed + 7.2) * (canyon * 0.58 * r_str)
-	h = h * (1.0 - core * 0.85 * r_str) + bed * (core * 0.85 * r_str)
+	h = h * (1.0 - canyon * 0.56 * r_str) + (bed + 7.4) * (canyon * 0.56 * r_str)
+	h = h * (1.0 - core * 0.88 * r_str) + bed * (core * 0.88 * r_str)
 
-	var l_carve := _smoothstep(LAKE_RADIUS * 1.55, LAKE_RADIUS * 0.45, distance_to_lake(x, z))
-	h = h * (1.0 - l_carve) + (WATER_LEVEL - 4.4) * l_carve
+	# Deep swimmable Azure Lagoon with gently sloped sandy beach
+	var lake_d := distance_to_lake(x, z)
+	var beach := _smoothstep(LAKE_RADIUS * 1.55, LAKE_RADIUS * 0.85, lake_d)
+	var basin := _smoothstep(LAKE_RADIUS * 1.02, LAKE_RADIUS * 0.25, lake_d)
+	h = h * (1.0 - beach * 0.65) + (WATER_LEVEL + 1.4) * (beach * 0.65)
+	h = h * (1.0 - basin) + (WATER_LEVEL - 7.2) * basin
 
-	var spawn_flat := _smoothstep(18.0, 4.0, Vector2(x - 10.0, z - 44.0).length())
-	h = h * (1.0 - spawn_flat) + 18.2 * spawn_flat
+	# Gently leveled spawn overlook with slope leading down to beach
+	var spawn_flat := _smoothstep(22.0, 6.0, Vector2(x - SPAWN_X, z - SPAWN_Z).length())
+	h = h * (1.0 - spawn_flat) + 18.8 * spawn_flat
 
-	var cave_flat := _smoothstep(18.0, 7.0, Vector2(x - CAVE_CENTER_X, z - (CAVE_CENTER_Z + 9.0)).length())
-	h = h * (1.0 - cave_flat * 0.85) + CAVE_FLOOR_Y * (cave_flat * 0.85)
+	# Eastern Mossy Cavern entry terrace
+	var cave_flat := _smoothstep(20.0, 8.0, Vector2(x - CAVE_CENTER_X, z - (CAVE_CENTER_Z + 10.0)).length())
+	h = h * (1.0 - cave_flat * 0.88) + CAVE_FLOOR_Y * (cave_flat * 0.88)
 
-	return maxf(WATER_LEVEL - 5.2, h)
+	return maxf(WATER_LEVEL - 7.8, h)
+
+static func water_depth_at(x: float, z: float) -> float:
+	var h := sample_height(x, z)
+	if z < WATERFALL_Z and absf(x - river_center_x(z)) < river_half_width(z) * 1.1:
+		return maxf(0.0, (WATERFALL_TOP_Y - 0.3) - h)
+	var in_lake := distance_to_lake(x, z) < LAKE_RADIUS * 1.14
+	var in_river := z >= WATERFALL_Z - 4.0 and absf(x - river_center_x(z)) < river_half_width(z) * 1.28
+	if in_lake or in_river:
+		return maxf(0.0, WATER_LEVEL - h)
+	return 0.0
+
+static func water_surface_y_at(x: float, z: float) -> float:
+	if z < WATERFALL_Z and absf(x - river_center_x(z)) < river_half_width(z) * 1.1:
+		return WATERFALL_TOP_Y - 0.3
+	return WATER_LEVEL
 
 static func sample_normal(x: float, z: float, step_m: float = 1.6) -> Vector3:
 	var h_l := sample_height(x - step_m, z)
@@ -131,19 +170,23 @@ static func slope_deg(x: float, z: float) -> float:
 	return rad_to_deg(acos(clampf(n.y, -1.0, 1.0)))
 
 static func classify_biome(x: float, z: float, h: float) -> String:
-	if Vector2(x - CAVE_CENTER_X, z - CAVE_CENTER_Z).length() < 12.0:
-		return "Cliff Cavern Mouth"
-	if h < WATER_LEVEL + 0.9 and distance_to_lake(x, z) < LAKE_RADIUS * 1.15:
-		return "Alpine Lake Shore"
-	if absf(x - river_center_x(z)) < river_half_width(z) * 1.45 and h < WATER_LEVEL + 4.0:
+	if water_depth_at(x, z) >= 0.78:
+		return "Azure Lagoon (Swimming)" if distance_to_lake(x, z) < LAKE_RADIUS * 1.14 else "River Channel (Swimming)"
+	if Vector2(x - CAVE_CENTER_X, z - CAVE_CENTER_Z).length() < 15.0:
+		return "East Mossy Cavern"
+	if h < WATER_LEVEL + 1.6 and distance_to_lake(x, z) < LAKE_RADIUS * 1.25:
+		return "Lagoon Beach"
+	if absf(x - river_center_x(z)) < river_half_width(z) * 1.55 and h < WATER_LEVEL + 4.5:
 		return "Eroded Riverbed"
 	var s := slope_deg(x, z)
-	if h >= 90.0 or (h >= 70.0 and s < 64.0):
+	if h >= 98.0 or (h >= 74.0 and s < 64.0):
 		return "Glacial Snow Peak"
-	if h >= 54.0 or s >= 38.0:
+	if h >= 58.0 or s >= 38.0:
 		return "Granite Crags"
-	if h >= 34.0:
+	if h >= 40.0:
 		return "Subalpine Timberline"
-	if h >= 21.5:
+	if x < -52.0 and z > -60.0 and z < 90.0:
+		return "Birch & Maple Terrace"
+	if h >= 23.0:
 		return "Dense Conifer Forest"
-	return "Valley Meadow"
+	return "Emerald Meadow"
